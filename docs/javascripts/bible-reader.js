@@ -333,13 +333,15 @@
         verseLine.append(bookmark);
       }
 
+      const marker = document.createElement("span");
+      marker.className = "kjv-pilcrow";
       if (verse.isItPilcrow) {
-        const marker = document.createElement("span");
-        marker.className = "kjv-pilcrow";
         marker.setAttribute("aria-label", "Paragraph marker");
         marker.textContent = "¶";
-        verseLine.append(marker);
+      } else {
+        marker.setAttribute("aria-hidden", "true");
       }
+      verseLine.append(marker);
 
       const number = document.createElement("span");
       number.className = "kjv-verse-number";
