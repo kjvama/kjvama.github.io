@@ -45,6 +45,11 @@ Select a book and chapter to read the King James Version. The reader uses the or
     </div>
   </div>
 
+  <div class="kjv-chapter-navigation kjv-chapter-navigation-top" aria-label="Chapter navigation">
+    <button id="kjv-previous-top" type="button" disabled>← Previous</button>
+    <button id="kjv-next-top" type="button" disabled>Next →</button>
+  </div>
+
   <div id="kjv-status" role="status" aria-live="polite">Loading Scripture…</div>
   <h2 id="kjv-passage-heading"></h2>
   <div id="kjv-passage" aria-live="polite"></div>
