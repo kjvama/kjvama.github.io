@@ -52,3 +52,14 @@
 .kjv-search-pagination button:hover:not(:disabled) { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
 .kjv-search-pagination button:disabled { opacity: .4; cursor: not-allowed; }
 .kjv-search-pagination span { color: var(--md-default-fg-color--light); font-size: .8rem; }
+
+.kjv-search-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; margin-top: .85rem; padding-top: .85rem; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.kjv-search-page-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .25rem; }
+.kjv-search-page-controls button { min-width: 2.15rem; min-height: 2.15rem; padding: .25rem .5rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .25rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); cursor: pointer; }
+.kjv-search-page-controls button:hover:not(:disabled) { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
+.kjv-search-page-controls button:disabled { opacity: .35; cursor: not-allowed; }
+.kjv-search-page-controls button.is-current { border-color: var(--md-primary-fg-color); background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); font-weight: 700; }
+.kjv-search-ellipsis { padding: 0 .2rem; color: var(--md-default-fg-color--light); }
+.kjv-search-page-size { display: flex; align-items: center; gap: .45rem; color: var(--md-default-fg-color--light); font-size: .8rem; white-space: nowrap; }
+.kjv-search-page-size select { min-height: 2.15rem; padding: .25rem .4rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .25rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
+@media (max-width: 600px) { .kjv-search-pagination { justify-content: center; } .kjv-search-page-controls { width: 100%; } .kjv-search-page-size { justify-content: center; } }
