@@ -169,7 +169,7 @@
       chapterSelect.addEventListener("change", () => {
         if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value));
       });
-      previous.addEventListener("click", () => {
+      previous.addEventListener("click", async () => {
         if (!currentBook) return;
         if (currentChapter > 1) showChapter(currentBook.bookNo, currentChapter - 1);
         else if (currentBook.bookNo > 1) {
