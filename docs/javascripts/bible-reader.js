@@ -172,7 +172,10 @@
       previous.addEventListener("click", () => {
         if (!currentBook) return;
         if (currentChapter > 1) showChapter(currentBook.bookNo, currentChapter - 1);
-        else if (currentBook.bookNo > 1) showChapter(currentBook.bookNo - 1, Number.MAX_SAFE_INTEGER);
+        else if (currentBook.bookNo > 1) {
+          const priorBook = await loadBook(currentBook.bookNo - 1);
+          showChapter(priorBook.bookNo, priorBook.chapters.length);
+        }
       });
       next.addEventListener("click", () => {
         if (!currentBook) return;
