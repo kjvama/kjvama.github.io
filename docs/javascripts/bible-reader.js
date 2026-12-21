@@ -384,6 +384,7 @@
     heading.textContent = book.bookName + " " + chapterNumber;
     passage.style.setProperty("--kjv-reader-font-size", fontSize + "rem");
     fontValue.textContent = Math.round(fontSize * 100) + "%";
+    bookSelect.value = String(book.bookNo);
     chapterSelect.value = String(chapterNumber);
     previous.disabled = book.bookNo === 1 && chapterNumber === 1;
     next.disabled = book.bookNo === 66 && chapterNumber === book.chapters.length;
@@ -475,6 +476,11 @@
       searchBook.addEventListener("change", () => {
         if (searchMatches.length) {
           searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
+        }
+        const selectedBook = Number(searchBook.value);
+        if (selectedBook >= 1 && selectedBook <= 66) {
+          bookSelect.value = String(selectedBook);
+          showChapter(selectedBook, 1);
         }
       });
       searchButton.addEventListener("click", searchBible);
