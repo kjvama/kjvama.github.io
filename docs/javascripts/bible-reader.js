@@ -322,8 +322,14 @@
         verseLine.classList.add("kjv-verse-highlight");
         const bookmark = document.createElement("span");
         bookmark.className = "kjv-verse-bookmark";
-        bookmark.textContent = book.bookName + " " + chapterNumber;
-        bookmark.setAttribute("aria-label", "Current location: " + book.bookName + " chapter " + chapterNumber);
+        const bookLabel = document.createElement("span");
+        bookLabel.className = "kjv-verse-bookmark-book";
+        bookLabel.textContent = "Book: " + (book.bookAbbreviation || book.bookName);
+        const chapterLabel = document.createElement("span");
+        chapterLabel.className = "kjv-verse-bookmark-chapter";
+        chapterLabel.textContent = "Chap.: " + chapterNumber;
+        bookmark.append(bookLabel, chapterLabel);
+        bookmark.setAttribute("aria-label", "Current location: " + (book.bookAbbreviation || book.bookName) + ", chapter " + chapterNumber);
         verseLine.append(bookmark);
       }
 
