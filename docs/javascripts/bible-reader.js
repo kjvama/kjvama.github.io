@@ -101,17 +101,29 @@
     return corpus;
   }
 
-  function renderSearchResults(matches, query) {
+  let searchMatches = [];
+  let searchPage = 1;
+  const searchPageSize = 50;
+
+  function renderSearchResults(query) {
     searchResults.replaceChildren();
-    if (!matches.length) {
+    const total = searchMatches.length;
+    if (!total) {
       searchStatus.textContent = `No results found for “${query}”.`;
       return;
     }
+
+    const pageCount = Math.ceil(total / searchPageSize);
+    searchPage = Math.min(Math.max(searchPage, 1), pageCount);
     const summary = document.createElement("p");
     summary.className = "kjv-search-summary";
-    summary.textContent = `${matches.length} result${matches.length === 1 ? "" : "s"} found${matches.length === 50 ? " (showing the first 50)" : ""}.`;
+    const firstResult = (searchPage - 1) * searchPageSize + 1;
+    const lastResult = Math.min(searchPage * searchPageSize, total);
+    summary.textContent = `${total.toLocaleString()} result${total === 1 ? "" : "s"} found. Showing ${firstResult.toLocaleString()}–${lastResult.toLocaleString()}.`;
     searchResults.append(summary);
-    matches.forEach((match) => {
+
+    const pageResults = searchMatches.slice(firstResult - 1, lastResult);
+    pageResults.forEach((match) => {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "kjv-search-result";
@@ -127,15 +139,52 @@
       });
       searchResults.append(button);
     });
-    searchStatus.textContent = `Search results for “${query}”.`;
+
+    if (pageCount > 1) {
+      const pagination = document.createElement("div");
+      pagination.className = "kjv-search-pagination";
+      const previousPage = document.createElement("button");
+      previousPage.type = "button";
+      previousPage.textContent = "← Previous";
+      previousPage.disabled = searchPage === 1;
+      previousPage.addEventListener("click", () => {
+        searchPage -= 1;
+        renderSearchResults(query);
+      });
+      const pageLabel = document.createElement("span");
+      pageLabel.textContent = `Page ${searchPage.toLocaleString()} of ${pageCount.toLocaleString()}`;
+      const nextPage = document.createElement("button");
+      nextPage.type = "button";
+      nextPage.textContent = "Next →";
+      nextPage.disabled = searchPage === pageCount;
+      nextPage.addEventListener("click", () => {
+        searchPage += 1;
+        renderSearchResults(query);
+      });
+      pagination.append(previousPage, pageLabel, nextPage);
+      searchResults.append(pagination);
+    }
+    searchStatus.textContent = `Search completed for “${query}”.`;
+  }
+
+  function clearSearchResults(message = "Search scope updated. Enter a word or phrase.") {
+    searchRequest += 1;
+    searchMatches = [];
+    searchPage = 1;
+    searchResults.replaceChildren();
+    searchStatus.textContent = message;
+    searchButton.disabled = false;
   }
 
   async function searchBible() {
-    const query = searchInput.value.trim().replace(/\s+/g, " ");
+    const query = searchInput.value.trim().replace(/\\s+/g, " ");
     const requestId = ++searchRequest;
+    searchMatches = [];
+    searchPage = 1;
     searchResults.replaceChildren();
     if (query.length < 2) {
-      searchStatus.textContent = "Enter at least 2 characters to search the 66 books.";
+      searchStatus.textContent = "Enter at least 2 characters to search.";
+      searchButton.disabled = false;
       return;
     }
     searchButton.disabled = true;
@@ -145,25 +194,22 @@
       const corpus = await loadSearchCorpus(requestId, selectedBooks);
       if (!corpus || requestId !== searchRequest) return;
       const needle = query.toLocaleLowerCase();
-      const matches = [];
       for (const book of corpus) {
+        if (requestId !== searchRequest) return;
         for (const chapter of book.chapters) {
           for (const verse of chapter.verses) {
             const searchableText = (verse.searchText || verse.textContent || "").toLocaleLowerCase();
             if (searchableText.includes(needle)) {
-              matches.push({
+              searchMatches.push({
                 bookNo: book.bookNo, bookName: book.bookName,
                 chapterNo: chapter.chapterNo, verseNo: verse.verseNo,
                 textContent: verse.textContent
               });
-              if (matches.length === 50) break;
             }
           }
-          if (matches.length === 50) break;
         }
-        if (matches.length === 50) break;
       }
-      if (requestId === searchRequest) renderSearchResults(matches, query);
+      if (requestId === searchRequest) renderSearchResults(query);
     } catch (error) {
       if (requestId === searchRequest) searchStatus.textContent = "The Bible search could not be completed. " + error.message;
     } finally {
@@ -320,10 +366,12 @@
       });
 
       populateSearchBooks();
-      searchTestament.addEventListener("change", populateSearchBooks);
+      searchTestament.addEventListener("change", () => {
+        populateSearchBooks();
+        clearSearchResults("Testament changed. Enter a word or phrase to search the selected scope.");
+      });
       searchBook.addEventListener("change", () => {
-        searchResults.replaceChildren();
-        searchStatus.textContent = "Search scope updated. Enter a word or phrase.";
+        clearSearchResults("Book selection changed. Enter a word or phrase to search the selected scope.");
       });
       searchButton.addEventListener("click", searchBible);
       searchInput.addEventListener("keydown", (event) => {
