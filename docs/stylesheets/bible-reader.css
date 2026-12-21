@@ -144,8 +144,8 @@
 /* Final reader layout override: keep paragraph markers separate from verse numbers. */
 #kjv-passage .kjv-verse {
   display: grid;
-  grid-template-columns: 1em 1.8em minmax(0, 1fr);
-  column-gap: .22em;
+  grid-template-columns: .7em 1.2em minmax(0, 1fr);
+  column-gap: .12em;
   align-items: start;
 }
 #kjv-passage .kjv-pilcrow {
