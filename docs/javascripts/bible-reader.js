@@ -91,7 +91,7 @@
         verseLine.append(marker);
       }
 
-      const number = document.createElement("sup");
+      const number = document.createElement("span");
       number.className = "kjv-verse-number";
       number.textContent = String(verse.verseNo);
       number.setAttribute("aria-label", "Verse " + verse.verseNo);
