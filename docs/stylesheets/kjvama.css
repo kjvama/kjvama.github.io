@@ -1,0 +1,41 @@
+/* KJVAMA navigation and page layout */
+.md-grid {
+  max-width: 96rem;
+}
+
+.md-content {
+  max-width: none;
+  min-width: 0;
+}
+
+.md-content__inner {
+  max-width: none;
+  padding: 0 1.2rem 3rem;
+}
+
+/* Remove the duplicate site title above Home in the primary sidebar. */
+.md-nav--primary > .md-nav__title {
+  display: none;
+}
+
+/* Visually separate nested navigation groups from their child links. */
+.md-nav--primary .md-nav__item--nested > .md-nav {
+  margin-left: .45rem;
+  padding-left: .7rem;
+  border-left: 1px solid var(--md-default-fg-color--lightest);
+}
+
+/* Keep the navigation separator visible in dark mode as well. */
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__item--nested > .md-nav {
+  border-left-color: var(--md-default-fg-color--lightest);
+}
+
+@media (max-width: 760px) {
+  .md-grid {
+    max-width: 100%;
+  }
+
+  .md-content__inner {
+    padding: 0 .2rem 2rem;
+  }
+}
