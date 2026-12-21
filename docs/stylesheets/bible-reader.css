@@ -169,6 +169,16 @@
 .kjv-chapter-navigation-top {
   margin: .9rem auto 0;
 }
+
+/* Match the bottom chapter label to the reader's regular section-heading style. */
+#kjv-passage-heading-bottom {
+  margin: 2rem 0 1.2rem;
+  text-align: left;
+  font-family: var(--md-text-font-family);
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.4;
+}
 .kjv-chapter-navigation-top + #kjv-status {
   margin-top: .75rem;
 }
