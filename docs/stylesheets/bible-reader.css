@@ -170,10 +170,9 @@
   margin: .9rem auto 0;
 }
 
-/* Match the bottom chapter label exactly to the centered top chapter heading. */
+/* Use the exact same heading styles for the chapter label after the passage. */
 #kjv-passage-heading-bottom {
-  max-width: 52rem;
-  margin: 2rem auto 1.2rem;
+  margin: 2rem 0 1.2rem;
   text-align: center;
   font-family: Georgia, serif;
   font-weight: 400;
