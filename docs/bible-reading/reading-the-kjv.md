@@ -3,6 +3,16 @@
 Select a book and chapter to read the King James Version. The reader uses the original KJVAMA Bible JSON files and preserves their verse wording and paragraph markers.
 
 <div id="kjv-reader" class="kjv-reader-shell">
+  <section class="kjv-bible-search" aria-label="Search the King James Bible">
+    <label for="kjv-search-input">Search the King James Bible</label>
+    <div class="kjv-bible-search-row">
+      <input id="kjv-search-input" type="search" placeholder="Enter a word or phrase..." autocomplete="off">
+      <button id="kjv-search-button" type="button">Search</button>
+    </div>
+    <p id="kjv-search-status" role="status" aria-live="polite">Search all 66 books of the King James Bible.</p>
+    <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
+  </section>
+
   <div class="kjv-reader-controls">
     <div class="kjv-reader-field">
       <label for="kjv-book">Book</label>
