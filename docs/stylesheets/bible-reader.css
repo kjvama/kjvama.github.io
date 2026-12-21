@@ -140,3 +140,27 @@
 
 
 .kjv-search-criteria { margin: 0 0 .35rem; padding: .55rem .7rem; border-radius: .25rem; background: var(--md-code-bg-color); color: var(--md-default-fg-color); font-size: .82rem; font-weight: 600; overflow-wrap: anywhere; }
+
+/* Final reader layout override: keep paragraph markers separate from verse numbers. */
+#kjv-passage .kjv-verse {
+  display: grid;
+  grid-template-columns: 1em 1.8em minmax(0, 1fr);
+  column-gap: .22em;
+  align-items: start;
+}
+#kjv-passage .kjv-pilcrow {
+  display: block;
+  position: static;
+  width: 1em;
+  margin: .28em 0 0;
+  line-height: 1;
+  text-align: center;
+}
+#kjv-passage .kjv-verse-number {
+  display: block;
+  position: static;
+  width: auto;
+  margin: .28em 0 0;
+  line-height: 1;
+  text-align: right;
+}
