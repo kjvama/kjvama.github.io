@@ -46,3 +46,9 @@
 .kjv-closing-note { display: grid; grid-template-columns: 1.8em minmax(0, 1fr); column-gap: .22em; margin: .9rem 0 1.15rem; font-family: Georgia, 'Times New Roman', serif; font-size: 1em; line-height: 1.9; }
 .kjv-closing-note-marker { display: block; margin: .28em 0 0; color: var(--md-default-fg-color--light); font-size: .8em; line-height: 1; text-align: right; }
 .kjv-closing-note-text { display: block; min-width: 0; }
+
+.kjv-search-pagination { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .65rem; margin-top: .75rem; padding-top: .75rem; border-top: 1px solid var(--md-default-fg-color--lightest); }
+.kjv-search-pagination button { min-height: 2.2rem; padding: .3rem .7rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .25rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); cursor: pointer; }
+.kjv-search-pagination button:hover:not(:disabled) { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
+.kjv-search-pagination button:disabled { opacity: .4; cursor: not-allowed; }
+.kjv-search-pagination span { color: var(--md-default-fg-color--light); font-size: .8rem; }
