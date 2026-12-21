@@ -10,7 +10,7 @@
 .kjv-bible-search-row button:disabled { opacity: .55; cursor: wait; }
 #kjv-search-status { margin: .55rem 0 0; color: var(--md-default-fg-color--light); font-size: .75rem; }
 .kjv-search-results { margin-top: .65rem; }
-.kjv-search-results.has-results { display: flex; flex-direction: column; height: 36rem; max-height: 36rem; overflow: hidden; }
+.kjv-search-results.has-results { display: flex; flex-direction: column; height: auto; max-height: 36rem; overflow: hidden; }
 .kjv-search-results.has-results .kjv-search-result-list { display: grid; flex: 1 1 auto; align-content: start; gap: .35rem; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: .1rem .15rem .5rem 0; }
 .kjv-search-result-list { display: grid; flex: 1 1 auto; align-content: start; gap: .35rem; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: .1rem .15rem .5rem 0; }
 .kjv-search-summary { margin: 0 0 .25rem; font-size: .8rem; font-weight: 700; }
@@ -76,7 +76,7 @@
 .kjv-bible-search-row button:disabled { opacity: .55; cursor: wait; }
 #kjv-search-status { margin: .55rem 0 0; color: var(--md-default-fg-color--light); font-size: .75rem; }
 .kjv-search-results { margin-top: .65rem; }
-.kjv-search-results.has-results { display: flex; flex-direction: column; height: 36rem; max-height: 36rem; overflow: hidden; }
+.kjv-search-results.has-results { display: flex; flex-direction: column; height: auto; max-height: 36rem; overflow: hidden; }
 .kjv-search-results.has-results .kjv-search-result-list { display: grid; flex: 1 1 auto; align-content: start; gap: .35rem; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: .1rem .15rem .5rem 0; }
 .kjv-search-summary { margin: 0 0 .25rem; font-size: .8rem; font-weight: 700; }
 .kjv-search-result { display: flex; flex-direction: column; gap: .2rem; width: 100%; padding: .6rem .7rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .25rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); text-align: left; cursor: pointer; }
@@ -133,7 +133,7 @@
 @media (max-width: 600px) { .kjv-search-pagination { justify-content: center; } .kjv-search-page-controls { width: 100%; } .kjv-search-page-size { justify-content: center; } }
 
 @media (max-width: 600px) {
-  .kjv-search-results.has-results { height: 32rem; max-height: 32rem; }
+  .kjv-search-results.has-results { height: auto; max-height: 32rem; }
 }
 
 
