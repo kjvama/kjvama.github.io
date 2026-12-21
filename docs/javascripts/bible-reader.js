@@ -26,11 +26,16 @@
   const fontDown = root.querySelector("#kjv-font-down");
   const fontUp = root.querySelector("#kjv-font-up");
   const fontValue = root.querySelector("#kjv-font-value");
+  const searchInput = root.querySelector("#kjv-search-input");
+  const searchButton = root.querySelector("#kjv-search-button");
+  const searchStatus = root.querySelector("#kjv-search-status");
+  const searchResults = root.querySelector("#kjv-search-results");
   const cache = new Map();
   let groups = [];
   let currentBook = null;
   let currentChapter = 1;
   let fontSize = 1.45;
+  let searchRequest = 0;
 
   const fileName = (number) => String(number).padStart(2, "0") + "-" + books[number - 1] + ".json";
 
@@ -55,6 +60,90 @@
     return cache.get(number);
   }
 
+  async function loadSearchCorpus(requestId) {
+    const corpus = [];
+    const batchSize = 8;
+    for (let start = 1; start <= books.length; start += batchSize) {
+      if (requestId !== searchRequest) return null;
+      const end = Math.min(start + batchSize - 1, books.length);
+      const batch = await Promise.all(
+        Array.from({ length: end - start + 1 }, (_, index) => loadBook(start + index))
+      );
+      corpus.push(...batch);
+      searchStatus.textContent = `Loading Bible text for search… ${end} of ${books.length} books`;
+    }
+    return corpus;
+  }
+
+  function renderSearchResults(matches, query) {
+    searchResults.replaceChildren();
+    if (!matches.length) {
+      searchStatus.textContent = `No results found for “${query}”.`;
+      return;
+    }
+    const summary = document.createElement("p");
+    summary.className = "kjv-search-summary";
+    summary.textContent = `${matches.length} result${matches.length === 1 ? "" : "s"} found${matches.length === 50 ? " (showing the first 50)" : ""}.`;
+    searchResults.append(summary);
+    matches.forEach((match) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "kjv-search-result";
+      const reference = document.createElement("strong");
+      reference.textContent = `${match.bookName} ${match.chapterNo}:${match.verseNo}`;
+      const excerpt = document.createElement("span");
+      excerpt.textContent = match.textContent;
+      button.append(reference, excerpt);
+      button.addEventListener("click", async () => {
+        bookSelect.value = String(match.bookNo);
+        await showChapter(match.bookNo, match.chapterNo, match.verseNo);
+        heading.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      searchResults.append(button);
+    });
+    searchStatus.textContent = `Search results for “${query}”.`;
+  }
+
+  async function searchBible() {
+    const query = searchInput.value.trim().replace(/\s+/g, " ");
+    const requestId = ++searchRequest;
+    searchResults.replaceChildren();
+    if (query.length < 2) {
+      searchStatus.textContent = "Enter at least 2 characters to search the 66 books.";
+      return;
+    }
+    searchButton.disabled = true;
+    searchStatus.textContent = "Preparing the Bible text for search…";
+    try {
+      const corpus = await loadSearchCorpus(requestId);
+      if (!corpus || requestId !== searchRequest) return;
+      const needle = query.toLocaleLowerCase();
+      const matches = [];
+      for (const book of corpus) {
+        for (const chapter of book.chapters) {
+          for (const verse of chapter.verses) {
+            const searchableText = (verse.searchText || verse.textContent || "").toLocaleLowerCase();
+            if (searchableText.includes(needle)) {
+              matches.push({
+                bookNo: book.bookNo, bookName: book.bookName,
+                chapterNo: chapter.chapterNo, verseNo: verse.verseNo,
+                textContent: verse.textContent
+              });
+              if (matches.length === 50) break;
+            }
+          }
+          if (matches.length === 50) break;
+        }
+        if (matches.length === 50) break;
+      }
+      if (requestId === searchRequest) renderSearchResults(matches, query);
+    } catch (error) {
+      if (requestId === searchRequest) searchStatus.textContent = "The Bible search could not be completed. " + error.message;
+    } finally {
+      if (requestId === searchRequest) searchButton.disabled = false;
+    }
+  }
+
   function populateChapters(book) {
     chapterSelect.replaceChildren();
     book.chapters.forEach((chapter) => {
@@ -66,7 +155,7 @@
     chapterSelect.value = String(currentChapter);
   }
 
-  function renderChapter(book, chapterNumber) {
+  function renderChapter(book, chapterNumber, targetVerse = null) {
     const chapter = book.chapters.find((item) => item.chapterNo === chapterNumber);
     if (!chapter) throw new Error("The selected chapter could not be found.");
 
@@ -82,6 +171,7 @@
 
       const verseLine = document.createElement("span");
       verseLine.className = "kjv-verse";
+      if (targetVerse === verse.verseNo) verseLine.classList.add("kjv-verse-highlight");
 
       if (verse.isItPilcrow) {
         const marker = document.createElement("span");
@@ -138,9 +228,12 @@
     currentBook = book;
     currentChapter = chapterNumber;
     setStatus("");
+    if (targetVerse !== null) {
+      requestAnimationFrame(() => passage.querySelector(".kjv-verse-highlight")?.scrollIntoView({ behavior: "smooth", block: "center" }));
+    }
   }
 
-  async function showChapter(bookNumber, chapterNumber) {
+  async function showChapter(bookNumber, chapterNumber, targetVerse = null) {
     setStatus("Loading Scripture…");
     passage.setAttribute("aria-busy", "true");
     try {
@@ -148,7 +241,7 @@
       currentBook = book;
       currentChapter = chapterNumber;
       populateChapters(book);
-      renderChapter(book, chapterNumber);
+      renderChapter(book, chapterNumber, targetVerse);
     } catch (error) {
       passage.replaceChildren();
       setStatus("The Bible text could not be loaded. Please refresh the page and try again. " + error.message, true);
@@ -199,6 +292,10 @@
         bookSelect.append(option);
       });
 
+      searchButton.addEventListener("click", searchBible);
+      searchInput.addEventListener("keydown", (event) => {
+        if (event.key === "Enter") searchBible();
+      });
       bookSelect.addEventListener("change", () => showChapter(Number(bookSelect.value), 1));
       chapterSelect.addEventListener("change", () => {
         if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value));
