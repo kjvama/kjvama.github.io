@@ -1,24 +1,31 @@
 # KJVAMA
 
-KJVAMA is a website dedicated to the King James Bible.
+KJVAMA provides English-language resources for reading, studying, and understanding the King James Bible.
 
-KJVAMA provides resources for reading, studying, and understanding
-the King James Bible.
+## Local development
 
-## Website
+1. Install Python 3.11 or later.
+2. Create and activate a virtual environment.
+3. Install dependencies:
 
-https://kjvama.com/
+```bash
+python -m pip install -r requirements.txt
+```
 
-## Repository
+4. Start the local documentation server:
 
-This repository contains the files used to publish the KJVAMA website
-through GitHub Pages.
+```bash
+python -m mkdocs serve
+```
 
-## Contents
+5. Build the site:
 
-- `weekly/` — Weekly Bible study materials
-- `code/` — System and utility pages
-- `css/` — Stylesheets
-- `js/` — JavaScript files
-- `images/` — Image resources
-- `test/` — Test pages
+```bash
+python -m mkdocs build --strict
+```
+
+The generated website is written to `site/`. Do not edit generated files directly; edit Markdown files in `docs/`.
+
+## Publishing
+
+GitHub Actions builds the MkDocs site and publishes it to GitHub Pages whenever changes are pushed to `main`.

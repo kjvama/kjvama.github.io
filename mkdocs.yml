@@ -1,0 +1,42 @@
+site_name: KJVAMA
+site_url: https://kjvama.com/
+site_description: Resources for reading, studying, and understanding the King James Bible.
+site_author: KJVAMA
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: amber
+
+nav:
+  - Home: index.md
+  - Bible Reading:
+      - Overview: bible-reading/index.md
+      - Reading the King James Bible: bible-reading/reading-the-kjv.md
+  - Bible Study:
+      - Overview: bible-study/index.md
+      - Study Approach: bible-study/study-approach.md
+  - Resources:
+      - Overview: resources/index.md
+      - About KJVAMA: resources/about.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
