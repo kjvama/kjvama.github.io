@@ -177,7 +177,7 @@
   }
 
   async function searchBible() {
-    const query = searchInput.value.trim().replace(/\\s+/g, " ");
+    const query = searchInput.value.trim().replace(/\s+/g, " ");
     const requestId = ++searchRequest;
     searchMatches = [];
     searchPage = 1;
