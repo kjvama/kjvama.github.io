@@ -108,7 +108,24 @@
     if (chapterNumber === book.chapters.length && typeof book.closingNote === "string" && book.closingNote.trim()) {
       const note = document.createElement("p");
       note.className = "kjv-closing-note";
-      note.textContent = book.closingNote;
+
+      const noteMatch = book.closingNote.match(/^\s*(¶)?\s*(.*)$/s);
+      if (noteMatch && noteMatch[1]) {
+        const marker = document.createElement("span");
+        marker.className = "kjv-closing-note-marker";
+        marker.textContent = "¶";
+        marker.setAttribute("aria-label", "Paragraph marker");
+        note.append(marker);
+      } else {
+        const spacer = document.createElement("span");
+        spacer.setAttribute("aria-hidden", "true");
+        note.append(spacer);
+      }
+
+      const noteText = document.createElement("span");
+      noteText.className = "kjv-closing-note-text";
+      noteText.textContent = noteMatch ? noteMatch[2] : book.closingNote;
+      note.append(noteText);
       passage.append(note);
     }
 
