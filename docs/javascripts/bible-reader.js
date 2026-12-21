@@ -501,7 +501,13 @@
       const requestedChapter = Number(initialUrl.searchParams.get("chapter")) || 1;
       const requestedVerse = Number(initialUrl.searchParams.get("verse")) || null;
       const initialBook = Math.min(66, Math.max(1, requestedBook));
-      await showChapter(initialBook, Math.max(1, requestedChapter), requestedVerse, false);
+      const initialChapter = Math.max(1, requestedChapter);
+      await showChapter(initialBook, initialChapter, requestedVerse, false);
+
+      // A book-only URL opens Chapter 1 and is normalized without adding a history entry.
+      if (!initialUrl.searchParams.has("chapter")) {
+        updateReaderUrl(initialBook, initialChapter, requestedVerse, true);
+      }
 
       window.addEventListener("popstate", async () => {
         const url = new URL(window.location.href);
