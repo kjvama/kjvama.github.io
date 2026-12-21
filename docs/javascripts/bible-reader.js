@@ -104,6 +104,25 @@
       paragraph.append(verseLine);
     });
 
+    // Some KJV book files contain a book-level closing note after the final chapter.
+    // Preserve the source text exactly and render it only at the end of that book.
+    if (chapterNumber === book.chapters.length && typeof book.closingNote === "string" && book.closingNote.trim()) {
+      const footnotes = document.createElement("section");
+      footnotes.className = "kjv-closing-notes";
+      footnotes.setAttribute("aria-label", "Book closing notes");
+
+      const title = document.createElement("h3");
+      title.className = "kjv-closing-notes-title";
+      title.textContent = "Footnotes";
+
+      const note = document.createElement("p");
+      note.className = "kjv-closing-note";
+      note.textContent = book.closingNote;
+
+      footnotes.append(title, note);
+      passage.append(footnotes);
+    }
+
     heading.textContent = book.bookName + " " + chapterNumber;
     passage.style.setProperty("--kjv-reader-font-size", fontSize + "rem");
     fontValue.textContent = Math.round(fontSize * 100) + "%";
