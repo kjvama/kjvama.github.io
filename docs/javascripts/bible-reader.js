@@ -382,7 +382,7 @@
 
   function updateReaderUrl(bookNumber, chapterNumber, targetVerse = null, replace = false) {
     const url = new URL(window.location.href);
-    url.searchParams.set("book", String(bookNumber));
+    url.searchParams.set("book", books[bookNumber - 1]);
     url.searchParams.set("chapter", String(chapterNumber));
     if (targetVerse !== null) url.searchParams.set("verse", String(targetVerse));
     else url.searchParams.delete("verse");
@@ -493,7 +493,11 @@
       });
 
       const initialUrl = new URL(window.location.href);
-      const requestedBook = Number(initialUrl.searchParams.get("book")) || 1;
+      const requestedBookValue = (initialUrl.searchParams.get("book") || "genesis").toLowerCase();
+      const requestedBookIndex = books.indexOf(requestedBookValue);
+      const requestedBook = requestedBookIndex >= 0
+        ? requestedBookIndex + 1
+        : (Number(requestedBookValue) || 1);
       const requestedChapter = Number(initialUrl.searchParams.get("chapter")) || 1;
       const requestedVerse = Number(initialUrl.searchParams.get("verse")) || null;
       const initialBook = Math.min(66, Math.max(1, requestedBook));
@@ -501,7 +505,10 @@
 
       window.addEventListener("popstate", async () => {
         const url = new URL(window.location.href);
-        const bookNo = Math.min(66, Math.max(1, Number(url.searchParams.get("book")) || 1));
+        const bookValue = (url.searchParams.get("book") || "genesis").toLowerCase();
+        const bookIndex = books.indexOf(bookValue);
+        const requestedBook = bookIndex >= 0 ? bookIndex + 1 : (Number(bookValue) || 1);
+        const bookNo = Math.min(66, Math.max(1, requestedBook));
         const chapterNo = Math.max(1, Number(url.searchParams.get("chapter")) || 1);
         const verseNo = Number(url.searchParams.get("verse")) || null;
         await showChapter(bookNo, chapterNo, verseNo, false);
