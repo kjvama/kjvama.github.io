@@ -3,6 +3,9 @@ site_url: https://kjvama.com/
 site_description: Resources for reading, studying, and understanding the King James Bible.
 site_author: KJVAMA
 
+extra_css:
+  - stylesheets/kjvama.css
+
 theme:
   name: material
   language: en
