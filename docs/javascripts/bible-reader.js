@@ -26,6 +26,8 @@
   const fontDown = root.querySelector("#kjv-font-down");
   const fontUp = root.querySelector("#kjv-font-up");
   const fontValue = root.querySelector("#kjv-font-value");
+  const searchTestament = root.querySelector("#kjv-search-testament");
+  const searchBook = root.querySelector("#kjv-search-book");
   const searchInput = root.querySelector("#kjv-search-input");
   const searchButton = root.querySelector("#kjv-search-button");
   const searchStatus = root.querySelector("#kjv-search-status");
@@ -60,17 +62,41 @@
     return cache.get(number);
   }
 
-  async function loadSearchCorpus(requestId) {
+  function getSearchBookNumbers() {
+    if (searchBook.value !== "all") return [Number(searchBook.value)];
+    if (searchTestament.value === "ot") return Array.from({ length: 39 }, (_, index) => index + 1);
+    if (searchTestament.value === "nt") return Array.from({ length: 27 }, (_, index) => index + 40);
+    return Array.from({ length: 66 }, (_, index) => index + 1);
+  }
+
+  function populateSearchBooks() {
+    const previousValue = searchBook.value || "all";
+    const testament = searchTestament.value;
+    const first = testament === "nt" ? 40 : 1;
+    const last = testament === "ot" ? 39 : testament === "nt" ? 66 : 66;
+    searchBook.replaceChildren();
+    const allOption = document.createElement("option");
+    allOption.value = "all";
+    allOption.textContent = testament === "ot" ? "All Old Testament Books" : testament === "nt" ? "All New Testament Books" : "All Books";
+    searchBook.append(allOption);
+    for (let number = first; number <= last; number += 1) {
+      const option = document.createElement("option");
+      option.value = String(number);
+      option.textContent = books[number - 1].replace(/(^|-)\\w/g, (part) => part.toUpperCase()).replace(/-/g, " ");
+      searchBook.append(option);
+    }
+    searchBook.value = [...searchBook.options].some((option) => option.value === previousValue) ? previousValue : "all";
+  }
+
+  async function loadSearchCorpus(requestId, bookNumbers) {
     const corpus = [];
     const batchSize = 8;
-    for (let start = 1; start <= books.length; start += batchSize) {
+    for (let start = 0; start < bookNumbers.length; start += batchSize) {
       if (requestId !== searchRequest) return null;
-      const end = Math.min(start + batchSize - 1, books.length);
-      const batch = await Promise.all(
-        Array.from({ length: end - start + 1 }, (_, index) => loadBook(start + index))
-      );
+      const batchNumbers = bookNumbers.slice(start, start + batchSize);
+      const batch = await Promise.all(batchNumbers.map(loadBook));
       corpus.push(...batch);
-      searchStatus.textContent = `Loading Bible text for search… ${end} of ${books.length} books`;
+      searchStatus.textContent = `Loading Bible text for search… ${Math.min(start + batch.length, bookNumbers.length)} of ${bookNumbers.length} selected books`;
     }
     return corpus;
   }
@@ -115,7 +141,8 @@
     searchButton.disabled = true;
     searchStatus.textContent = "Preparing the Bible text for search…";
     try {
-      const corpus = await loadSearchCorpus(requestId);
+      const selectedBooks = getSearchBookNumbers();
+      const corpus = await loadSearchCorpus(requestId, selectedBooks);
       if (!corpus || requestId !== searchRequest) return;
       const needle = query.toLocaleLowerCase();
       const matches = [];
@@ -292,6 +319,12 @@
         bookSelect.append(option);
       });
 
+      populateSearchBooks();
+      searchTestament.addEventListener("change", populateSearchBooks);
+      searchBook.addEventListener("change", () => {
+        searchResults.replaceChildren();
+        searchStatus.textContent = "Search scope updated. Enter a word or phrase.";
+      });
       searchButton.addEventListener("click", searchBible);
       searchInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") searchBible();
