@@ -1,0 +1,419 @@
+{
+  "bookNo": 35,
+  "bookAbbreviation": "Hab",
+  "bookName": "Habakkuk",
+  "englishTitle": "HABAKKUK.",
+  "closingNote": null,
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 17,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "The burden which Habakkuk the prophet did see.",
+          "searchText": "The burden which Habakkuk the prophet did see.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "O LORD, how long shall I cry, and thou wilt not hear! [even] cry out unto thee [of] violence, and thou wilt not save!",
+          "searchText": "O LORD, how long shall I cry, and thou wilt not hear! even cry out unto thee of violence, and thou wilt not save!",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Why dost thou shew me iniquity, and cause [me] to behold grievance? for spoiling and violence [are] before me: and there are [that] raise up strife and contention.",
+          "searchText": "Why dost thou shew me iniquity, and cause me to behold grievance? for spoiling and violence are before me: and there are that raise up strife and contention.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.",
+          "searchText": "Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Behold ye among the heathen, and regard, and wonder marvellously: for [I] will work a work in your days, [which] ye will not believe, though it be told [you].",
+          "searchText": "Behold ye among the heathen, and regard, and wonder marvellously: for I will work a work in your days, which ye will not believe, though it be told you.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "For, lo, I raise up the Chaldeans, [that] bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces [that are] not theirs.",
+          "searchText": "For, lo, I raise up the Chaldeans, that bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces that are not theirs.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "They [are] terrible and dreadful: their judgment and their dignity shall proceed of themselves.",
+          "searchText": "They are terrible and dreadful: their judgment and their dignity shall proceed of themselves.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Their horses also are swifter than the leopards, and are more fierce than the evening wolves: and their horsemen shall spread themselves, and their horsemen shall come from far; they shall fly as the eagle [that] hasteth to eat.",
+          "searchText": "Their horses also are swifter than the leopards, and are more fierce than the evening wolves: and their horsemen shall spread themselves, and their horsemen shall come from far; they shall fly as the eagle that hasteth to eat.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "They shall come all for violence: their faces shall sup up [as] the east wind, and they shall gather the captivity as the sand.",
+          "searchText": "They shall come all for violence: their faces shall sup up as the east wind, and they shall gather the captivity as the sand.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.",
+          "searchText": "And they shall scoff at the kings, and the princes shall be a scorn unto them: they shall deride every strong hold; for they shall heap dust, and take it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Then shall [his] mind change, and he shall pass over, and offend, [imputing] this his power unto his god.",
+          "searchText": "Then shall his mind change, and he shall pass over, and offend, imputing this his power unto his god.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "[Art] thou not from everlasting, O LORD my God, mine Holy One? we shall not die. O LORD, thou hast ordained them for judgment; and, O mighty God, thou hast established them for correction.",
+          "searchText": "Art thou not from everlasting, O LORD my God, mine Holy One? we shall not die. O LORD, thou hast ordained them for judgment; and, O mighty God, thou hast established them for correction.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 13,
+          "textContent": "[Thou art] of purer eyes than to behold evil, and canst not look on iniquity: wherefore lookest thou upon them that deal treacherously, [and] holdest thy tongue when the wicked devoureth [the man that is] more righteous than he?",
+          "searchText": "Thou art of purer eyes than to behold evil, and canst not look on iniquity: wherefore lookest thou upon them that deal treacherously, and holdest thy tongue when the wicked devoureth the man that is more righteous than he?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And makest men as the fishes of the sea, as the creeping things, [that have] no ruler over them?",
+          "searchText": "And makest men as the fishes of the sea, as the creeping things, that have no ruler over them?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "They take up all of them with the angle, they catch them in their net, and gather them in their drag: therefore they rejoice and are glad.",
+          "searchText": "They take up all of them with the angle, they catch them in their net, and gather them in their drag: therefore they rejoice and are glad.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Therefore they sacrifice unto their net, and burn incense unto their drag; because by them their portion [is] fat, and their meat plenteous.",
+          "searchText": "Therefore they sacrifice unto their net, and burn incense unto their drag; because by them their portion is fat, and their meat plenteous.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Shall they therefore empty their net, and not spare continually to slay the nations?",
+          "searchText": "Shall they therefore empty their net, and not spare continually to slay the nations?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 20,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved.",
+          "searchText": "I will stand upon my watch, and set me upon the tower, and will watch to see what he will say unto me, and what I shall answer when I am reproved.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And the LORD answered me, and said, Write the vision, and make [it] plain upon tables, that he may run that readeth it.",
+          "searchText": "And the LORD answered me, and said, Write the vision, and make it plain upon tables, that he may run that readeth it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "For the vision [is] yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.",
+          "searchText": "For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Behold, his soul [which] is lifted up is not upright in him: but the just shall live by his faith.",
+          "searchText": "Behold, his soul which is lifted up is not upright in him: but the just shall live by his faith.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Yea also, because he transgresseth by wine, [he is] a proud man, neither keepeth at home, who enlargeth his desire as hell, and [is] as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:",
+          "searchText": "Yea also, because he transgresseth by wine, he is a proud man, neither keepeth at home, who enlargeth his desire as hell, and is as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth [that which is] not his! how long? and to him that ladeth himself with thick clay!",
+          "searchText": "Shall not all these take up a parable against him, and a taunting proverb against him, and say, Woe to him that increaseth that which is not his! how long? and to him that ladeth himself with thick clay!",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, and thou shalt be for booties unto them?",
+          "searchText": "Shall they not rise up suddenly that shall bite thee, and awake that shall vex thee, and thou shalt be for booties unto them?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men\u2019s blood, and [for] the violence of the land, of the city, and of all that dwell therein.",
+          "searchText": "Because thou hast spoiled many nations, all the remnant of the people shall spoil thee; because of men\u2019s blood, and for the violence of the land, of the city, and of all that dwell therein.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Woe to him that coveteth an evil covetousness to his house, that he may set his nest on high, that he may be delivered from the power of evil!",
+          "searchText": "Woe to him that coveteth an evil covetousness to his house, that he may set his nest on high, that he may be delivered from the power of evil!",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Thou hast consulted shame to thy house by cutting off many people, and hast sinned [against] thy soul.",
+          "searchText": "Thou hast consulted shame to thy house by cutting off many people, and hast sinned against thy soul.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "For the stone shall cry out of the wall, and the beam out of the timber shall answer it.",
+          "searchText": "For the stone shall cry out of the wall, and the beam out of the timber shall answer it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!",
+          "searchText": "Woe to him that buildeth a town with blood, and stablisheth a city by iniquity!",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Behold, [is it] not of the LORD of hosts that the people shall labour in the very fire, and the people shall weary themselves for very vanity?",
+          "searchText": "Behold, is it not of the LORD of hosts that the people shall labour in the very fire, and the people shall weary themselves for very vanity?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "For the earth shall be filled with the knowledge of the glory of the LORD, as the waters cover the sea.",
+          "searchText": "For the earth shall be filled with the knowledge of the glory of the LORD, as the waters cover the sea.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Woe unto him that giveth his neighbour drink, that puttest thy bottle to [him], and makest [him] drunken also, that thou mayest look on their nakedness!",
+          "searchText": "Woe unto him that giveth his neighbour drink, that puttest thy bottle to him, and makest him drunken also, that thou mayest look on their nakedness!",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Thou art filled with shame for glory: drink thou also, and let thy foreskin be uncovered: the cup of the LORD\u2019S right hand shall be turned unto thee, and shameful spewing [shall be] on thy glory.",
+          "searchText": "Thou art filled with shame for glory: drink thou also, and let thy foreskin be uncovered: the cup of the LORD\u2019S right hand shall be turned unto thee, and shameful spewing shall be on thy glory.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "For the violence of Lebanon shall cover thee, and the spoil of beasts, [which] made them afraid, because of men\u2019s blood, and for the violence of the land, of the city, and of all that dwell therein.",
+          "searchText": "For the violence of Lebanon shall cover thee, and the spoil of beasts, which made them afraid, because of men\u2019s blood, and for the violence of the land, of the city, and of all that dwell therein.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?",
+          "searchText": "What profiteth the graven image that the maker thereof hath graven it; the molten image, and a teacher of lies, that the maker of his work trusteth therein, to make dumb idols?",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Woe unto him that saith to the wood, Awake; to the dumb stone, Arise, it shall teach! Behold, it [is] laid over with gold and silver, and [there is] no breath at all in the midst of it.",
+          "searchText": "Woe unto him that saith to the wood, Awake; to the dumb stone, Arise, it shall teach! Behold, it is laid over with gold and silver, and there is no breath at all in the midst of it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "But the LORD [is] in his holy temple: let all the earth keep silence before him.",
+          "searchText": "But the LORD is in his holy temple: let all the earth keep silence before him.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 3,
+      "verseCount": 19,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "A prayer of Habakkuk the prophet upon Shigionoth.",
+          "searchText": "A prayer of Habakkuk the prophet upon Shigionoth.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "O LORD, I have heard thy speech, [and] was afraid: O LORD, revive thy work in the midst of the years, in the midst of the years make known; in wrath remember mercy.",
+          "searchText": "O LORD, I have heard thy speech, and was afraid: O LORD, revive thy work in the midst of the years, in the midst of the years make known; in wrath remember mercy.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "God came from Teman, and the Holy One from mount Paran. Selah. His glory covered the heavens, and the earth was full of his praise.",
+          "searchText": "God came from Teman, and the Holy One from mount Paran. Selah. His glory covered the heavens, and the earth was full of his praise.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And [his] brightness was as the light; he had horns [coming] out of his hand: and there [was] the hiding of his power.",
+          "searchText": "And his brightness was as the light; he had horns coming out of his hand: and there was the hiding of his power.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Before him went the pestilence, and burning coals went forth at his feet.",
+          "searchText": "Before him went the pestilence, and burning coals went forth at his feet.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "He stood, and measured the earth: he beheld, and drove asunder the nations; and the everlasting mountains were scattered, the perpetual hills did bow: his ways [are] everlasting.",
+          "searchText": "He stood, and measured the earth: he beheld, and drove asunder the nations; and the everlasting mountains were scattered, the perpetual hills did bow: his ways are everlasting.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "I saw the tents of Cushan in affliction: [and] the curtains of the land of Midian did tremble.",
+          "searchText": "I saw the tents of Cushan in affliction: and the curtains of the land of Midian did tremble.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Was the LORD displeased against the rivers? [was] thine anger against the rivers? [was] thy wrath against the sea, that thou didst ride upon thine horses [and] thy chariots of salvation?",
+          "searchText": "Was the LORD displeased against the rivers? was thine anger against the rivers? was thy wrath against the sea, that thou didst ride upon thine horses and thy chariots of salvation?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Thy bow was made quite naked, [according] to the oaths of the tribes, [even thy] word. Selah. Thou didst cleave the earth with rivers.",
+          "searchText": "Thy bow was made quite naked, according to the oaths of the tribes, even thy word. Selah. Thou didst cleave the earth with rivers.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "The mountains saw thee, [and] they trembled: the overflowing of the water passed by: the deep uttered his voice, [and] lifted up his hands on high.",
+          "searchText": "The mountains saw thee, and they trembled: the overflowing of the water passed by: the deep uttered his voice, and lifted up his hands on high.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "The sun [and] moon stood still in their habitation: at the light of thine arrows they went, [and] at the shining of thy glittering spear.",
+          "searchText": "The sun and moon stood still in their habitation: at the light of thine arrows they went, and at the shining of thy glittering spear.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Thou didst march through the land in indignation, thou didst thresh the heathen in anger.",
+          "searchText": "Thou didst march through the land in indignation, thou didst thresh the heathen in anger.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Thou wentest forth for the salvation of thy people, [even] for salvation with thine anointed; thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck. Selah.",
+          "searchText": "Thou wentest forth for the salvation of thy people, even for salvation with thine anointed; thou woundedst the head out of the house of the wicked, by discovering the foundation unto the neck. Selah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing [was] as to devour the poor secretly.",
+          "searchText": "Thou didst strike through with his staves the head of his villages: they came out as a whirlwind to scatter me: their rejoicing was as to devour the poor secretly.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Thou didst walk through the sea with thine horses, [through] the heap of great waters.",
+          "searchText": "Thou didst walk through the sea with thine horses, through the heap of great waters.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.",
+          "searchText": "When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Although the fig tree shall not blossom, neither [shall] fruit [be] in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and [there shall be] no herd in the stalls:",
+          "searchText": "Although the fig tree shall not blossom, neither shall fruit be in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and there shall be no herd in the stalls:",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Yet I will rejoice in the LORD, I will joy in the God of my salvation.",
+          "searchText": "Yet I will rejoice in the LORD, I will joy in the God of my salvation.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "The LORD God [is] my strength, and he will make my feet like hinds\u2019 [feet], and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.",
+          "searchText": "The LORD God is my strength, and he will make my feet like hinds\u2019 feet, and he will make me to walk upon mine high places. To the chief singer on my stringed instruments.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}

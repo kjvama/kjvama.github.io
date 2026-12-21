@@ -1,0 +1,151 @@
+{
+  "groups": [
+    {
+      "GroupNo": 1,
+      "UrlActionName": "Law",
+      "EnglishName": "Law",
+      "KoreanName": "\uBAA8\uC138\uC624\uACBD",
+      "DisplayOrder": 1,
+      "Books": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "GroupNo": 2,
+      "UrlActionName": "OT-History",
+      "EnglishName": "OT History",
+      "KoreanName": "\uAD6C\uC57D \uC5ED\uC0AC\uC11C",
+      "DisplayOrder": 2,
+      "Books": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "GroupNo": 3,
+      "UrlActionName": "Wisdom",
+      "EnglishName": "Wisdom",
+      "KoreanName": "\uC2DC\uAC00\uC11C",
+      "DisplayOrder": 3,
+      "Books": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "GroupNo": 4,
+      "UrlActionName": "Major-Prophets",
+      "EnglishName": "Major Prophets",
+      "KoreanName": "\uB300\uC5B8\uC11C\u2160",
+      "DisplayOrder": 4,
+      "Books": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "GroupNo": 5,
+      "UrlActionName": "Minor-Prophets",
+      "EnglishName": "Minor Prophets",
+      "KoreanName": "\uB300\uC5B8\uC11C\u2161",
+      "DisplayOrder": 5,
+      "Books": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    {
+      "GroupNo": 6,
+      "UrlActionName": "NT-History",
+      "EnglishName": "NT History",
+      "KoreanName": "\uC2E0\uC57D \uC5ED\uC0AC\uC11C",
+      "DisplayOrder": 6,
+      "Books": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "GroupNo": 7,
+      "UrlActionName": "Pauline-Epistles",
+      "EnglishName": "Pauline Epistles",
+      "KoreanName": "\uBC14\uC6B8\uC11C\uC2E0",
+      "DisplayOrder": 7,
+      "Books": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "GroupNo": 8,
+      "UrlActionName": "General-Epistles",
+      "EnglishName": "General Epistles",
+      "KoreanName": "\uC77C\uBC18\uC11C\uC2E0",
+      "DisplayOrder": 8,
+      "Books": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    },
+    {
+      "GroupNo": 9,
+      "UrlActionName": "Revelation",
+      "EnglishName": "Revelation",
+      "KoreanName": "\uC694\uD55C\uACC4\uC2DC\uB85D",
+      "DisplayOrder": 9,
+      "Books": [
+        66
+      ]
+    }
+  ]
+}

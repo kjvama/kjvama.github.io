@@ -1,0 +1,369 @@
+{
+  "bookNo": 32,
+  "bookAbbreviation": "Jonah",
+  "bookName": "Jonah",
+  "englishTitle": "JONAH.",
+  "closingNote": null,
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 17,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now the word of the LORD came unto Jonah the son of Amittai, saying,",
+          "searchText": "Now the word of the LORD came unto Jonah the son of Amittai, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.",
+          "searchText": "Arise, go to Nineveh, that great city, and cry against it; for their wickedness is come up before me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "But Jonah rose up to flee unto Tarshish from the presence of the LORD, and went down to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went down into it, to go with them unto Tarshish from the presence of the LORD.",
+          "searchText": "But Jonah rose up to flee unto Tarshish from the presence of the LORD, and went down to Joppa; and he found a ship going to Tarshish: so he paid the fare thereof, and went down into it, to go with them unto Tarshish from the presence of the LORD.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.",
+          "searchText": "But the LORD sent out a great wind into the sea, and there was a mighty tempest in the sea, so that the ship was like to be broken.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Then the mariners were afraid, and cried every man unto his god, and cast forth the wares that [were] in the ship into the sea, to lighten [it] of them. But Jonah was gone down into the sides of the ship; and he lay, and was fast asleep.",
+          "searchText": "Then the mariners were afraid, and cried every man unto his god, and cast forth the wares that were in the ship into the sea, to lighten it of them. But Jonah was gone down into the sides of the ship; and he lay, and was fast asleep.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "So the shipmaster came to him, and said unto him, What meanest thou, O sleeper? arise, call upon thy God, if so be that God will think upon us, that we perish not.",
+          "searchText": "So the shipmaster came to him, and said unto him, What meanest thou, O sleeper? arise, call upon thy God, if so be that God will think upon us, that we perish not.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And they said every one to his fellow, Come, and let us cast lots, that we may know for whose cause this evil [is] upon us. So they cast lots, and the lot fell upon Jonah.",
+          "searchText": "And they said every one to his fellow, Come, and let us cast lots, that we may know for whose cause this evil is upon us. So they cast lots, and the lot fell upon Jonah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Then said they unto him, Tell us, we pray thee, for whose cause this evil [is] upon us; What [is] thine occupation? and whence comest thou? what [is] thy country? and of what people [art] thou?",
+          "searchText": "Then said they unto him, Tell us, we pray thee, for whose cause this evil is upon us; What is thine occupation? and whence comest thou? what is thy country? and of what people art thou?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And he said unto them, I [am] an Hebrew; and I fear the LORD, the God of heaven, which hath made the sea and the dry [land].",
+          "searchText": "And he said unto them, I am an Hebrew; and I fear the LORD, the God of heaven, which hath made the sea and the dry land.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Then were the men exceedingly afraid, and said unto him, Why hast thou done this? For the men knew that he fled from the presence of the LORD, because he had told them.",
+          "searchText": "Then were the men exceedingly afraid, and said unto him, Why hast thou done this? For the men knew that he fled from the presence of the LORD, because he had told them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Then said they unto him, What shall we do unto thee, that the sea may be calm unto us? for the sea wrought, and was tempestuous.",
+          "searchText": "Then said they unto him, What shall we do unto thee, that the sea may be calm unto us? for the sea wrought, and was tempestuous.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And he said unto them, Take me up, and cast me forth into the sea; so shall the sea be calm unto you: for I know that for my sake this great tempest [is] upon you.",
+          "searchText": "And he said unto them, Take me up, and cast me forth into the sea; so shall the sea be calm unto you: for I know that for my sake this great tempest is upon you.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Nevertheless the men rowed hard to bring [it] to the land; but they could not: for the sea wrought, and was tempestuous against them.",
+          "searchText": "Nevertheless the men rowed hard to bring it to the land; but they could not: for the sea wrought, and was tempestuous against them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Wherefore they cried unto the LORD, and said, We beseech thee, O LORD, we beseech thee, let us not perish for this man\u2019s life, and lay not upon us innocent blood: for thou, O LORD, hast done as it pleased thee.",
+          "searchText": "Wherefore they cried unto the LORD, and said, We beseech thee, O LORD, we beseech thee, let us not perish for this man\u2019s life, and lay not upon us innocent blood: for thou, O LORD, hast done as it pleased thee.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.",
+          "searchText": "So they took up Jonah, and cast him forth into the sea: and the sea ceased from her raging.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.",
+          "searchText": "Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.",
+          "searchText": "Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 10,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Then Jonah prayed unto the LORD his God out of the fish\u2019s belly,",
+          "searchText": "Then Jonah prayed unto the LORD his God out of the fish\u2019s belly,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, [and] thou heardest my voice.",
+          "searchText": "And said, I cried by reason of mine affliction unto the LORD, and he heard me; out of the belly of hell cried I, and thou heardest my voice.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "For thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about: all thy billows and thy waves passed over me.",
+          "searchText": "For thou hadst cast me into the deep, in the midst of the seas; and the floods compassed me about: all thy billows and thy waves passed over me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Then I said, I am cast out of thy sight; yet I will look again toward thy holy temple.",
+          "searchText": "Then I said, I am cast out of thy sight; yet I will look again toward thy holy temple.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "The waters compassed me about, [even] to the soul: the depth closed me round about, the weeds were wrapped about my head.",
+          "searchText": "The waters compassed me about, even to the soul: the depth closed me round about, the weeds were wrapped about my head.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "I went down to the bottoms of the mountains; the earth with her bars [was] about me for ever: yet hast thou brought up my life from corruption, O LORD my God.",
+          "searchText": "I went down to the bottoms of the mountains; the earth with her bars was about me for ever: yet hast thou brought up my life from corruption, O LORD my God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple.",
+          "searchText": "When my soul fainted within me I remembered the LORD: and my prayer came in unto thee, into thine holy temple.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "They that observe lying vanities forsake their own mercy.",
+          "searchText": "They that observe lying vanities forsake their own mercy.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay [that] that I have vowed. Salvation [is] of the LORD.",
+          "searchText": "But I will sacrifice unto thee with the voice of thanksgiving; I will pay that that I have vowed. Salvation is of the LORD.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And the LORD spake unto the fish, and it vomited out Jonah upon the dry [land].",
+          "searchText": "And the LORD spake unto the fish, and it vomited out Jonah upon the dry land.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        }
+      ]
+    },
+    {
+      "chapterNo": 3,
+      "verseCount": 10,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "And the word of the LORD came unto Jonah the second time, saying,",
+          "searchText": "And the word of the LORD came unto Jonah the second time, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee.",
+          "searchText": "Arise, go unto Nineveh, that great city, and preach unto it the preaching that I bid thee.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "So Jonah arose, and went unto Nineveh, according to the word of the LORD. Now Nineveh was an exceeding great city of three days\u2019 journey.",
+          "searchText": "So Jonah arose, and went unto Nineveh, according to the word of the LORD. Now Nineveh was an exceeding great city of three days\u2019 journey.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And Jonah began to enter into the city a day\u2019s journey, and he cried, and said, Yet forty days, and Nineveh shall be overthrown.",
+          "searchText": "And Jonah began to enter into the city a day\u2019s journey, and he cried, and said, Yet forty days, and Nineveh shall be overthrown.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.",
+          "searchText": "So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "For word came unto the king of Nineveh, and he arose from his throne, and he laid his robe from him, and covered [him] with sackcloth, and sat in ashes.",
+          "searchText": "For word came unto the king of Nineveh, and he arose from his throne, and he laid his robe from him, and covered him with sackcloth, and sat in ashes.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And he caused [it] to be proclaimed and published through Nineveh by the decree of the king and his nobles, saying, Let neither man nor beast, herd nor flock, taste any thing: let them not feed, nor drink water:",
+          "searchText": "And he caused it to be proclaimed and published through Nineveh by the decree of the king and his nobles, saying, Let neither man nor beast, herd nor flock, taste any thing: let them not feed, nor drink water:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "But let man and beast be covered with sackcloth, and cry mightily unto God: yea, let them turn every one from his evil way, and from the violence that [is] in their hands.",
+          "searchText": "But let man and beast be covered with sackcloth, and cry mightily unto God: yea, let them turn every one from his evil way, and from the violence that is in their hands.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Who can tell [if] God will turn and repent, and turn away from his fierce anger, that we perish not?",
+          "searchText": "Who can tell if God will turn and repent, and turn away from his fierce anger, that we perish not?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did [it] not.",
+          "searchText": "And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did it not.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 4,
+      "verseCount": 11,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "But it displeased Jonah exceedingly, and he was very angry.",
+          "searchText": "But it displeased Jonah exceedingly, and he was very angry.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And he prayed unto the LORD, and said, I pray thee, O LORD, [was] not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou [art] a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.",
+          "searchText": "And he prayed unto the LORD, and said, I pray thee, O LORD, was not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou art a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Therefore now, O LORD, take, I beseech thee, my life from me; for [it is] better for me to die than to live.",
+          "searchText": "Therefore now, O LORD, take, I beseech thee, my life from me; for it is better for me to die than to live.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Then said the LORD, Doest thou well to be angry?",
+          "searchText": "Then said the LORD, Doest thou well to be angry?",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city.",
+          "searchText": "So Jonah went out of the city, and sat on the east side of the city, and there made him a booth, and sat under it in the shadow, till he might see what would become of the city.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "And the LORD God prepared a gourd, and made [it] to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd.",
+          "searchText": "And the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head, to deliver him from his grief. So Jonah was exceeding glad of the gourd.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered.",
+          "searchText": "But God prepared a worm when the morning rose the next day, and it smote the gourd that it withered.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, [It is] better for me to die than to live.",
+          "searchText": "And it came to pass, when the sun did arise, that God prepared a vehement east wind; and the sun beat upon the head of Jonah, that he fainted, and wished in himself to die, and said, It is better for me to die than to live.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, [even] unto death.",
+          "searchText": "And God said to Jonah, Doest thou well to be angry for the gourd? And he said, I do well to be angry, even unto death.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Then said the LORD, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night:",
+          "searchText": "Then said the LORD, Thou hast had pity on the gourd, for the which thou hast not laboured, neither madest it grow; which came up in a night, and perished in a night:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and [also] much cattle?",
+          "searchText": "And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}

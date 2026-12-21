@@ -1,0 +1,614 @@
+{
+  "bookNo": 55,
+  "bookAbbreviation": "2Tim",
+  "bookName": "2 Timothy",
+  "englishTitle": "THE SECOND EPISTLE OF PAUL THE APOSTLE TO TIMOTHY.",
+  "closingNote": "\u00B6 [The second [epistle] unto Timotheus, ordained the first bishop of the church of the Ephesians, was written from Rome, when Paul was brought before Nero the second time.]",
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 18,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Paul, an apostle of Jesus Christ by the will of God, according to the promise of life which is in Christ Jesus,",
+          "searchText": "Paul, an apostle of Jesus Christ by the will of God, according to the promise of life which is in Christ Jesus,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "To Timothy, [my] dearly beloved son: Grace, mercy, [and] peace, from God the Father and Christ Jesus our Lord.",
+          "searchText": "To Timothy, my dearly beloved son: Grace, mercy, and peace, from God the Father and Christ Jesus our Lord.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "I thank God, whom I serve from [my] forefathers with pure conscience, that without ceasing I have remembrance of thee in my prayers night and day;",
+          "searchText": "I thank God, whom I serve from my forefathers with pure conscience, that without ceasing I have remembrance of thee in my prayers night and day;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Greatly desiring to see thee, being mindful of thy tears, that I may be filled with joy;",
+          "searchText": "Greatly desiring to see thee, being mindful of thy tears, that I may be filled with joy;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy grandmother Lois, and thy mother Eunice; and I am persuaded that in thee also.",
+          "searchText": "When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy grandmother Lois, and thy mother Eunice; and I am persuaded that in thee also.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands.",
+          "searchText": "Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 7,
+          "textContent": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+          "searchText": "For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Be not thou therefore ashamed of the testimony of our Lord, nor of me his prisoner: but be thou partaker of the afflictions of the gospel according to the power of God;",
+          "searchText": "Be not thou therefore ashamed of the testimony of our Lord, nor of me his prisoner: but be thou partaker of the afflictions of the gospel according to the power of God;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Who hath saved us, and called [us] with an holy calling, not according to our works, but according to his own purpose and grace, which was given us in Christ Jesus before the world began,",
+          "searchText": "Who hath saved us, and called us with an holy calling, not according to our works, but according to his own purpose and grace, which was given us in Christ Jesus before the world began,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "But is now made manifest by the appearing of our Saviour Jesus Christ, who hath abolished death, and hath brought life and immortality to light through the gospel:",
+          "searchText": "But is now made manifest by the appearing of our Saviour Jesus Christ, who hath abolished death, and hath brought life and immortality to light through the gospel:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Whereunto I am appointed a preacher, and an apostle, and a teacher of the Gentiles.",
+          "searchText": "Whereunto I am appointed a preacher, and an apostle, and a teacher of the Gentiles.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "For the which cause I also suffer these things: nevertheless I am not ashamed: for I know whom I have believed, and am persuaded that he is able to keep that which I have committed unto him against that day.",
+          "searchText": "For the which cause I also suffer these things: nevertheless I am not ashamed: for I know whom I have believed, and am persuaded that he is able to keep that which I have committed unto him against that day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Hold fast the form of sound words, which thou hast heard of me, in faith and love which is in Christ Jesus.",
+          "searchText": "Hold fast the form of sound words, which thou hast heard of me, in faith and love which is in Christ Jesus.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "That good thing which was committed unto thee keep by the Holy Ghost which dwelleth in us.",
+          "searchText": "That good thing which was committed unto thee keep by the Holy Ghost which dwelleth in us.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "This thou knowest, that all they which are in Asia be turned away from me; of whom are Phygellus and Hermogenes.",
+          "searchText": "This thou knowest, that all they which are in Asia be turned away from me; of whom are Phygellus and Hermogenes.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 16,
+          "textContent": "The Lord give mercy unto the house of Onesiphorus; for he oft refreshed me, and was not ashamed of my chain:",
+          "searchText": "The Lord give mercy unto the house of Onesiphorus; for he oft refreshed me, and was not ashamed of my chain:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "But, when he was in Rome, he sought me out very diligently, and found [me].",
+          "searchText": "But, when he was in Rome, he sought me out very diligently, and found me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "The Lord grant unto him that he may find mercy of the Lord in that day: and in how many things he ministered unto me at Ephesus, thou knowest very well.",
+          "searchText": "The Lord grant unto him that he may find mercy of the Lord in that day: and in how many things he ministered unto me at Ephesus, thou knowest very well.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 26,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Thou therefore, my son, be strong in the grace that is in Christ Jesus.",
+          "searchText": "Thou therefore, my son, be strong in the grace that is in Christ Jesus.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.",
+          "searchText": "And the things that thou hast heard of me among many witnesses, the same commit thou to faithful men, who shall be able to teach others also.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Thou therefore endure hardness, as a good soldier of Jesus Christ.",
+          "searchText": "Thou therefore endure hardness, as a good soldier of Jesus Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "No man that warreth entangleth himself with the affairs of [this] life; that he may please him who hath chosen him to be a soldier.",
+          "searchText": "No man that warreth entangleth himself with the affairs of this life; that he may please him who hath chosen him to be a soldier.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And if a man also strive for masteries, [yet] is he not crowned, except he strive lawfully.",
+          "searchText": "And if a man also strive for masteries, yet is he not crowned, except he strive lawfully.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "The husbandman that laboureth must be first partaker of the fruits.",
+          "searchText": "The husbandman that laboureth must be first partaker of the fruits.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Consider what I say; and the Lord give thee understanding in all things.",
+          "searchText": "Consider what I say; and the Lord give thee understanding in all things.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Remember that Jesus Christ of the seed of David was raised from the dead according to my gospel:",
+          "searchText": "Remember that Jesus Christ of the seed of David was raised from the dead according to my gospel:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Wherein I suffer trouble, as an evil doer, [even] unto bonds; but the word of God is not bound.",
+          "searchText": "Wherein I suffer trouble, as an evil doer, even unto bonds; but the word of God is not bound.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Therefore I endure all things for the elect\u2019s sakes, that they may also obtain the salvation which is in Christ Jesus with eternal glory.",
+          "searchText": "Therefore I endure all things for the elect\u2019s sakes, that they may also obtain the salvation which is in Christ Jesus with eternal glory.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "[It is] a faithful saying: For if we be dead with [him], we shall also live with [him]:",
+          "searchText": "It is a faithful saying: For if we be dead with him, we shall also live with him:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "If we suffer, we shall also reign with [him]: if we deny [him], he also will deny us:",
+          "searchText": "If we suffer, we shall also reign with him: if we deny him, he also will deny us:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "If we believe not, [yet] he abideth faithful: he cannot deny himself.",
+          "searchText": "If we believe not, yet he abideth faithful: he cannot deny himself.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Of these things put [them] in remembrance, charging [them] before the Lord that they strive not about words to no profit, [but] to the subverting of the hearers.",
+          "searchText": "Of these things put them in remembrance, charging them before the Lord that they strive not about words to no profit, but to the subverting of the hearers.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.",
+          "searchText": "Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "But shun profane [and] vain babblings: for they will increase unto more ungodliness.",
+          "searchText": "But shun profane and vain babblings: for they will increase unto more ungodliness.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "And their word will eat as doth a canker: of whom is Hymenaeus and Philetus;",
+          "searchText": "And their word will eat as doth a canker: of whom is Hymenaeus and Philetus;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Who concerning the truth have erred, saying that the resurrection is past already; and overthrow the faith of some.",
+          "searchText": "Who concerning the truth have erred, saying that the resurrection is past already; and overthrow the faith of some.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.",
+          "searchText": "Nevertheless the foundation of God standeth sure, having this seal, The Lord knoweth them that are his. And, Let every one that nameth the name of Christ depart from iniquity.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 20,
+          "textContent": "But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.",
+          "searchText": "But in a great house there are not only vessels of gold and of silver, but also of wood and of earth; and some to honour, and some to dishonour.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "If a man therefore purge himself from these, he shall be a vessel unto honour, sanctified, and meet for the master\u2019s use, [and] prepared unto every good work.",
+          "searchText": "If a man therefore purge himself from these, he shall be a vessel unto honour, sanctified, and meet for the master\u2019s use, and prepared unto every good work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "Flee also youthful lusts: but follow righteousness, faith, charity, peace, with them that call on the Lord out of a pure heart.",
+          "searchText": "Flee also youthful lusts: but follow righteousness, faith, charity, peace, with them that call on the Lord out of a pure heart.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 23,
+          "textContent": "But foolish and unlearned questions avoid, knowing that they do gender strifes.",
+          "searchText": "But foolish and unlearned questions avoid, knowing that they do gender strifes.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "And the servant of the Lord must not strive; but be gentle unto all [men], apt to teach, patient,",
+          "searchText": "And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "In meekness instructing those that oppose themselves; if God peradventure will give them repentance to the acknowledging of the truth;",
+          "searchText": "In meekness instructing those that oppose themselves; if God peradventure will give them repentance to the acknowledging of the truth;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "And [that] they may recover themselves out of the snare of the devil, who are taken captive by him at his will.",
+          "searchText": "And that they may recover themselves out of the snare of the devil, who are taken captive by him at his will.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 3,
+      "verseCount": 17,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "This know also, that in the last days perilous times shall come.",
+          "searchText": "This know also, that in the last days perilous times shall come.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,",
+          "searchText": "For men shall be lovers of their own selves, covetous, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Without natural affection, trucebreakers, false accusers, incontinent, fierce, despisers of those that are good,",
+          "searchText": "Without natural affection, trucebreakers, false accusers, incontinent, fierce, despisers of those that are good,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Traitors, heady, highminded, lovers of pleasures more than lovers of God;",
+          "searchText": "Traitors, heady, highminded, lovers of pleasures more than lovers of God;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Having a form of godliness, but denying the power thereof: from such turn away.",
+          "searchText": "Having a form of godliness, but denying the power thereof: from such turn away.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "For of this sort are they which creep into houses, and lead captive silly women laden with sins, led away with divers lusts,",
+          "searchText": "For of this sort are they which creep into houses, and lead captive silly women laden with sins, led away with divers lusts,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Ever learning, and never able to come to the knowledge of the truth.",
+          "searchText": "Ever learning, and never able to come to the knowledge of the truth.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Now as Jannes and Jambres withstood Moses, so do these also resist the truth: men of corrupt minds, reprobate concerning the faith.",
+          "searchText": "Now as Jannes and Jambres withstood Moses, so do these also resist the truth: men of corrupt minds, reprobate concerning the faith.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "But they shall proceed no further: for their folly shall be manifest unto all [men], as theirs also was.",
+          "searchText": "But they shall proceed no further: for their folly shall be manifest unto all men, as theirs also was.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "But thou hast fully known my doctrine, manner of life, purpose, faith, longsuffering, charity, patience,",
+          "searchText": "But thou hast fully known my doctrine, manner of life, purpose, faith, longsuffering, charity, patience,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Persecutions, afflictions, which came unto me at Antioch, at Iconium, at Lystra; what persecutions I endured: but out of [them] all the Lord delivered me.",
+          "searchText": "Persecutions, afflictions, which came unto me at Antioch, at Iconium, at Lystra; what persecutions I endured: but out of them all the Lord delivered me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Yea, and all that will live godly in Christ Jesus shall suffer persecution.",
+          "searchText": "Yea, and all that will live godly in Christ Jesus shall suffer persecution.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "But evil men and seducers shall wax worse and worse, deceiving, and being deceived.",
+          "searchText": "But evil men and seducers shall wax worse and worse, deceiving, and being deceived.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "But continue thou in the things which thou hast learned and hast been assured of, knowing of whom thou hast learned [them];",
+          "searchText": "But continue thou in the things which thou hast learned and hast been assured of, knowing of whom thou hast learned them;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.",
+          "searchText": "And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "All scripture [is] given by inspiration of God, and [is] profitable for doctrine, for reproof, for correction, for instruction in righteousness:",
+          "searchText": "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "That the man of God may be perfect, throughly furnished unto all good works.",
+          "searchText": "That the man of God may be perfect, throughly furnished unto all good works.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 4,
+      "verseCount": 22,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "I charge [thee] therefore before God, and the Lord Jesus Christ, who shall judge the quick and the dead at his appearing and his kingdom;",
+          "searchText": "I charge thee therefore before God, and the Lord Jesus Christ, who shall judge the quick and the dead at his appearing and his kingdom;",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Preach the word; be instant in season, out of season; reprove, rebuke, exhort with all longsuffering and doctrine.",
+          "searchText": "Preach the word; be instant in season, out of season; reprove, rebuke, exhort with all longsuffering and doctrine.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;",
+          "searchText": "For the time will come when they will not endure sound doctrine; but after their own lusts shall they heap to themselves teachers, having itching ears;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And they shall turn away [their] ears from the truth, and shall be turned unto fables.",
+          "searchText": "And they shall turn away their ears from the truth, and shall be turned unto fables.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry.",
+          "searchText": "But watch thou in all things, endure afflictions, do the work of an evangelist, make full proof of thy ministry.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "For I am now ready to be offered, and the time of my departure is at hand.",
+          "searchText": "For I am now ready to be offered, and the time of my departure is at hand.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "I have fought a good fight, I have finished [my] course, I have kept the faith:",
+          "searchText": "I have fought a good fight, I have finished my course, I have kept the faith:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing.",
+          "searchText": "Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Do thy diligence to come shortly unto me:",
+          "searchText": "Do thy diligence to come shortly unto me:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 10,
+          "textContent": "For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.",
+          "searchText": "For Demas hath forsaken me, having loved this present world, and is departed unto Thessalonica; Crescens to Galatia, Titus unto Dalmatia.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.",
+          "searchText": "Only Luke is with me. Take Mark, and bring him with thee: for he is profitable to me for the ministry.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And Tychicus have I sent to Ephesus.",
+          "searchText": "And Tychicus have I sent to Ephesus.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "The cloke that I left at Troas with Carpus, when thou comest, bring [with thee], and the books, [but] especially the parchments.",
+          "searchText": "The cloke that I left at Troas with Carpus, when thou comest, bring with thee, and the books, but especially the parchments.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Alexander the coppersmith did me much evil: the Lord reward him according to his works:",
+          "searchText": "Alexander the coppersmith did me much evil: the Lord reward him according to his works:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Of whom be thou ware also; for he hath greatly withstood our words.",
+          "searchText": "Of whom be thou ware also; for he hath greatly withstood our words.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "At my first answer no man stood with me, but all [men] forsook me: [I pray God] that it may not be laid to their charge.",
+          "searchText": "At my first answer no man stood with me, but all men forsook me: I pray God that it may not be laid to their charge.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Notwithstanding the Lord stood with me, and strengthened me; that by me the preaching might be fully known, and [that] all the Gentiles might hear: and I was delivered out of the mouth of the lion.",
+          "searchText": "Notwithstanding the Lord stood with me, and strengthened me; that by me the preaching might be fully known, and that all the Gentiles might hear: and I was delivered out of the mouth of the lion.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "And the Lord shall deliver me from every evil work, and will preserve [me] unto his heavenly kingdom: to whom [be] glory for ever and ever. Amen.",
+          "searchText": "And the Lord shall deliver me from every evil work, and will preserve me unto his heavenly kingdom: to whom be glory for ever and ever. Amen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Salute Prisca and Aquila, and the household of Onesiphorus.",
+          "searchText": "Salute Prisca and Aquila, and the household of Onesiphorus.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "Erastus abode at Corinth: but Trophimus have I left at Miletum sick.",
+          "searchText": "Erastus abode at Corinth: but Trophimus have I left at Miletum sick.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Do thy diligence to come before winter. Eubulus greeteth thee, and Pudens, and Linus, and Claudia, and all the brethren.",
+          "searchText": "Do thy diligence to come before winter. Eubulus greeteth thee, and Pudens, and Linus, and Claudia, and all the brethren.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "The Lord Jesus Christ [be] with thy spirit. Grace [be] with you. Amen.",
+          "searchText": "The Lord Jesus Christ be with thy spirit. Grace be with you. Amen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}
