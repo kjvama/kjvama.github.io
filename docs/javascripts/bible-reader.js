@@ -380,7 +380,18 @@
     }
   }
 
-  async function showChapter(bookNumber, chapterNumber, targetVerse = null) {
+  function updateReaderUrl(bookNumber, chapterNumber, targetVerse = null, replace = false) {
+    const url = new URL(window.location.href);
+    url.searchParams.set("book", String(bookNumber));
+    url.searchParams.set("chapter", String(chapterNumber));
+    if (targetVerse !== null) url.searchParams.set("verse", String(targetVerse));
+    else url.searchParams.delete("verse");
+    const method = replace ? "replaceState" : "pushState";
+    window.history[method]({ book: bookNumber, chapter: chapterNumber, verse: targetVerse }, "", url);
+  }
+
+  async function showChapter(bookNumber, chapterNumber, targetVerse = null, updateUrl = true) {
+    if (updateUrl) updateReaderUrl(bookNumber, chapterNumber, targetVerse);
     setStatus("Loading Scripture…");
     passage.setAttribute("aria-busy", "true");
     try {
@@ -481,8 +492,20 @@
         if (currentBook) renderChapter(currentBook, currentChapter);
       });
 
-      bookSelect.value = "1";
-      await showChapter(1, 1);
+      const initialUrl = new URL(window.location.href);
+      const requestedBook = Number(initialUrl.searchParams.get("book")) || 1;
+      const requestedChapter = Number(initialUrl.searchParams.get("chapter")) || 1;
+      const requestedVerse = Number(initialUrl.searchParams.get("verse")) || null;
+      const initialBook = Math.min(66, Math.max(1, requestedBook));
+      await showChapter(initialBook, Math.max(1, requestedChapter), requestedVerse, false);
+
+      window.addEventListener("popstate", async () => {
+        const url = new URL(window.location.href);
+        const bookNo = Math.min(66, Math.max(1, Number(url.searchParams.get("book")) || 1));
+        const chapterNo = Math.max(1, Number(url.searchParams.get("chapter")) || 1);
+        const verseNo = Number(url.searchParams.get("verse")) || null;
+        await showChapter(bookNo, chapterNo, verseNo, false);
+      });
     } catch (error) {
       setStatus("The Bible Reading data could not be initialized. " + error.message, true);
     }
