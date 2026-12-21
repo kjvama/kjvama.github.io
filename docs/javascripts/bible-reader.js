@@ -499,23 +499,48 @@
       chapterSelect.addEventListener("change", () => {
         if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value));
       });
-      const goToPreviousChapter = async () => {
+      const navigateChapter = async (direction, readingPosition) => {
         if (!currentBook) return;
-        if (currentChapter > 1) showChapter(currentBook.bookNo, currentChapter - 1);
-        else if (currentBook.bookNo > 1) {
-          const priorBook = await loadBook(currentBook.bookNo - 1);
-          showChapter(priorBook.bookNo, priorBook.chapters.length);
+
+        let bookNumber = currentBook.bookNo;
+        let chapterNumber = currentChapter;
+
+        if (direction === "previous") {
+          if (chapterNumber > 1) {
+            chapterNumber -= 1;
+          } else if (bookNumber > 1) {
+            bookNumber -= 1;
+            const priorBook = await loadBook(bookNumber);
+            chapterNumber = priorBook.chapters.length;
+          } else {
+            return;
+          }
+        } else if (chapterNumber < currentBook.chapters.length) {
+          chapterNumber += 1;
+        } else if (bookNumber < 66) {
+          bookNumber += 1;
+          chapterNumber = 1;
+        } else {
+          return;
         }
+
+        await showChapter(bookNumber, chapterNumber);
+        requestAnimationFrame(() => {
+          const verses = passage.querySelectorAll(".kjv-verse");
+          const targetVerse = readingPosition === "first"
+            ? verses[0]
+            : verses[verses.length - 1];
+          targetVerse?.scrollIntoView({
+            behavior: "smooth",
+            block: readingPosition === "first" ? "start" : "end"
+          });
+        });
       };
-      const goToNextChapter = () => {
-        if (!currentBook) return;
-        if (currentChapter < currentBook.chapters.length) showChapter(currentBook.bookNo, currentChapter + 1);
-        else if (currentBook.bookNo < 66) showChapter(currentBook.bookNo + 1, 1);
-      };
-      previous.addEventListener("click", goToPreviousChapter);
-      topPrevious.addEventListener("click", goToPreviousChapter);
-      next.addEventListener("click", goToNextChapter);
-      topNext.addEventListener("click", goToNextChapter);
+
+      topPrevious.addEventListener("click", () => navigateChapter("previous", "first"));
+      topNext.addEventListener("click", () => navigateChapter("next", "first"));
+      previous.addEventListener("click", () => navigateChapter("previous", "last"));
+      next.addEventListener("click", () => navigateChapter("next", "last"));
       fontDown.addEventListener("click", () => {
         fontSize = Math.max(0.9, Math.round((fontSize - 0.1) * 10) / 10);
         if (currentBook) renderChapter(currentBook, currentChapter);
