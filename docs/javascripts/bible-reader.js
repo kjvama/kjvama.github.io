@@ -20,6 +20,7 @@
   const bookGroups = root.querySelector("#kjv-book-groups");
   const passage = root.querySelector("#kjv-passage");
   const heading = root.querySelector("#kjv-passage-heading");
+  const bottomHeading = root.querySelector("#kjv-passage-heading-bottom");
   const status = root.querySelector("#kjv-status");
   const previous = root.querySelector("#kjv-previous");
   const next = root.querySelector("#kjv-next");
@@ -384,6 +385,7 @@
     }
 
     heading.textContent = book.bookName + " " + chapterNumber;
+    bottomHeading.textContent = heading.textContent;
     passage.style.setProperty("--kjv-reader-font-size", fontSize + "rem");
     fontValue.textContent = Math.round(fontSize * 100) + "%";
     bookSelect.value = String(book.bookNo);
