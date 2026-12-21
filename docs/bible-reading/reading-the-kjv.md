@@ -1,15 +1,36 @@
 # Reading the King James Bible
 
-The King James Bible should be read carefully and in context. A helpful reading practice is to observe what the passage actually says before moving to interpretation or application.
+Select a book and chapter to read the King James Version. The reader uses the original KJVAMA Bible JSON files and preserves their verse wording and paragraph markers.
 
-## A simple reading process
+<div id="kjv-reader" class="kjv-reader-shell">
+  <div class="kjv-reader-controls">
+    <div class="kjv-reader-field">
+      <label for="kjv-book">Book</label>
+      <select id="kjv-book" aria-label="Select Bible book"></select>
+    </div>
+    <div class="kjv-reader-field">
+      <label for="kjv-chapter">Chapter</label>
+      <select id="kjv-chapter" aria-label="Select chapter"></select>
+    </div>
+    <div class="kjv-reader-actions" aria-label="Reading text size">
+      <button id="kjv-font-down" type="button" aria-label="Decrease text size">A−</button>
+      <span id="kjv-font-value">115%</span>
+      <button id="kjv-font-up" type="button" aria-label="Increase text size">A+</button>
+    </div>
+  </div>
 
-1. Read the passage once to understand its general subject.
-2. Read it again and note important words and expressions.
-3. Identify the people, events, and circumstances described.
-4. Compare the passage with its surrounding context.
-5. Write down questions for further study.
+  <div id="kjv-status" role="status" aria-live="polite">Loading Scripture…</div>
+  <h2 id="kjv-passage-heading"></h2>
+  <div id="kjv-passage" aria-live="polite"></div>
+  <div class="kjv-chapter-navigation">
+    <button id="kjv-previous" type="button" disabled>← Previous</button>
+    <button id="kjv-next" type="button" disabled>Next →</button>
+  </div>
 
-## Keep the text central
+  <h2>Browse the Bible</h2>
+  <p>Select any book below to begin reading from its first chapter.</p>
+  <div id="kjv-book-groups" class="kjv-book-groups"></div>
+</div>
 
-Use study aids to support your reading, but return to the biblical passage itself. Distinguish what the text states from questions or conclusions that require further examination.
+<link rel="stylesheet" href="/stylesheets/bible-reader.css">
+<script src="/javascripts/bible-reader.js"></script>
