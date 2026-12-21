@@ -135,3 +135,6 @@
 @media (max-width: 600px) {
   .kjv-search-results.has-results { height: 32rem; max-height: 32rem; }
 }
+
+
+.kjv-search-criteria { margin: 0 0 .35rem; padding: .55rem .7rem; border-radius: .25rem; background: var(--md-code-bg-color); color: var(--md-default-fg-color); font-size: .82rem; font-weight: 600; overflow-wrap: anywhere; }
