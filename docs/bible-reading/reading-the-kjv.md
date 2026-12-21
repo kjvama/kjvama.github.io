@@ -32,5 +32,3 @@ Select a book and chapter to read the King James Version. The reader uses the or
   <div id="kjv-book-groups" class="kjv-book-groups"></div>
 </div>
 
-<link rel="stylesheet" href="/stylesheets/bible-reader.css">
-<script src="/javascripts/bible-reader.js"></script>
