@@ -80,19 +80,23 @@
         passage.append(paragraph);
       }
 
+      const verseLine = document.createElement("span");
+      verseLine.className = "kjv-verse";
+
       if (verse.isItPilcrow) {
         const marker = document.createElement("span");
         marker.className = "kjv-pilcrow";
         marker.setAttribute("aria-label", "Paragraph marker");
         marker.textContent = "¶";
-        paragraph.append(marker);
+        verseLine.append(marker);
       }
 
       const number = document.createElement("sup");
       number.className = "kjv-verse-number";
       number.textContent = String(verse.verseNo);
       number.setAttribute("aria-label", "Verse " + verse.verseNo);
-      paragraph.append(number, document.createTextNode(verse.textContent + " "));
+      verseLine.append(number, document.createTextNode(" " + verse.textContent));
+      paragraph.append(verseLine);
     });
 
     heading.textContent = book.bookName + " " + chapterNumber;
