@@ -318,7 +318,14 @@
 
       const verseLine = document.createElement("span");
       verseLine.className = "kjv-verse";
-      if (targetVerse === verse.verseNo) verseLine.classList.add("kjv-verse-highlight");
+      if (targetVerse === verse.verseNo) {
+        verseLine.classList.add("kjv-verse-highlight");
+        const bookmark = document.createElement("span");
+        bookmark.className = "kjv-verse-bookmark";
+        bookmark.textContent = book.bookName + " " + chapterNumber;
+        bookmark.setAttribute("aria-label", "Current location: " + book.bookName + " chapter " + chapterNumber);
+        verseLine.append(bookmark);
+      }
 
       if (verse.isItPilcrow) {
         const marker = document.createElement("span");
