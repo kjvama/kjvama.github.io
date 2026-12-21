@@ -102,6 +102,7 @@
   }
 
   let searchMatches = [];
+  let submittedSearchCriteria = null;
   let searchPage = 1;
   let searchPageSize = 25;
   const searchPageSizes = [25, 50, 100];
@@ -119,6 +120,12 @@
     searchPage = Math.min(Math.max(searchPage, 1), pageCount);
     const firstResult = (searchPage - 1) * searchPageSize + 1;
     const lastResult = Math.min(searchPage * searchPageSize, total);
+    if (submittedSearchCriteria) {
+      const criteria = document.createElement("p");
+      criteria.className = "kjv-search-criteria";
+      criteria.textContent = `Search: “${submittedSearchCriteria.query}” · ${submittedSearchCriteria.testament} · ${submittedSearchCriteria.book}`;
+      searchResults.append(criteria);
+    }
     const summary = document.createElement("p");
     summary.className = "kjv-search-summary";
     summary.textContent = `${total.toLocaleString()} result${total === 1 ? "" : "s"} found. Showing ${firstResult.toLocaleString()}–${lastResult.toLocaleString()}.`;
@@ -223,7 +230,9 @@
       pagination.append(pageControls, pageSizeControl);
       searchResults.append(pagination);
     }
-    searchStatus.textContent = `Search completed for “${query}”.`;
+    searchStatus.textContent = submittedSearchCriteria
+      ? `Search completed: “${submittedSearchCriteria.query}” · ${submittedSearchCriteria.testament} · ${submittedSearchCriteria.book}.`
+      : `Search completed for “${query}”.`;
   }
 
   function clearSearchResults(message = "Search scope updated. Enter a word or phrase.") {
@@ -239,6 +248,11 @@
   async function searchBible() {
     const query = searchInput.value.trim().replace(/\s+/g, " ");
     const requestId = ++searchRequest;
+    submittedSearchCriteria = {
+      query,
+      testament: searchTestament.options[searchTestament.selectedIndex]?.textContent || "All Testaments",
+      book: searchBook.options[searchBook.selectedIndex]?.textContent || "All Books"
+    };
     searchMatches = [];
     searchPage = 1;
     searchResults.replaceChildren();
