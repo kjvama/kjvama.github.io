@@ -109,6 +109,7 @@
   function renderSearchResults(query) {
     searchResults.replaceChildren();
     const total = searchMatches.length;
+    searchResults.classList.toggle("has-results", total > 0);
     if (!total) {
       searchStatus.textContent = `No results found for “${query}”.`;
       return;
@@ -230,6 +231,7 @@
     searchMatches = [];
     searchPage = 1;
     searchResults.replaceChildren();
+    searchResults.classList.remove("has-results");
     searchStatus.textContent = message;
     searchButton.disabled = false;
   }
@@ -240,6 +242,7 @@
     searchMatches = [];
     searchPage = 1;
     searchResults.replaceChildren();
+    searchResults.classList.remove("has-results");
     if (query.length < 2) {
       searchStatus.textContent = "Enter at least 2 characters to search.";
       searchButton.disabled = false;
