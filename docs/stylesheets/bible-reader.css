@@ -13,7 +13,7 @@
 #kjv-passage-heading { margin: 2rem 0 1.2rem; text-align: center; font-family: Georgia, serif; font-weight: 400; }
 #kjv-passage { --kjv-reader-font-size: 1.15rem; max-width: 52rem; margin: 0 auto; font-family: Georgia, 'Times New Roman', serif; font-size: var(--kjv-reader-font-size); line-height: 1.9; }
 .kjv-paragraph { margin: 0 0 1.15rem; text-indent: 0; }
-.kjv-verse { display: block; text-indent: 0; }
+.kjv-verse { display: block; padding-left: 1.25em; text-indent: -1.25em; }
 .kjv-verse-number { margin-right: .25rem; color: var(--md-default-fg-color--light); font-family: var(--md-text-font-family); font-size: .62em; font-weight: 700; vertical-align: super; }
 .kjv-pilcrow { margin-left: -1.35rem; margin-right: .35rem; color: var(--md-default-fg-color--light); font-size: .8em; }
 .kjv-chapter-navigation { display: flex; justify-content: space-between; gap: .75rem; max-width: 52rem; margin: 2rem auto; }
