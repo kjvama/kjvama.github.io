@@ -123,6 +123,11 @@
     summary.textContent = `${total.toLocaleString()} result${total === 1 ? "" : "s"} found. Showing ${firstResult.toLocaleString()}–${lastResult.toLocaleString()}.`;
     searchResults.append(summary);
 
+    const resultList = document.createElement("div");
+    resultList.className = "kjv-search-result-list";
+    resultList.append(summary);
+    searchResults.append(resultList);
+
     searchMatches.slice(firstResult - 1, lastResult).forEach((match) => {
       const button = document.createElement("button");
       button.type = "button";
@@ -137,7 +142,7 @@
         await showChapter(match.bookNo, match.chapterNo, match.verseNo);
         heading.scrollIntoView({ behavior: "smooth", block: "start" });
       });
-      searchResults.append(button);
+      resultList.append(button);
     });
 
     if (pageCount > 1 || total > 25) {
