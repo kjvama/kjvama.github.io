@@ -23,6 +23,8 @@
   const status = root.querySelector("#kjv-status");
   const previous = root.querySelector("#kjv-previous");
   const next = root.querySelector("#kjv-next");
+  const topPrevious = root.querySelector("#kjv-previous-top");
+  const topNext = root.querySelector("#kjv-next-top");
   const fontDown = root.querySelector("#kjv-font-down");
   const fontUp = root.querySelector("#kjv-font-up");
   const fontValue = root.querySelector("#kjv-font-value");
@@ -386,8 +388,12 @@
     fontValue.textContent = Math.round(fontSize * 100) + "%";
     bookSelect.value = String(book.bookNo);
     chapterSelect.value = String(chapterNumber);
-    previous.disabled = book.bookNo === 1 && chapterNumber === 1;
-    next.disabled = book.bookNo === 66 && chapterNumber === book.chapters.length;
+    const atFirstChapter = book.bookNo === 1 && chapterNumber === 1;
+    const atLastChapter = book.bookNo === 66 && chapterNumber === book.chapters.length;
+    previous.disabled = atFirstChapter;
+    next.disabled = atLastChapter;
+    topPrevious.disabled = atFirstChapter;
+    topNext.disabled = atLastChapter;
     currentBook = book;
     currentChapter = chapterNumber;
     setStatus("");
@@ -491,19 +497,23 @@
       chapterSelect.addEventListener("change", () => {
         if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value));
       });
-      previous.addEventListener("click", async () => {
+      const goToPreviousChapter = async () => {
         if (!currentBook) return;
         if (currentChapter > 1) showChapter(currentBook.bookNo, currentChapter - 1);
         else if (currentBook.bookNo > 1) {
           const priorBook = await loadBook(currentBook.bookNo - 1);
           showChapter(priorBook.bookNo, priorBook.chapters.length);
         }
-      });
-      next.addEventListener("click", () => {
+      };
+      const goToNextChapter = () => {
         if (!currentBook) return;
         if (currentChapter < currentBook.chapters.length) showChapter(currentBook.bookNo, currentChapter + 1);
         else if (currentBook.bookNo < 66) showChapter(currentBook.bookNo + 1, 1);
-      });
+      };
+      previous.addEventListener("click", goToPreviousChapter);
+      topPrevious.addEventListener("click", goToPreviousChapter);
+      next.addEventListener("click", goToNextChapter);
+      topNext.addEventListener("click", goToNextChapter);
       fontDown.addEventListener("click", () => {
         fontSize = Math.max(0.9, Math.round((fontSize - 0.1) * 10) / 10);
         if (currentBook) renderChapter(currentBook, currentChapter);
