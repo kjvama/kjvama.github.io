@@ -324,12 +324,12 @@
         bookmark.className = "kjv-verse-bookmark";
         const bookLabel = document.createElement("span");
         bookLabel.className = "kjv-verse-bookmark-book";
-        bookLabel.textContent = "Book: " + (book.bookAbbreviation || book.bookName);
+        bookLabel.textContent = "Book: " + book.bookName;
         const chapterLabel = document.createElement("span");
         chapterLabel.className = "kjv-verse-bookmark-chapter";
-        chapterLabel.textContent = "Chap.: " + chapterNumber;
+        chapterLabel.textContent = "Chapter: " + chapterNumber;
         bookmark.append(bookLabel, chapterLabel);
-        bookmark.setAttribute("aria-label", "Current location: " + (book.bookAbbreviation || book.bookName) + ", chapter " + chapterNumber);
+        bookmark.setAttribute("aria-label", "Current location: " + book.bookName + ", chapter " + chapterNumber);
         verseLine.append(bookmark);
       }
 
