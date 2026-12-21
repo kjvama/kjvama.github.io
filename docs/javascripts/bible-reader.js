@@ -30,7 +30,7 @@
   let groups = [];
   let currentBook = null;
   let currentChapter = 1;
-  let fontSize = 1.15;
+  let fontSize = 1.25;
 
   const fileName = (number) => String(number).padStart(2, "0") + "-" + books[number - 1] + ".json";
 
