@@ -82,7 +82,7 @@
     for (let number = first; number <= last; number += 1) {
       const option = document.createElement("option");
       option.value = String(number);
-      option.textContent = books[number - 1].replace(/(^|-)\\w/g, (part) => part.toUpperCase()).replace(/-/g, " ");
+      option.textContent = books[number - 1].replace(/(^|-)\w/g, (part) => part.toUpperCase()).replace(/-/g, " ");
       searchBook.append(option);
     }
     searchBook.value = [...searchBook.options].some((option) => option.value === previousValue) ? previousValue : "all";
