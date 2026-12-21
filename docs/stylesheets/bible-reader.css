@@ -11,12 +11,12 @@
 #kjv-status[hidden] { display: none; }
 #kjv-status.is-error { border-left-color: var(--md-accent-fg-color); }
 #kjv-passage-heading { margin: 2rem 0 1.2rem; text-align: center; font-family: Georgia, serif; font-weight: 400; }
-#kjv-passage { --kjv-reader-font-size: 1.15rem; max-width: 52rem; margin: 0 auto; font-family: Georgia, 'Times New Roman', serif; font-size: var(--kjv-reader-font-size); line-height: 1.9; }
+#kjv-passage { --kjv-reader-font-size: 1.25rem; max-width: 52rem; margin: 0 auto; font-family: Georgia, 'Times New Roman', serif; font-size: var(--kjv-reader-font-size); line-height: 1.9; }
 .kjv-paragraph { margin: 0 0 1.15rem; text-indent: 0; }
 .kjv-verse { position: relative; display: grid; grid-template-columns: 1.05em minmax(0, 1fr); column-gap: 0; align-items: start; text-indent: 0; }
 .kjv-verse-number { display: block; position: static; width: auto; margin: .28em 0 0; color: var(--md-default-fg-color--light); font-family: var(--md-text-font-family); font-size: .62em; font-weight: 700; line-height: 1; text-align: right; }
 .kjv-verse-text { display: block; min-width: 0; }
-.kjv-pilcrow { position: absolute; top: .28em; left: -1.45em; width: 1em; margin: 0; color: var(--md-default-fg-color--light); font-size: .8em; line-height: 1; text-align: right; }
+.kjv-pilcrow { position: absolute; top: .28em; left: -1.15em; width: 1em; margin: 0; color: var(--md-default-fg-color--light); font-size: .8em; line-height: 1; text-align: right; }
 .kjv-chapter-navigation { display: flex; justify-content: space-between; gap: .75rem; max-width: 52rem; margin: 2rem auto; }
 .kjv-book-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin-top: 2rem; }
 .kjv-book-group { padding: .85rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .35rem; }
@@ -24,4 +24,4 @@
 .kjv-book-list { display: flex; flex-wrap: wrap; gap: .35rem; }
 .kjv-book-button { padding: .25rem .45rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .2rem; background: transparent; color: var(--md-default-fg-color); font-size: .75rem; cursor: pointer; }
 .kjv-book-button:hover, .kjv-reader-actions button:hover, .kjv-chapter-navigation button:hover { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
-@media (max-width: 600px) { .kjv-reader-controls { align-items: stretch; } .kjv-reader-field { flex-basis: 100%; } #kjv-passage { font-size: min(var(--kjv-reader-font-size), 1.12rem); } .kjv-paragraph { text-indent: 0; } }
+@media (max-width: 600px) { .kjv-reader-controls { align-items: stretch; } .kjv-reader-field { flex-basis: 100%; } #kjv-passage { font-size: min(var(--kjv-reader-font-size), 1.22rem); } .kjv-paragraph { text-indent: 0; } }
