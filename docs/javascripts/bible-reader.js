@@ -133,7 +133,6 @@
 
     const resultList = document.createElement("div");
     resultList.className = "kjv-search-result-list";
-    resultList.append(summary);
     searchResults.append(resultList);
 
     searchMatches.slice(firstResult - 1, lastResult).forEach((match) => {
