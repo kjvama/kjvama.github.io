@@ -19,7 +19,8 @@
 .kjv-search-result strong { color: var(--md-primary-fg-color); font-size: .8rem; }
 .kjv-search-result span { font-family: Georgia, 'Times New Roman', serif; font-size: .9rem; line-height: 1.5; }
 .kjv-verse-highlight { position: relative; border-radius: .2rem; background: var(--md-code-bg-color); outline: 2px solid var(--md-primary-fg-color--light); }
-.kjv-verse-bookmark { position: absolute; top: 0; right: 100%; z-index: 1; display: block; width: max-content; max-width: 12rem; margin-right: .12rem; padding: .12em .45em; border: 1px solid var(--md-default-fg-color--lighter); border-right: 0; border-radius: .2rem 0 0 .2rem; background: var(--md-code-bg-color); color: var(--md-default-fg-color); font-family: var(--md-text-font-family); font-size: .58em; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.kjv-verse-bookmark { position: absolute; top: 0; right: 100%; z-index: 1; display: flex; flex-direction: column; justify-content: center; gap: .12em; box-sizing: border-box; width: 7.6rem; min-height: 3.15em; margin-right: .12rem; padding: .35em .45em; border: 1px solid var(--md-default-fg-color--lighter); border-right: 0; border-radius: .2rem 0 0 .2rem; background: var(--md-code-bg-color); color: var(--md-default-fg-color); font-family: var(--md-text-font-family); font-size: .58em; font-weight: 700; line-height: 1.35; white-space: nowrap; text-align: left; }
+.kjv-verse-bookmark-book, .kjv-verse-bookmark-chapter { display: block; min-height: 1.35em; }
 .kjv-reader-shell { margin: 1.5rem 0 2rem; }
 .kjv-reader-controls { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; padding: 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .5rem; background: var(--md-code-bg-color); }
 .kjv-reader-field { display: flex; flex-direction: column; gap: .3rem; min-width: 9rem; flex: 1 1 10rem; }
