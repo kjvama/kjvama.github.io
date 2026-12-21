@@ -429,10 +429,14 @@
       populateSearchBooks();
       searchTestament.addEventListener("change", () => {
         populateSearchBooks();
-        clearSearchResults("Testament changed. Enter a word or phrase to search the selected scope.");
+        if (searchMatches.length) {
+          searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
+        }
       });
       searchBook.addEventListener("change", () => {
-        clearSearchResults("Book selection changed. Enter a word or phrase to search the selected scope.");
+        if (searchMatches.length) {
+          searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
+        }
       });
       searchButton.addEventListener("click", searchBible);
       searchInput.addEventListener("keydown", (event) => {
