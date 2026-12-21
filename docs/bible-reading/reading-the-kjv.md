@@ -5,6 +5,22 @@ Select a book and chapter to read the King James Version. The reader uses the or
 <div id="kjv-reader" class="kjv-reader-shell">
   <section class="kjv-bible-search" aria-label="Search the King James Bible">
     <label for="kjv-search-input">Search the King James Bible</label>
+    <div class="kjv-bible-search-filters">
+      <div class="kjv-search-filter">
+        <label for="kjv-search-testament">Testament</label>
+        <select id="kjv-search-testament">
+          <option value="all">Old &amp; New Testament</option>
+          <option value="ot">Old Testament</option>
+          <option value="nt">New Testament</option>
+        </select>
+      </div>
+      <div class="kjv-search-filter">
+        <label for="kjv-search-book">Book</label>
+        <select id="kjv-search-book">
+          <option value="all">All Books</option>
+        </select>
+      </div>
+    </div>
     <div class="kjv-bible-search-row">
       <input id="kjv-search-input" type="search" placeholder="Enter a word or phrase..." autocomplete="off">
       <button id="kjv-search-button" type="button">Search</button>
