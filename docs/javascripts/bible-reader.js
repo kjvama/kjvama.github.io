@@ -103,7 +103,8 @@
 
   let searchMatches = [];
   let searchPage = 1;
-  const searchPageSize = 50;
+  let searchPageSize = 25;
+  const searchPageSizes = [25, 50, 100];
 
   function renderSearchResults(query) {
     searchResults.replaceChildren();
@@ -115,15 +116,14 @@
 
     const pageCount = Math.ceil(total / searchPageSize);
     searchPage = Math.min(Math.max(searchPage, 1), pageCount);
-    const summary = document.createElement("p");
-    summary.className = "kjv-search-summary";
     const firstResult = (searchPage - 1) * searchPageSize + 1;
     const lastResult = Math.min(searchPage * searchPageSize, total);
+    const summary = document.createElement("p");
+    summary.className = "kjv-search-summary";
     summary.textContent = `${total.toLocaleString()} result${total === 1 ? "" : "s"} found. Showing ${firstResult.toLocaleString()}–${lastResult.toLocaleString()}.`;
     searchResults.append(summary);
 
-    const pageResults = searchMatches.slice(firstResult - 1, lastResult);
-    pageResults.forEach((match) => {
+    searchMatches.slice(firstResult - 1, lastResult).forEach((match) => {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "kjv-search-result";
@@ -140,28 +140,81 @@
       searchResults.append(button);
     });
 
-    if (pageCount > 1) {
-      const pagination = document.createElement("div");
+    if (pageCount > 1 || total > 25) {
+      const pagination = document.createElement("nav");
       pagination.className = "kjv-search-pagination";
-      const previousPage = document.createElement("button");
-      previousPage.type = "button";
-      previousPage.textContent = "← Previous";
-      previousPage.disabled = searchPage === 1;
-      previousPage.addEventListener("click", () => {
-        searchPage -= 1;
+      pagination.setAttribute("aria-label", "Search result pages");
+      const pageControls = document.createElement("div");
+      pageControls.className = "kjv-search-page-controls";
+
+      const addPageButton = (label, page, options = {}) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = label;
+        button.disabled = Boolean(options.disabled);
+        if (options.current) {
+          button.className = "is-current";
+          button.setAttribute("aria-current", "page");
+        }
+        button.addEventListener("click", () => {
+          searchPage = page;
+          renderSearchResults(query);
+        });
+        pageControls.append(button);
+      };
+
+      addPageButton("«", 1, { disabled: searchPage === 1 });
+      addPageButton("‹", searchPage - 1, { disabled: searchPage === 1 });
+
+      const windowSize = 5;
+      let firstPage = Math.max(1, searchPage - Math.floor(windowSize / 2));
+      let lastPage = Math.min(pageCount, firstPage + windowSize - 1);
+      firstPage = Math.max(1, lastPage - windowSize + 1);
+
+      if (firstPage > 1) {
+        addPageButton("1", 1);
+        if (firstPage > 2) {
+          const ellipsis = document.createElement("span");
+          ellipsis.textContent = "…";
+          ellipsis.className = "kjv-search-ellipsis";
+          pageControls.append(ellipsis);
+        }
+      }
+      for (let page = firstPage; page <= lastPage; page += 1) {
+        addPageButton(String(page), page, { current: page === searchPage });
+      }
+      if (lastPage < pageCount) {
+        if (lastPage < pageCount - 1) {
+          const ellipsis = document.createElement("span");
+          ellipsis.textContent = "…";
+          ellipsis.className = "kjv-search-ellipsis";
+          pageControls.append(ellipsis);
+        }
+        addPageButton(String(pageCount), pageCount);
+      }
+
+      addPageButton("›", searchPage + 1, { disabled: searchPage === pageCount });
+      addPageButton("»", pageCount, { disabled: searchPage === pageCount });
+
+      const pageSizeControl = document.createElement("label");
+      pageSizeControl.className = "kjv-search-page-size";
+      pageSizeControl.textContent = "Results per page";
+      const pageSizeSelect = document.createElement("select");
+      pageSizeSelect.setAttribute("aria-label", "Results per page");
+      searchPageSizes.forEach((size) => {
+        const option = document.createElement("option");
+        option.value = String(size);
+        option.textContent = String(size);
+        pageSizeSelect.append(option);
+      });
+      pageSizeSelect.value = String(searchPageSize);
+      pageSizeSelect.addEventListener("change", () => {
+        searchPageSize = Number(pageSizeSelect.value);
+        searchPage = 1;
         renderSearchResults(query);
       });
-      const pageLabel = document.createElement("span");
-      pageLabel.textContent = `Page ${searchPage.toLocaleString()} of ${pageCount.toLocaleString()}`;
-      const nextPage = document.createElement("button");
-      nextPage.type = "button";
-      nextPage.textContent = "Next →";
-      nextPage.disabled = searchPage === pageCount;
-      nextPage.addEventListener("click", () => {
-        searchPage += 1;
-        renderSearchResults(query);
-      });
-      pagination.append(previousPage, pageLabel, nextPage);
+      pageSizeControl.append(pageSizeSelect);
+      pagination.append(pageControls, pageSizeControl);
       searchResults.append(pagination);
     }
     searchStatus.textContent = `Search completed for “${query}”.`;
