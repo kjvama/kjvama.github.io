@@ -1,5 +1,9 @@
 .kjv-bible-search { margin: 0 0 1.25rem; padding: 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .5rem; }
 .kjv-bible-search > label { display: block; margin-bottom: .45rem; font-size: .85rem; font-weight: 700; }
+.kjv-bible-search-filters { display: flex; flex-wrap: wrap; gap: .65rem; margin-bottom: .65rem; }
+.kjv-search-filter { display: flex; flex: 1 1 11rem; flex-direction: column; gap: .3rem; }
+.kjv-search-filter label { font-size: .75rem; font-weight: 700; color: var(--md-default-fg-color--light); }
+.kjv-search-filter select { width: 100%; min-height: 2.5rem; padding: .4rem .6rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .25rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
 .kjv-bible-search-row { display: flex; gap: .5rem; }
 .kjv-bible-search-row input { flex: 1 1 auto; min-width: 0; min-height: 2.5rem; padding: .45rem .65rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .25rem; background: var(--md-default-bg-color); color: var(--md-default-fg-color); }
 .kjv-bible-search-row button { padding: .4rem .9rem; border: 1px solid var(--md-primary-fg-color); border-radius: .25rem; background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); cursor: pointer; }
