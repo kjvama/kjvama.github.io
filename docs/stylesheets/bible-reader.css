@@ -164,3 +164,11 @@
   line-height: 1;
   text-align: right;
 }
+
+
+.kjv-chapter-navigation-top {
+  margin: .9rem auto 0;
+}
+.kjv-chapter-navigation-top + #kjv-status {
+  margin-top: .75rem;
+}
