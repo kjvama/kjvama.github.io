@@ -6,6 +6,10 @@ copyright: "&copy; 2026 KJVAMA. All rights reserved."
 
 extra_css:
   - stylesheets/kjvama.css
+  - stylesheets/bible-reader.css
+
+extra_javascript:
+  - javascripts/bible-reader.js
 
 theme:
   name: material
