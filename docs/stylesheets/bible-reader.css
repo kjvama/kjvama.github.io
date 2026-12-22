@@ -277,3 +277,15 @@
 #kjv-passage .kjv-verse-bookmark {
   cursor: default;
 }
+
+
+/* Chapter headings: use a larger serif face with lining numerals. */
+#kjv-passage-heading,
+#kjv-passage-heading-bottom {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+  line-height: 1.25;
+}
