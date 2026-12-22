@@ -365,24 +365,50 @@
   // Return true only when the pointer is over a visible, non-whitespace text glyph.
   function isPointOnVerseText(event, verseText) {
     if (!verseText) return false;
+
+    // Treat each rendered text line as one continuous text area, from the
+    // first visible character to the last. This includes spaces between words.
     const walker = document.createTreeWalker(verseText, NodeFilter.SHOW_TEXT);
+    const lineRects = [];
     let node;
+
     while ((node = walker.nextNode())) {
       const value = node.nodeValue || "";
       const range = document.createRange();
+
       for (let index = 0; index < value.length; index += 1) {
         if (/\s/.test(value[index])) continue;
+
         range.setStart(node, index);
         range.setEnd(node, index + 1);
+
         for (const rect of range.getClientRects()) {
-          if (
-            event.clientX >= rect.left && event.clientX <= rect.right &&
-            event.clientY >= rect.top && event.clientY <= rect.bottom
-          ) return true;
+          if (rect.width <= 0 || rect.height <= 0) continue;
+
+          let line = lineRects.find((item) =>
+            Math.abs(item.top - rect.top) <= 2 &&
+            Math.abs(item.bottom - rect.bottom) <= 2
+          );
+
+          if (!line) {
+            line = { left: rect.left, right: rect.right, top: rect.top, bottom: rect.bottom };
+            lineRects.push(line);
+          } else {
+            line.left = Math.min(line.left, rect.left);
+            line.right = Math.max(line.right, rect.right);
+            line.top = Math.min(line.top, rect.top);
+            line.bottom = Math.max(line.bottom, rect.bottom);
+          }
         }
       }
     }
-    return false;
+
+    return lineRects.some((line) =>
+      event.clientX >= line.left &&
+      event.clientX <= line.right &&
+      event.clientY >= line.top &&
+      event.clientY <= line.bottom
+    );
   }
 
   // The selected binder panel is a visual state, never a verse-selection target.
