@@ -274,12 +274,18 @@
       const selectedBooks = getSearchBookNumbers();
       const corpus = await loadSearchCorpus(requestId, selectedBooks);
       if (!corpus || requestId !== searchRequest) return;
-      const needle = query.replace(/[\[\]]/g, "").toLocaleLowerCase();
+      const normalizeSearchText = (value) =>
+        value.toLocaleLowerCase().replace(/[^a-z]+/g, " ").trim().replace(/\s+/g, " ");
+      const needle = normalizeSearchText(query);
+      if (needle.length < 2) {
+        searchStatus.textContent = "Enter at least 2 English letters to search.";
+        return;
+      }
       for (const book of corpus) {
         if (requestId !== searchRequest) return;
         for (const chapter of book.chapters) {
           for (const verse of chapter.verses) {
-            const searchableText = (verse.searchText || verse.textContent || "").replace(/[\[\]]/g, "").toLocaleLowerCase();
+            const searchableText = normalizeSearchText(verse.searchText || verse.textContent || "");
             if (searchableText.includes(needle)) {
               searchMatches.push({
                 bookNo: book.bookNo, bookName: book.bookName,
@@ -617,6 +623,10 @@
       });
 
       searchButton.addEventListener("click", searchBible);
+      const searchHint = document.createElement("p");
+      searchHint.className = "kjv-search-hint";
+      searchHint.textContent = "Letters only. Numbers and symbols ignored.";
+      searchInput.closest(".kjv-bible-search-row")?.insertAdjacentElement("afterend", searchHint);
       searchInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") searchBible();
       });
