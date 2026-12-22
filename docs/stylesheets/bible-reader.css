@@ -269,11 +269,14 @@
 }
 
 
-/* Verse selection: only non-text portions of each verse act as the selection target. */
+/* Keep the verse layout stable while giving the text more breathing room. */
 #kjv-passage .kjv-verse {
-  cursor: pointer;
+  box-sizing: border-box;
+  padding: .14em .65em .14em 0;
+  cursor: default;
 }
 
+#kjv-passage .kjv-verse-number,
 #kjv-passage .kjv-verse-text {
   cursor: text;
 }
