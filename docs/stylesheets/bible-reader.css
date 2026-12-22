@@ -202,7 +202,7 @@
   margin-top: 1.55em;
   margin-bottom: 1.55em;
   padding: 0;
-  grid-template-columns: 2.8em minmax(0, 1fr);
+  grid-template-columns: 1.7em 1.2em minmax(0, 1fr);
   border: 0;
   border-radius: 0;
   outline: none;
