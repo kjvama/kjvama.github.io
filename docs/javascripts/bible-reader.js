@@ -499,7 +499,7 @@
       chapterSelect.addEventListener("change", () => {
         if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value));
       });
-      const navigateChapter = async (direction, readingPosition) => {
+      const navigateChapter = async (direction, navigationArea) => {
         if (!currentBook) return;
 
         let bookNumber = currentBook.bookNo;
@@ -526,21 +526,20 @@
 
         await showChapter(bookNumber, chapterNumber);
         requestAnimationFrame(() => {
-          const verses = passage.querySelectorAll(".kjv-verse");
-          const targetVerse = readingPosition === "first"
-            ? verses[0]
-            : verses[verses.length - 1];
-          targetVerse?.scrollIntoView({
+          const anchor = navigationArea === "top"
+            ? root.querySelector("#kjv-reader-controls")
+            : root.querySelector("#kjv-browse-heading");
+          anchor?.scrollIntoView({
             behavior: "smooth",
-            block: readingPosition === "first" ? "start" : "end"
+            block: navigationArea === "top" ? "start" : "end"
           });
         });
       };
 
-      topPrevious.addEventListener("click", () => navigateChapter("previous", "first"));
-      topNext.addEventListener("click", () => navigateChapter("next", "first"));
-      previous.addEventListener("click", () => navigateChapter("previous", "last"));
-      next.addEventListener("click", () => navigateChapter("next", "last"));
+      topPrevious.addEventListener("click", () => navigateChapter("previous", "top"));
+      topNext.addEventListener("click", () => navigateChapter("next", "top"));
+      previous.addEventListener("click", () => navigateChapter("previous", "bottom"));
+      next.addEventListener("click", () => navigateChapter("next", "bottom"));
       fontDown.addEventListener("click", () => {
         fontSize = Math.max(0.9, Math.round((fontSize - 0.1) * 10) / 10);
         if (currentBook) renderChapter(currentBook, currentChapter);
