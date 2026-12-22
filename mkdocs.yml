@@ -44,8 +44,6 @@ nav:
   - Bible Study:
       - Overview: bible-study/index.md
       - Study Approach: bible-study/study-approach.md
-  - English Skills:
-      - Speaking & Conversation: skills/speaking.md
   - Resources:
       - Overview: resources/index.md
       - About KJVAMA: resources/about.md
@@ -63,4 +61,3 @@ markdown_extensions:
   - toc:
       title: On this page
       permalink: true
-
