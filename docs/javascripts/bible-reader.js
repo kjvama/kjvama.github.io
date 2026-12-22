@@ -331,10 +331,16 @@
         bookmark.className = "kjv-verse-bookmark";
         const bookLabel = document.createElement("span");
         bookLabel.className = "kjv-verse-bookmark-book";
-        bookLabel.textContent = "Book: " + book.bookName;
+        bookLabel.textContent = book.bookName;
         const chapterLabel = document.createElement("span");
         chapterLabel.className = "kjv-verse-bookmark-chapter";
-        chapterLabel.textContent = "Chapter: " + chapterNumber;
+        const chapterAbbreviation = document.createElement("span");
+        chapterAbbreviation.className = "kjv-verse-bookmark-abbreviation";
+        chapterAbbreviation.textContent = "ch.";
+        const chapterNumberLabel = document.createElement("span");
+        chapterNumberLabel.className = "kjv-verse-bookmark-number";
+        chapterNumberLabel.textContent = String(chapterNumber);
+        chapterLabel.append(chapterAbbreviation, " ", chapterNumberLabel);
         bookmark.append(bookLabel, chapterLabel);
         bookmark.setAttribute("aria-label", "Current location: " + book.bookName + ", chapter " + chapterNumber);
         verseLine.append(bookmark);
