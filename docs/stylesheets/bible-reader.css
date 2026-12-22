@@ -216,9 +216,25 @@
   line-height: 1.4;
 }
 
+#kjv-passage .kjv-verse-bookmark,
+#kjv-passage .kjv-verse-bookmark-book,
+#kjv-passage .kjv-verse-bookmark-chapter {
+  font-weight: 400;
+}
+
 #kjv-passage .kjv-verse-bookmark-book,
 #kjv-passage .kjv-verse-bookmark-chapter {
   min-height: 0;
+}
+
+#kjv-passage .kjv-verse-bookmark-abbreviation {
+  color: var(--md-default-fg-color--light);
+  font-weight: 400;
+}
+
+#kjv-passage .kjv-verse-bookmark-number {
+  color: inherit;
+  font-weight: 400;
 }
 
 @media (max-width: 700px) {
