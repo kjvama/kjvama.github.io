@@ -263,3 +263,17 @@
 #kjv-passage .kjv-verse-bookmark-number {
   color: inherit;
 }
+
+
+/* Verse selection: only non-text portions of each verse act as the selection target. */
+#kjv-passage .kjv-verse {
+  cursor: pointer;
+}
+
+#kjv-passage .kjv-verse-text {
+  cursor: text;
+}
+
+#kjv-passage .kjv-verse-bookmark {
+  cursor: default;
+}
