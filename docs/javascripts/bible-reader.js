@@ -330,7 +330,6 @@
   }
 
   // Return true only when the pointer is over a visible, non-whitespace text glyph.
-  // The line box and its line-height gaps remain available as verse-selection space.
   function isPointOnVerseText(event, verseText) {
     if (!verseText) return false;
     const walker = document.createTreeWalker(verseText, NodeFilter.SHOW_TEXT);
@@ -351,6 +350,17 @@
       }
     }
     return false;
+  }
+
+  // The selected binder panel is a visual state, never a verse-selection target.
+  function isPointInsideSelectedPanel(event, verseLine) {
+    if (!verseLine?.classList.contains("kjv-verse-highlight")) return false;
+    const rect = verseLine.getBoundingClientRect();
+    const fontSize = Number.parseFloat(getComputedStyle(verseLine).fontSize) || 0;
+    return event.clientX >= rect.left + fontSize - 2 &&
+      event.clientX <= rect.right + 2 &&
+      event.clientY >= rect.top - 2 &&
+      event.clientY <= rect.bottom + 2;
   }
 
   // Update only the selected verse decoration. Keep the chapter DOM intact.
@@ -554,22 +564,27 @@
           showChapter(selectedBook, 1);
         }
       });
-      // Text glyphs retain normal text selection; all surrounding verse space selects the verse.
+      // Unselected verse whitespace is clickable; the selected binder panel is inert.
       passage.addEventListener("pointermove", (event) => {
         const verseLine = event.target.closest(".kjv-verse");
         if (!verseLine || !passage.contains(verseLine)) return;
-        if (event.target.closest(".kjv-verse-bookmark")) {
+        const verseText = verseLine.querySelector(".kjv-verse-text");
+        if (isPointInsideSelectedPanel(event, verseLine) ||
+            event.target.closest(".kjv-verse-bookmark")) {
           verseLine.style.cursor = "default";
+          if (verseText) verseText.style.cursor = "default";
           return;
         }
-        const verseText = verseLine.querySelector(".kjv-verse-text");
-        verseLine.style.cursor = isPointOnVerseText(event, verseText) ? "text" : "pointer";
+        const onText = isPointOnVerseText(event, verseText);
+        verseLine.style.cursor = onText ? "text" : "pointer";
+        if (verseText) verseText.style.cursor = onText ? "text" : "pointer";
       });
 
       passage.addEventListener("click", (event) => {
         const verseLine = event.target.closest(".kjv-verse");
         if (!verseLine || !passage.contains(verseLine)) return;
         if (event.target.closest(".kjv-verse-bookmark")) return;
+        if (isPointInsideSelectedPanel(event, verseLine)) return;
         if (!currentBook) return;
 
         const verseText = verseLine.querySelector(".kjv-verse-text");
@@ -577,11 +592,8 @@
 
         const verseNumber = Number(verseLine.querySelector(".kjv-verse-number")?.textContent);
         if (!Number.isInteger(verseNumber) || verseNumber < 1 || verseNumber === currentTargetVerse) return;
-
-        // A drag-selection should remain a text-selection gesture, not change the verse.
         const selection = window.getSelection();
         if (selection && !selection.isCollapsed && selection.toString()) return;
-
         selectVerse(verseNumber);
       });
 
