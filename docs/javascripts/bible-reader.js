@@ -387,6 +387,27 @@
     if (updateUrl) updateReaderUrl(currentBook.bookNo, currentChapter, verseNumber);
   }
 
+  // Italicize supplied words in square brackets in Scripture verses only.
+  // Closing notes are rendered separately and intentionally keep their source styling.
+  function appendVerseTextWithItalics(container, text) {
+    const pattern = /\[([^\]]+)\]/g;
+    let lastIndex = 0;
+    let match;
+    while ((match = pattern.exec(text)) !== null) {
+      if (match.index > lastIndex) {
+        container.append(document.createTextNode(text.slice(lastIndex, match.index)));
+      }
+      container.append(document.createTextNode("["));
+      const suppliedWord = document.createElement("em");
+      suppliedWord.textContent = match[1];
+      container.append(suppliedWord, document.createTextNode("]"));
+      lastIndex = pattern.lastIndex;
+    }
+    if (lastIndex < text.length) {
+      container.append(document.createTextNode(text.slice(lastIndex)));
+    }
+  }
+
   function renderChapter(book, chapterNumber, targetVerse = null, scrollToTarget = true) {
     const chapter = book.chapters.find((item) => item.chapterNo === chapterNumber);
     if (!chapter) throw new Error("The selected chapter could not be found.");
@@ -426,7 +447,7 @@
 
       const verseText = document.createElement("span");
       verseText.className = "kjv-verse-text";
-      verseText.textContent = verse.textContent;
+      appendVerseTextWithItalics(verseText, verse.textContent);
       verseLine.append(verseText);
       paragraph.append(verseLine);
     });
