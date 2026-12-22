@@ -313,3 +313,8 @@
 #kjv-passage .kjv-verse-number {
   margin-right: .5em;
 }
+
+/* Match the search input border to the blue helper text below it. */
+.kjv-bible-search-row input {
+  border: 1px solid #1976d2;
+}
