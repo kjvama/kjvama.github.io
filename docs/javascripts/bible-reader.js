@@ -309,7 +309,7 @@
     chapterSelect.value = String(currentChapter);
   }
 
-  function renderChapter(book, chapterNumber, targetVerse = null) {
+  function renderChapter(book, chapterNumber, targetVerse = null, scrollToTarget = true) {
     const chapter = book.chapters.find((item) => item.chapterNo === chapterNumber);
     if (!chapter) throw new Error("The selected chapter could not be found.");
 
@@ -410,7 +410,7 @@
     currentChapter = chapterNumber;
     currentTargetVerse = targetVerse;
     setStatus("");
-    if (targetVerse !== null) {
+    if (targetVerse !== null && scrollToTarget) {
       requestAnimationFrame(() => passage.querySelector(".kjv-verse-highlight")?.scrollIntoView({ behavior: "smooth", block: "center" }));
     }
   }
@@ -502,6 +502,24 @@
           showChapter(selectedBook, 1);
         }
       });
+      // Select a verse from its non-text area while preserving normal text selection.
+      passage.addEventListener("click", (event) => {
+        const verseLine = event.target.closest(".kjv-verse");
+        if (!verseLine || !passage.contains(verseLine)) return;
+        if (event.target.closest(".kjv-verse-text, .kjv-verse-bookmark")) return;
+        if (!currentBook) return;
+
+        const verseNumber = Number(verseLine.querySelector(".kjv-verse-number")?.textContent);
+        if (!Number.isInteger(verseNumber) || verseNumber < 1 || verseNumber === currentTargetVerse) return;
+
+        // A drag-selection should remain a text-selection gesture, not change the verse.
+        const selection = window.getSelection();
+        if (selection && !selection.isCollapsed && selection.toString()) return;
+
+        updateReaderUrl(currentBook.bookNo, currentChapter, verseNumber);
+        renderChapter(currentBook, currentChapter, verseNumber, false);
+      });
+
       searchButton.addEventListener("click", searchBible);
       searchInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") searchBible();
