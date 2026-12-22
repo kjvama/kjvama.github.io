@@ -391,7 +391,7 @@
   // Closing notes are rendered separately and intentionally keep their source styling.
   // Keep supplied words in square brackets; do not italicize them.
   function appendVerseTextWithBrackets(container, text) {
-    const pattern = /\\[([^\\]]+)\\]/g;
+    const pattern = /\[([^\]]+)\]/g;
     let lastIndex = 0;
     let match;
     while ((match = pattern.exec(text)) !== null) {
