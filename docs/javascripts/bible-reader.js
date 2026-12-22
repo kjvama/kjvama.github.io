@@ -589,22 +589,6 @@
           showChapter(selectedBook, 1);
         }
       });
-      // Unselected verse whitespace is clickable; the selected binder panel is inert.
-      passage.addEventListener("pointermove", (event) => {
-        const verseLine = event.target.closest(".kjv-verse");
-        if (!verseLine || !passage.contains(verseLine)) return;
-        const verseText = verseLine.querySelector(".kjv-verse-text");
-        if (isPointInsideSelectedPanel(event, verseLine) ||
-            event.target.closest(".kjv-verse-bookmark")) {
-          verseLine.style.cursor = "default";
-          if (verseText) verseText.style.cursor = "default";
-          return;
-        }
-        const onText = isPointOnVerseText(event, verseText);
-        verseLine.style.cursor = "default";
-        if (verseText) verseText.style.cursor = onText ? "text" : "default";
-      });
-
       passage.addEventListener("click", (event) => {
         const verseLine = event.target.closest(".kjv-verse");
         if (!verseLine || !passage.contains(verseLine)) return;
