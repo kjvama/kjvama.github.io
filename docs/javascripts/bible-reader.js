@@ -555,6 +555,7 @@
       });
 
       const initialUrl = new URL(window.location.href);
+      const hasExplicitReadingPosition = ["book", "chapter", "verse"].some((key) => initialUrl.searchParams.has(key));
       const requestedBookValue = (initialUrl.searchParams.get("book") || "genesis").toLowerCase();
       const requestedBookIndex = books.indexOf(requestedBookValue);
       const requestedBook = requestedBookIndex >= 0
@@ -577,6 +578,12 @@
       bookSelect.value = String(initialBook);
 
       await showChapter(initialBook, initialChapter, requestedVerse, false);
+
+      // Sidebar entry without a reading position should start at the top of the page.
+      // renderChapter normally centers the highlighted verse, so override that for this one entry path.
+      if (!hasExplicitReadingPosition) {
+        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+      }
 
       window.addEventListener("popstate", async () => {
         const url = new URL(window.location.href);
