@@ -196,7 +196,9 @@
 #kjv-passage .kjv-verse.kjv-verse-highlight {
   position: relative;
   margin-top: 1.55em;
+  margin-right: calc(-.25em - 2px);
   margin-bottom: 1.55em;
+  margin-left: calc(-.25em - 2px);
   padding: .2em .25em .3em;
   border: 2px solid #555;
   border-radius: 0 .35rem .35rem .35rem;
@@ -206,7 +208,7 @@
 
 #kjv-passage .kjv-verse-bookmark {
   position: absolute;
-  top: calc(-1.55em - 2px);
+  top: calc(-1.65em - 2px);
   left: -2px;
   right: auto;
   bottom: auto;
