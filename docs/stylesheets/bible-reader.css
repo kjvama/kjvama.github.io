@@ -274,6 +274,14 @@
   cursor: pointer;
 }
 
+/* The selected verse panel uses an arrow on its blank area.
+   JavaScript switches to the I-beam only when the pointer is over text glyphs. */
+#kjv-passage .kjv-verse.kjv-verse-highlight,
+#kjv-passage .kjv-verse.kjv-verse-highlight .kjv-verse-number,
+#kjv-passage .kjv-verse.kjv-verse-highlight .kjv-verse-text {
+  cursor: default;
+}
+
 #kjv-passage .kjv-verse-text {
   cursor: text;
 }
