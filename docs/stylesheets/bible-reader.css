@@ -220,7 +220,7 @@
   margin: 0;
   padding: .08em .65em .12em;
   border: 1px solid var(--md-primary-fg-color--light);
-  border-bottom: 0;
+  border-bottom: 1px solid var(--md-code-bg-color);
   border-radius: .35rem .35rem 0 0;
   background: var(--md-code-bg-color);
   color: var(--md-default-fg-color);
