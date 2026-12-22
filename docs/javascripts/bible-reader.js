@@ -339,7 +339,7 @@
       const value = node.nodeValue || "";
       const range = document.createRange();
       for (let index = 0; index < value.length; index += 1) {
-        if (/\\s/.test(value[index])) continue;
+        if (/\s/.test(value[index])) continue;
         range.setStart(node, index);
         range.setEnd(node, index + 1);
         for (const rect of range.getClientRects()) {
