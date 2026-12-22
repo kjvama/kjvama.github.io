@@ -625,7 +625,7 @@
       searchButton.addEventListener("click", searchBible);
       const searchHint = document.createElement("p");
       searchHint.className = "kjv-search-hint";
-      searchHint.textContent = "Letters only. Numbers and symbols ignored.";
+      searchHint.textContent = "* Letters only. Numbers and symbols ignored.";
       searchInput.closest(".kjv-bible-search-row")?.insertAdjacentElement("afterend", searchHint);
       searchInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") searchBible();
