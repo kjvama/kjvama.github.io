@@ -300,3 +300,9 @@
   font-size: .75rem;
   line-height: 1.4;
 }
+
+/* Slightly widen word spacing for comfortable Bible reading. */
+#kjv-passage,
+.kjv-closing-note {
+  word-spacing: .08em;
+}
