@@ -1,6 +1,9 @@
 (() => {
   "use strict";
 
+  // MkDocs Material keeps the page shell alive during instant navigation.
+  // Initialize the reader whenever its page content is inserted.
+  function initializeReaderPage() {
   const DATA_ROOT = "/data/bible-json/";
   const books = [
     "genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth",
@@ -591,4 +594,13 @@
   }
 
   initialize();
+  }
+
+  if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
+    document$.subscribe(initializeReaderPage);
+  } else if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeReaderPage, { once: true });
+  } else {
+    initializeReaderPage();
+  }
 })();
