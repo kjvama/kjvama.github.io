@@ -362,8 +362,7 @@
   function isPointInsideSelectedPanel(event, verseLine) {
     if (!verseLine?.classList.contains("kjv-verse-highlight")) return false;
     const rect = verseLine.getBoundingClientRect();
-    const fontSize = Number.parseFloat(getComputedStyle(verseLine).fontSize) || 0;
-    return event.clientX >= rect.left + fontSize - 2 &&
+    return event.clientX >= rect.left - 2 &&
       event.clientX <= rect.right + 2 &&
       event.clientY >= rect.top - 2 &&
       event.clientY <= rect.bottom + 2;
@@ -594,9 +593,22 @@
         const verseLine = event.target.closest(".kjv-verse");
         if (!verseLine || !passage.contains(verseLine)) return;
         const verseText = verseLine.querySelector(".kjv-verse-text");
-        if (isPointInsideSelectedPanel(event, verseLine) ||
-            event.target.closest(".kjv-verse-bookmark")) {
+        const verseNumber = verseLine.querySelector(".kjv-verse-number");
+        if (isPointInsideSelectedPanel(event, verseLine)) {
+          // Keep the selected box's blank area on the arrow cursor.
+          // Show the I-beam only over actual verse-number or Scripture-text glyphs.
           verseLine.style.cursor = "default";
+          if (verseNumber) {
+            verseNumber.style.cursor = isPointOnVerseText(event, verseNumber) ? "text" : "default";
+          }
+          if (verseText) {
+            verseText.style.cursor = isPointOnVerseText(event, verseText) ? "text" : "default";
+          }
+          return;
+        }
+        if (event.target.closest(".kjv-verse-bookmark")) {
+          verseLine.style.cursor = "default";
+          if (verseNumber) verseNumber.style.cursor = "default";
           if (verseText) verseText.style.cursor = "default";
           return;
         }
