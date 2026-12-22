@@ -39,6 +39,7 @@
   let groups = [];
   let currentBook = null;
   let currentChapter = 1;
+  let currentTargetVerse = 1;
   let fontSize = 1.45;
   let searchRequest = 0;
 
@@ -398,13 +399,14 @@
     topNext.disabled = atLastChapter;
     currentBook = book;
     currentChapter = chapterNumber;
+    currentTargetVerse = targetVerse;
     setStatus("");
     if (targetVerse !== null) {
       requestAnimationFrame(() => passage.querySelector(".kjv-verse-highlight")?.scrollIntoView({ behavior: "smooth", block: "center" }));
     }
   }
 
-  function updateReaderUrl(bookNumber, chapterNumber, targetVerse = null, replace = false) {
+  function updateReaderUrl(bookNumber, chapterNumber, targetVerse = 1, replace = false) {
     const url = new URL(window.location.href);
     url.searchParams.set("book", books[bookNumber - 1]);
     url.searchParams.set("chapter", String(chapterNumber));
@@ -414,7 +416,7 @@
     window.history[method]({ book: bookNumber, chapter: chapterNumber, verse: targetVerse }, "", url);
   }
 
-  async function showChapter(bookNumber, chapterNumber, targetVerse = null, updateUrl = true) {
+  async function showChapter(bookNumber, chapterNumber, targetVerse = 1, updateUrl = true) {
     if (updateUrl) updateReaderUrl(bookNumber, chapterNumber, targetVerse);
     setStatus("Loading Scripture…");
     passage.setAttribute("aria-busy", "true");
@@ -542,11 +544,11 @@
       next.addEventListener("click", () => navigateChapter("next", "bottom"));
       fontDown.addEventListener("click", () => {
         fontSize = Math.max(0.9, Math.round((fontSize - 0.1) * 10) / 10);
-        if (currentBook) renderChapter(currentBook, currentChapter);
+        if (currentBook) renderChapter(currentBook, currentChapter, currentTargetVerse);
       });
       fontUp.addEventListener("click", () => {
         fontSize = Math.min(1.7, Math.round((fontSize + 0.1) * 10) / 10);
-        if (currentBook) renderChapter(currentBook, currentChapter);
+        if (currentBook) renderChapter(currentBook, currentChapter, currentTargetVerse);
       });
 
       const initialUrl = new URL(window.location.href);
@@ -556,13 +558,13 @@
         ? requestedBookIndex + 1
         : (Number(requestedBookValue) || 1);
       const requestedChapter = Number(initialUrl.searchParams.get("chapter")) || 1;
-      const requestedVerse = Number(initialUrl.searchParams.get("verse")) || null;
+      const requestedVerse = Math.max(1, Number(initialUrl.searchParams.get("verse")) || 1);
       const initialBook = Math.min(66, Math.max(1, requestedBook));
       const initialChapter = Math.max(1, requestedChapter);
       await showChapter(initialBook, initialChapter, requestedVerse, false);
 
-      // A book-only URL opens Chapter 1 and is normalized without adding a history entry.
-      if (!initialUrl.searchParams.has("chapter")) {
+      // Every chapter URL identifies its initial reading position; default to Verse 1.
+      if (!initialUrl.searchParams.has("verse")) {
         updateReaderUrl(initialBook, initialChapter, requestedVerse, true);
       }
 
@@ -573,7 +575,7 @@
         const requestedBook = bookIndex >= 0 ? bookIndex + 1 : (Number(bookValue) || 1);
         const bookNo = Math.min(66, Math.max(1, requestedBook));
         const chapterNo = Math.max(1, Number(url.searchParams.get("chapter")) || 1);
-        const verseNo = Number(url.searchParams.get("verse")) || null;
+        const verseNo = Math.max(1, Number(url.searchParams.get("verse")) || 1);
         await showChapter(bookNo, chapterNo, verseNo, false);
       });
     } catch (error) {
