@@ -192,24 +192,38 @@
   scroll-margin-top: 2.5rem;
 }
 
-/* Render the selected verse and its location tab as one binder-like object. */
+/* Render the selected verse and its location tab as one binder-like object.
+   Draw the panel independently so its left edge can move inward without shifting verse text. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
   position: relative;
+  isolation: isolate;
   margin-top: 1.55em;
-  margin-right: calc(-.25em - 2px);
   margin-bottom: 1.55em;
-  margin-left: calc(-.08em - 2px);
-  padding: .2em .25em .3em .08em;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+}
+
+#kjv-passage .kjv-verse.kjv-verse-highlight::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -2px;
+  right: -2px;
+  bottom: -2px;
+  left: 1em;
   border: 2px solid #555;
   border-radius: 0 .35rem .35rem .35rem;
-  outline: none;
   background: var(--md-code-bg-color);
+  pointer-events: none;
 }
 
 #kjv-passage .kjv-verse-bookmark {
   position: absolute;
   top: calc(-1.65em - 2px);
-  left: -2px;
+  left: 1em;
   right: auto;
   bottom: auto;
   z-index: 1;
