@@ -269,21 +269,19 @@
 }
 
 
-/* Verse selection: only non-text portions of each verse act as the selection target. */
+/* Verse cursor behavior is controlled on the verse row only.
+   Child elements inherit it so their full-width boxes cannot override glyph hit-testing. */
 #kjv-passage .kjv-verse {
   cursor: pointer;
 }
 
-/* The selected verse panel uses an arrow on its blank area.
-   JavaScript switches to the I-beam only when the pointer is over text glyphs. */
-#kjv-passage .kjv-verse.kjv-verse-highlight,
-#kjv-passage .kjv-verse.kjv-verse-highlight .kjv-verse-number,
-#kjv-passage .kjv-verse.kjv-verse-highlight .kjv-verse-text {
-  cursor: default;
+#kjv-passage .kjv-verse .kjv-verse-number,
+#kjv-passage .kjv-verse .kjv-verse-text {
+  cursor: inherit;
 }
 
-#kjv-passage .kjv-verse-text {
-  cursor: text;
+#kjv-passage .kjv-verse.kjv-verse-highlight {
+  cursor: default;
 }
 
 #kjv-passage .kjv-verse-bookmark {
