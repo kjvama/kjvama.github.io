@@ -214,9 +214,9 @@
   position: absolute;
   z-index: -1;
   top: -2px;
-  right: -2px;
+  right: 1em;
   bottom: -2px;
-  left: -1em;
+  left: 0;
   border: 2px solid #555;
   border-radius: 0 .35rem .35rem .35rem;
   background: var(--md-code-bg-color);
