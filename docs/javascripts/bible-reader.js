@@ -397,10 +397,9 @@
       if (match.index > lastIndex) {
         container.append(document.createTextNode(text.slice(lastIndex, match.index)));
       }
-      container.append(document.createTextNode("["));
       const suppliedWord = document.createElement("em");
       suppliedWord.textContent = match[1];
-      container.append(suppliedWord, document.createTextNode("]"));
+      container.append(suppliedWord);
       lastIndex = pattern.lastIndex;
     }
     if (lastIndex < text.length) {
