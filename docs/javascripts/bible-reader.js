@@ -561,12 +561,19 @@
       const requestedVerse = Math.max(1, Number(initialUrl.searchParams.get("verse")) || 1);
       const initialBook = Math.min(66, Math.max(1, requestedBook));
       const initialChapter = Math.max(1, requestedChapter);
-      await showChapter(initialBook, initialChapter, requestedVerse, false);
 
-      // Every chapter URL identifies its initial reading position; default to Verse 1.
-      if (!initialUrl.searchParams.has("verse")) {
+      // Normalize entry from the sidebar (or any URL without a verse) to an explicit reading position.
+      // Update the URL and book selector immediately, before the Scripture JSON finishes loading.
+      if (
+        !initialUrl.searchParams.has("book") ||
+        !initialUrl.searchParams.has("chapter") ||
+        !initialUrl.searchParams.has("verse")
+      ) {
         updateReaderUrl(initialBook, initialChapter, requestedVerse, true);
       }
+      bookSelect.value = String(initialBook);
+
+      await showChapter(initialBook, initialChapter, requestedVerse, false);
 
       window.addEventListener("popstate", async () => {
         const url = new URL(window.location.href);
