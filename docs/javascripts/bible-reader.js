@@ -392,9 +392,9 @@
     if (updateUrl) updateReaderUrl(currentBook.bookNo, currentChapter, verseNumber);
   }
 
-  // Italicize supplied words in square brackets in Scripture verses only.
-  // Closing notes are rendered separately and intentionally keep their source styling.
-  // Keep supplied words in square brackets; do not italicize them.
+  // Render supplied words in square brackets as italic supplemental text in Scripture verses.
+  // The brackets are a source-level distinction and are omitted from the reading display.
+  // Closing notes are rendered separately and intentionally remain unchanged.
   function appendVerseTextWithBrackets(container, text) {
     const pattern = /\[([^\]]+)\]/g;
     let lastIndex = 0;
@@ -403,7 +403,10 @@
       if (match.index > lastIndex) {
         container.append(document.createTextNode(text.slice(lastIndex, match.index)));
       }
-      container.append(document.createTextNode("[" + match[1] + "]"));
+      const supplemental = document.createElement("span");
+      supplemental.className = "kjv-supplemental-text";
+      supplemental.textContent = match[1];
+      container.append(supplemental);
       lastIndex = pattern.lastIndex;
     }
     if (lastIndex < text.length) {
