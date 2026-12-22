@@ -146,7 +146,7 @@
 /* Final reader layout override: keep paragraph markers separate from verse numbers. */
 #kjv-passage .kjv-verse {
   display: grid;
-  grid-template-columns: .7em 1.2em minmax(0, 1fr);
+  grid-template-columns: .7em 1.8em minmax(0, 1fr);
   column-gap: .12em;
   align-items: start;
 }
@@ -165,6 +165,7 @@
   margin: .28em 0 0;
   line-height: 1;
   text-align: right;
+  white-space: nowrap;
 }
 
 
@@ -202,7 +203,7 @@
   margin-top: 1.55em;
   margin-bottom: 1.55em;
   padding: 0;
-  grid-template-columns: .7em 1.2em minmax(0, 1fr);
+  grid-template-columns: .7em 1.8em minmax(0, 1fr);
   border: 0;
   border-radius: 0;
   outline: none;
