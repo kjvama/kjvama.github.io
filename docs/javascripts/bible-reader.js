@@ -251,6 +251,33 @@
     searchButton.disabled = false;
   }
 
+  // Re-entering the current Bible Reading sidebar item must reset the reader
+  // without relying on a full page reload (Material navigation.instant).
+  async function resetReaderEntry() {
+    searchTestament.value = "all";
+    populateSearchBooks();
+    searchBook.value = "all";
+    searchInput.value = "";
+    searchMatches = [];
+    submittedSearchCriteria = null;
+    searchPage = 1;
+    searchPageSize = 25;
+    clearSearchResults("Search scope reset. Enter a word or phrase.");
+
+    // Remove the previous book/chapter/verse selection from the address.
+    const cleanUrl = new URL(window.location.href);
+    cleanUrl.search = "";
+    cleanUrl.hash = "";
+    window.history.replaceState(
+      { book: 1, chapter: 1, verse: 1 },
+      "",
+      cleanUrl.pathname
+    );
+
+    await showChapter(1, 1, 1, false);
+    requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+  }
+
   async function searchBible() {
     const query = searchInput.value.trim().replace(/\s+/g, " ");
     const requestId = ++searchRequest;
@@ -694,6 +721,9 @@
         if (currentBook) renderChapter(currentBook, currentChapter, currentTargetVerse);
       });
 
+      // Expose the current reader instance to the same-page sidebar handler.
+      window.__kjvamaResetBibleReader = resetReaderEntry;
+
       const initialUrl = new URL(window.location.href);
       const requestedBookValue = (initialUrl.searchParams.get("book") || "genesis").toLowerCase();
       const requestedBookIndex = books.indexOf(requestedBookValue);
@@ -747,6 +777,34 @@
   }
 
   initialize();
+  }
+
+  // Material's instant navigation may treat a click on the current page link
+  // as a no-op. Intercept only that same-page Bible Reading link and reset the
+  // existing reader instance; all other sidebar navigation remains untouched.
+  if (!window.__kjvamaSidebarResetHandlerInstalled) {
+    document.addEventListener("click", (event) => {
+      const link = event.target.closest("a[href]");
+      if (!link) return;
+
+      const targetUrl = new URL(link.href, window.location.href);
+      const currentPath = window.location.pathname.replace(/index\\.html$/, "");
+      const targetPath = targetUrl.pathname.replace(/index\\.html$/, "");
+      const readerPath = new URL("/bible-reading/reading-the-kjv/", window.location.origin).pathname;
+
+      if (currentPath !== readerPath || targetPath !== readerPath) return;
+
+      event.preventDefault();
+      event.stopPropagation();
+
+      if (typeof window.__kjvamaResetBibleReader === "function") {
+        window.__kjvamaResetBibleReader();
+      } else {
+        window.location.assign(readerPath);
+      }
+    }, true);
+
+    window.__kjvamaSidebarResetHandlerInstalled = true;
   }
 
   if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
