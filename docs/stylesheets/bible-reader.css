@@ -272,7 +272,7 @@
 }
 
 #kjv-passage .kjv-verse-text {
-  cursor: text;
+  cursor: pointer;
 }
 
 #kjv-passage .kjv-verse-bookmark {
