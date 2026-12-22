@@ -204,11 +204,11 @@
   top: -1px;
   right: 100%;
   bottom: -1px;
+  display: block;
   width: 10.5rem;
   min-height: 0;
   margin-right: 0;
   padding: .72em .7em .45em;
-  justify-content: flex-start;
   border: 1px solid var(--md-primary-fg-color--light);
   border-right: 0;
   border-radius: .35rem 0 0 .35rem;
