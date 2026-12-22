@@ -306,3 +306,8 @@
 .kjv-closing-note {
   word-spacing: .08em;
 }
+
+/* Add a clear gap between the verse number and its Scripture text. */
+#kjv-passage .kjv-verse-number {
+  margin-right: .5em;
+}
