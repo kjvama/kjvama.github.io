@@ -309,6 +309,51 @@
     chapterSelect.value = String(currentChapter);
   }
 
+  function createVerseBookmark(book, chapterNumber) {
+    const bookmark = document.createElement("span");
+    bookmark.className = "kjv-verse-bookmark";
+    const bookLabel = document.createElement("span");
+    bookLabel.className = "kjv-verse-bookmark-book";
+    bookLabel.textContent = book.bookName;
+    const chapterLabel = document.createElement("span");
+    chapterLabel.className = "kjv-verse-bookmark-chapter";
+    const chapterAbbreviation = document.createElement("span");
+    chapterAbbreviation.className = "kjv-verse-bookmark-abbreviation";
+    chapterAbbreviation.textContent = "ch.";
+    const chapterNumberLabel = document.createElement("span");
+    chapterNumberLabel.className = "kjv-verse-bookmark-number";
+    chapterNumberLabel.textContent = String(chapterNumber);
+    chapterLabel.append(chapterAbbreviation, " ", chapterNumberLabel);
+    bookmark.append(bookLabel, chapterLabel);
+    bookmark.setAttribute("aria-label", "Current location: " + book.bookName + ", chapter " + chapterNumber);
+    return bookmark;
+  }
+
+  // Update only the selected verse decoration. Keep the chapter DOM intact.
+  function selectVerse(verseNumber, updateUrl = true) {
+    if (!currentBook || !Number.isInteger(verseNumber) || verseNumber < 1) return;
+
+    const target = passage.querySelector('.kjv-verse-number');
+    const verseLine = [...passage.querySelectorAll(".kjv-verse")].find(
+      (line) => Number(line.querySelector(".kjv-verse-number")?.textContent) === verseNumber
+    );
+    if (!verseLine) return;
+
+    if (verseNumber === currentTargetVerse) return;
+
+    const previousSelection = passage.querySelector(".kjv-verse-highlight");
+    if (previousSelection) {
+      previousSelection.classList.remove("kjv-verse-highlight");
+      previousSelection.querySelector(".kjv-verse-bookmark")?.remove();
+    }
+
+    verseLine.classList.add("kjv-verse-highlight");
+    verseLine.prepend(createVerseBookmark(currentBook, currentChapter));
+    currentTargetVerse = verseNumber;
+
+    if (updateUrl) updateReaderUrl(currentBook.bookNo, currentChapter, verseNumber);
+  }
+
   function renderChapter(book, chapterNumber, targetVerse = null, scrollToTarget = true) {
     const chapter = book.chapters.find((item) => item.chapterNo === chapterNumber);
     if (!chapter) throw new Error("The selected chapter could not be found.");
@@ -327,23 +372,7 @@
       verseLine.className = "kjv-verse";
       if (targetVerse === verse.verseNo) {
         verseLine.classList.add("kjv-verse-highlight");
-        const bookmark = document.createElement("span");
-        bookmark.className = "kjv-verse-bookmark";
-        const bookLabel = document.createElement("span");
-        bookLabel.className = "kjv-verse-bookmark-book";
-        bookLabel.textContent = book.bookName;
-        const chapterLabel = document.createElement("span");
-        chapterLabel.className = "kjv-verse-bookmark-chapter";
-        const chapterAbbreviation = document.createElement("span");
-        chapterAbbreviation.className = "kjv-verse-bookmark-abbreviation";
-        chapterAbbreviation.textContent = "ch.";
-        const chapterNumberLabel = document.createElement("span");
-        chapterNumberLabel.className = "kjv-verse-bookmark-number";
-        chapterNumberLabel.textContent = String(chapterNumber);
-        chapterLabel.append(chapterAbbreviation, " ", chapterNumberLabel);
-        bookmark.append(bookLabel, chapterLabel);
-        bookmark.setAttribute("aria-label", "Current location: " + book.bookName + ", chapter " + chapterNumber);
-        verseLine.append(bookmark);
+        verseLine.append(createVerseBookmark(book, chapterNumber));
       }
 
       const marker = document.createElement("span");
@@ -516,8 +545,7 @@
         const selection = window.getSelection();
         if (selection && !selection.isCollapsed && selection.toString()) return;
 
-        updateReaderUrl(currentBook.bookNo, currentChapter, verseNumber);
-        renderChapter(currentBook, currentChapter, verseNumber, false);
+        selectVerse(verseNumber);
       });
 
       searchButton.addEventListener("click", searchBible);
@@ -615,9 +643,14 @@
         const bookNo = Math.min(66, Math.max(1, requestedBook));
         const chapterNo = Math.max(1, Number(url.searchParams.get("chapter")) || 1);
         const verseNo = Math.max(1, Number(url.searchParams.get("verse")) || 1);
+        if (currentBook?.bookNo === bookNo && currentChapter === chapterNo) {
+          // Verse-only history navigation changes the binder without rebuilding
+          // the chapter or changing the page's scroll position.
+          selectVerse(verseNo, false);
+          return;
+        }
         await showChapter(bookNo, chapterNo, verseNo, false);
-        // Browser history navigation is a normal page-position change, not
-        // an in-reader Previous/Next action.
+        // A book/chapter history navigation restores the reader's normal entry position.
         requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
       });
     } catch (error) {
