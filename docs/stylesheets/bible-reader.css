@@ -321,3 +321,22 @@
 .kjv-bible-search-row input {
   border: 1px solid #1976d2;
 }
+
+
+/* Selected verse spacing and cursor behavior.
+   Keep the existing left alignment; add breathing room above, below, and on the right. */
+#kjv-passage .kjv-verse-highlight {
+  padding: .3em 1.1em .3em 0;
+}
+
+#kjv-passage .kjv-verse {
+  cursor: default;
+}
+
+#kjv-passage .kjv-verse-text {
+  cursor: text;
+}
+
+#kjv-passage .kjv-verse-bookmark {
+  cursor: default;
+}
