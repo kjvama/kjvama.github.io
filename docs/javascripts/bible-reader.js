@@ -592,31 +592,24 @@
       passage.addEventListener("pointermove", (event) => {
         const verseLine = event.target.closest(".kjv-verse");
         if (!verseLine || !passage.contains(verseLine)) return;
-        const verseText = verseLine.querySelector(".kjv-verse-text");
-        const verseNumber = verseLine.querySelector(".kjv-verse-number");
-        if (isPointInsideSelectedPanel(event, verseLine)) {
-          // Keep the selected box's blank area on the arrow cursor.
-          // Show the I-beam only over actual verse-number or Scripture-text glyphs.
-          verseLine.style.cursor = "default";
-          if (verseNumber) {
-            verseNumber.style.cursor = isPointOnVerseText(event, verseNumber) ? "text" : "default";
-          }
-          if (verseText) {
-            verseText.style.cursor = isPointOnVerseText(event, verseText) ? "text" : "default";
-          }
-          return;
-        }
+
+        // The bookmark tab is decorative and never a verse-selection target.
         if (event.target.closest(".kjv-verse-bookmark")) {
           verseLine.style.cursor = "default";
-          if (verseNumber) verseNumber.style.cursor = "default";
-          if (verseText) verseText.style.cursor = "default";
           return;
         }
-        const onText = isPointOnVerseText(event, verseText);
-        verseLine.style.cursor = onText ? "text" : "pointer";
-        // Scripture text itself must always retain the I-beam; only the surrounding
-        // non-text area of an unselected verse is a verse-selection target.
-        if (verseText) verseText.style.cursor = "text";
+
+        const verseText = verseLine.querySelector(".kjv-verse-text");
+        const verseNumber = verseLine.querySelector(".kjv-verse-number");
+        const onGlyph =
+          isPointOnVerseText(event, verseNumber) ||
+          isPointOnVerseText(event, verseText);
+
+        // Set the cursor on one element only. Its children inherit the value.
+        // This prevents CSS/inline cursor rules on full-width child boxes from fighting.
+        verseLine.style.cursor = isPointInsideSelectedPanel(event, verseLine)
+          ? (onGlyph ? "text" : "default")
+          : (onGlyph ? "text" : "pointer");
       });
 
       passage.addEventListener("click", (event) => {
