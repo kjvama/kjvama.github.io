@@ -192,21 +192,21 @@
   scroll-margin-top: 2.5rem;
 }
 
-/* Place the book/chapter tab above the highlighted verse panel. */
+/* Render the selected verse and its location tab as one binder-like object. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
   position: relative;
   margin-top: 1.55em;
-  padding: .18em .2em .28em;
-  border: 1px solid var(--md-primary-fg-color--light);
-  border-radius: .35rem;
+  padding: .2em .25em .3em;
+  border: 2px solid #555;
+  border-radius: 0 .35rem .35rem .35rem;
   outline: none;
   background: var(--md-code-bg-color);
 }
 
 #kjv-passage .kjv-verse-bookmark {
   position: absolute;
-  top: calc(-1.55em - 1px);
-  left: -1px;
+  top: calc(-1.55em - 2px);
+  left: -2px;
   right: auto;
   bottom: auto;
   z-index: 1;
@@ -218,12 +218,12 @@
   width: auto;
   min-height: 0;
   margin: 0;
-  padding: .08em .65em .12em;
-  border: 1px solid var(--md-primary-fg-color--light);
-  border-bottom: 1px solid var(--md-code-bg-color);
+  padding: .12em .7em .16em;
+  border: 2px solid #555;
+  border-bottom: 0;
   border-radius: .35rem .35rem 0 0;
-  background: var(--md-code-bg-color);
-  color: var(--md-default-fg-color);
+  background: #343a40;
+  color: #fff;
   font-size: .58em;
   font-weight: 400;
   line-height: 1.35;
@@ -240,7 +240,7 @@
 }
 
 #kjv-passage .kjv-verse-bookmark-abbreviation {
-  color: var(--md-default-fg-color--light);
+  color: #c7cbd0;
 }
 
 #kjv-passage .kjv-verse-bookmark-number {
