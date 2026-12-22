@@ -182,8 +182,12 @@
 }
 
 
-/* Keep chapter navigation scroll targets clear of the sticky site header. */
-#kjv-reader-controls,
+/* Keep the reader controls just below the fixed site header after top navigation. */
+#kjv-reader-controls {
+  scroll-margin-top: 2.5rem;
+}
+
+/* Keep the bottom navigation target aligned with the Browse the Bible section. */
 #kjv-browse-heading {
-  scroll-margin-top: 5rem;
+  scroll-margin-top: 2.5rem;
 }
