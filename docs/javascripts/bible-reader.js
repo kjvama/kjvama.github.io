@@ -579,11 +579,10 @@
 
       await showChapter(initialBook, initialChapter, requestedVerse, false);
 
-      // Sidebar entry without a reading position should start at the top of the page.
-      // renderChapter normally centers the highlighted verse, so override that for this one entry path.
-      if (!hasExplicitReadingPosition) {
-        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
-      }
+      // Every normal page entry starts at the top, even when the URL contains
+      // book/chapter/verse parameters. Chapter navigation buttons apply their
+      // own top/bottom anchors in navigateChapter().
+      requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
 
       window.addEventListener("popstate", async () => {
         const url = new URL(window.location.href);
@@ -594,6 +593,9 @@
         const chapterNo = Math.max(1, Number(url.searchParams.get("chapter")) || 1);
         const verseNo = Math.max(1, Number(url.searchParams.get("verse")) || 1);
         await showChapter(bookNo, chapterNo, verseNo, false);
+        // Browser history navigation is a normal page-position change, not
+        // an in-reader Previous/Next action.
+        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
       });
     } catch (error) {
       setStatus("The Bible Reading data could not be initialized. " + error.message, true);
