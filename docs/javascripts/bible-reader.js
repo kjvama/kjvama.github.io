@@ -274,12 +274,12 @@
       const selectedBooks = getSearchBookNumbers();
       const corpus = await loadSearchCorpus(requestId, selectedBooks);
       if (!corpus || requestId !== searchRequest) return;
-      const needle = query.toLocaleLowerCase();
+      const needle = query.replace(/[\[\]]/g, "").toLocaleLowerCase();
       for (const book of corpus) {
         if (requestId !== searchRequest) return;
         for (const chapter of book.chapters) {
           for (const verse of chapter.verses) {
-            const searchableText = (verse.searchText || verse.textContent || "").toLocaleLowerCase();
+            const searchableText = (verse.searchText || verse.textContent || "").replace(/[\[\]]/g, "").toLocaleLowerCase();
             if (searchableText.includes(needle)) {
               searchMatches.push({
                 bookNo: book.bookNo, bookName: book.bookName,
