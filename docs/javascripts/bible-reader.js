@@ -614,7 +614,9 @@
         }
         const onText = isPointOnVerseText(event, verseText);
         verseLine.style.cursor = onText ? "text" : "pointer";
-        if (verseText) verseText.style.cursor = onText ? "text" : "pointer";
+        // Scripture text itself must always retain the I-beam; only the surrounding
+        // non-text area of an unselected verse is a verse-selection target.
+        if (verseText) verseText.style.cursor = "text";
       });
 
       passage.addEventListener("click", (event) => {
