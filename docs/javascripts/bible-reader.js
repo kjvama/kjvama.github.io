@@ -661,11 +661,22 @@
           isPointOnVerseText(event, verseNumber) ||
           isPointOnVerseText(event, verseText);
 
-        // Set the cursor on one element only. Its children inherit the value.
-        // This prevents CSS/inline cursor rules on full-width child boxes from fighting.
-        verseLine.style.cursor = isPointInsideSelectedPanel(event, verseLine)
+        const insideSelectedPanel = isPointInsideSelectedPanel(event, verseLine);
+
+        // The selected verse has child elements with their own cursor styles.
+        // Override the element currently under the pointer so text-line spaces
+        // keep the text cursor inside the selected box as well.
+        verseLine.style.cursor = insideSelectedPanel
           ? (onGlyph ? "text" : "default")
           : (onGlyph ? "text" : "pointer");
+
+        if (insideSelectedPanel && event.target instanceof Element) {
+          event.target.style.setProperty(
+            "cursor",
+            onGlyph ? "text" : "default",
+            "important"
+          );
+        }
       });
 
       passage.addEventListener("click", (event) => {
