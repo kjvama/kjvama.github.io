@@ -271,6 +271,18 @@
 }
 
 
+/* Ensure each verse grid fills the passage width instead of shrink-wrapping its text. */
+#kjv-passage .kjv-paragraph {
+  display: block;
+  width: 100%;
+}
+
+#kjv-passage .kjv-verse {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+}
+
 /* Keep the verse layout stable while giving the text more breathing room. */
 #kjv-passage .kjv-verse {
   box-sizing: border-box;
