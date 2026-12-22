@@ -207,7 +207,8 @@
   width: 10.5rem;
   min-height: 0;
   margin-right: 0;
-  padding: .45em .7em;
+  padding: .72em .7em .45em;
+  justify-content: flex-start;
   border: 1px solid var(--md-primary-fg-color--light);
   border-right: 0;
   border-radius: .35rem 0 0 .35rem;
@@ -230,7 +231,8 @@
     grid-column: 1 / -1;
     width: auto;
     margin: 0;
-    padding: .35em .65em;
+    padding: .55em .65em .35em;
+    align-items: flex-start;
     border: 1px solid var(--md-primary-fg-color--light);
     border-bottom: 0;
     border-radius: .35rem .35rem 0 0;
