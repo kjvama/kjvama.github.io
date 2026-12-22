@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap");
+
 .kjv-bible-search { margin: 0 0 1.25rem; padding: 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .5rem; }
 .kjv-bible-search > label { display: block; margin-bottom: .45rem; font-size: .85rem; font-weight: 700; }
 .kjv-bible-search-filters { display: flex; flex-wrap: wrap; gap: .65rem; margin-bottom: .65rem; }
@@ -34,7 +36,7 @@
 #kjv-status[hidden] { display: none; }
 #kjv-status.is-error { border-left-color: var(--md-accent-fg-color); }
 #kjv-passage-heading { margin: 2rem 0 1.2rem; text-align: center; font-family: Georgia, serif; font-weight: 400; }
-#kjv-passage { --kjv-reader-font-size: 1.45rem; max-width: 52rem; margin: 0 auto; font-family: Georgia, 'Times New Roman', serif; font-size: var(--kjv-reader-font-size); line-height: 1.9; }
+#kjv-passage { --kjv-reader-font-size: 1.45rem; max-width: 52rem; margin: 0 auto; font-family: 'IM Fell English', Georgia, 'Times New Roman', serif; font-size: var(--kjv-reader-font-size); line-height: 1.9; }
 .kjv-paragraph { margin: 0 0 1.15rem; text-indent: 0; }
 .kjv-verse { position: relative; display: grid; grid-template-columns: 1em 1.8em minmax(0, 1fr); column-gap: .22em; align-items: start; text-indent: 0; }
 .kjv-verse-number { display: block; position: static; width: auto; margin: .28em 0 0; color: var(--md-default-fg-color--light); font-family: var(--md-text-font-family); font-size: .9em; font-weight: 700; line-height: 1; text-align: right; }
