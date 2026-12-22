@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Source+Serif+4:ital@1&display=swap");
 
 .kjv-bible-search { margin: 0 0 1.25rem; padding: 1rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .5rem; }
 .kjv-bible-search > label { display: block; margin-bottom: .45rem; font-size: .85rem; font-weight: 700; }
@@ -324,4 +324,11 @@
 /* Match the search input border to the blue helper text below it. */
 .kjv-bible-search-row input {
   border: 1px solid #1976d2;
+}
+
+
+/* Supplemental words retain their source-level distinction without visible brackets. */
+#kjv-passage .kjv-supplemental-text {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-style: italic;
 }
