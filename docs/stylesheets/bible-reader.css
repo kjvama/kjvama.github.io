@@ -217,8 +217,7 @@
   border: 2px solid #555;
   border-radius: 0 .35rem .35rem .35rem;
   background: var(--md-code-bg-color);
-  pointer-events: auto;
-  cursor: pointer;
+  pointer-events: none;
 }
 
 #kjv-passage .kjv-verse-bookmark {
@@ -272,7 +271,7 @@
 }
 
 #kjv-passage .kjv-verse-text {
-  cursor: pointer;
+  cursor: text;
 }
 
 #kjv-passage .kjv-verse-bookmark {
