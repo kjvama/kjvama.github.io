@@ -389,17 +389,16 @@
 
   // Italicize supplied words in square brackets in Scripture verses only.
   // Closing notes are rendered separately and intentionally keep their source styling.
-  function appendVerseTextWithItalics(container, text) {
-    const pattern = /\[([^\]]+)\]/g;
+  // Keep supplied words in square brackets; do not italicize them.
+  function appendVerseTextWithBrackets(container, text) {
+    const pattern = /\\[([^\\]]+)\\]/g;
     let lastIndex = 0;
     let match;
     while ((match = pattern.exec(text)) !== null) {
       if (match.index > lastIndex) {
         container.append(document.createTextNode(text.slice(lastIndex, match.index)));
       }
-      const suppliedWord = document.createElement("em");
-      suppliedWord.textContent = match[1];
-      container.append(suppliedWord);
+      container.append(document.createTextNode("[" + match[1] + "]"));
       lastIndex = pattern.lastIndex;
     }
     if (lastIndex < text.length) {
@@ -446,7 +445,7 @@
 
       const verseText = document.createElement("span");
       verseText.className = "kjv-verse-text";
-      appendVerseTextWithItalics(verseText, verse.textContent);
+      appendVerseTextWithBrackets(verseText, verse.textContent);
       verseLine.append(verseText);
       paragraph.append(verseLine);
     });
