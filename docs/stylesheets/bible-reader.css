@@ -191,3 +191,52 @@
 #kjv-browse-heading {
   scroll-margin-top: 2.5rem;
 }
+
+/* Integrate the location bookmark with the highlighted verse as one continuous panel. */
+#kjv-passage .kjv-verse.kjv-verse-highlight {
+  border: 1px solid var(--md-primary-fg-color--light);
+  border-radius: 0 .35rem .35rem 0;
+  outline: none;
+  background: var(--md-code-bg-color);
+}
+
+#kjv-passage .kjv-verse-bookmark {
+  top: -1px;
+  right: 100%;
+  bottom: -1px;
+  width: 10.5rem;
+  min-height: 0;
+  margin-right: 0;
+  padding: .45em .7em;
+  border: 1px solid var(--md-primary-fg-color--light);
+  border-right: 0;
+  border-radius: .35rem 0 0 .35rem;
+  background: var(--md-code-bg-color);
+  line-height: 1.4;
+}
+
+#kjv-passage .kjv-verse-bookmark-book,
+#kjv-passage .kjv-verse-bookmark-chapter {
+  min-height: 0;
+}
+
+@media (max-width: 700px) {
+  #kjv-passage .kjv-verse.kjv-verse-highlight {
+    border-radius: 0 0 .35rem .35rem;
+  }
+
+  #kjv-passage .kjv-verse-bookmark {
+    position: static;
+    grid-column: 1 / -1;
+    width: auto;
+    margin: 0;
+    padding: .35em .65em;
+    border: 1px solid var(--md-primary-fg-color--light);
+    border-bottom: 0;
+    border-radius: .35rem .35rem 0 0;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 1em;
+  }
+}
+
