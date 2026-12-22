@@ -291,3 +291,12 @@
   font-feature-settings: "lnum" 1;
   line-height: 1.25;
 }
+
+
+/* Brief search-input guidance. */
+.kjv-search-hint {
+  margin: .35rem 0 0;
+  color: #1976d2;
+  font-size: .75rem;
+  line-height: 1.4;
+}
