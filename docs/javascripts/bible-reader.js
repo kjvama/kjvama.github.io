@@ -601,8 +601,8 @@
           return;
         }
         const onText = isPointOnVerseText(event, verseText);
-        verseLine.style.cursor = onText ? "text" : "pointer";
-        if (verseText) verseText.style.cursor = onText ? "text" : "pointer";
+        verseLine.style.cursor = "default";
+        if (verseText) verseText.style.cursor = onText ? "text" : "default";
       });
 
       passage.addEventListener("click", (event) => {
