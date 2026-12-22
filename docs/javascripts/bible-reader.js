@@ -333,7 +333,6 @@
   function selectVerse(verseNumber, updateUrl = true) {
     if (!currentBook || !Number.isInteger(verseNumber) || verseNumber < 1) return;
 
-    const target = passage.querySelector('.kjv-verse-number');
     const verseLine = [...passage.querySelectorAll(".kjv-verse")].find(
       (line) => Number(line.querySelector(".kjv-verse-number")?.textContent) === verseNumber
     );
