@@ -180,3 +180,10 @@
 .kjv-chapter-navigation-top + #kjv-status {
   margin-top: .75rem;
 }
+
+
+/* Keep chapter navigation scroll targets clear of the sticky site header. */
+#kjv-reader-controls,
+#kjv-browse-heading {
+  scroll-margin-top: 5rem;
+}
