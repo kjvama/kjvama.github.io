@@ -555,7 +555,6 @@
       });
 
       const initialUrl = new URL(window.location.href);
-      const hasExplicitReadingPosition = ["book", "chapter", "verse"].some((key) => initialUrl.searchParams.has(key));
       const requestedBookValue = (initialUrl.searchParams.get("book") || "genesis").toLowerCase();
       const requestedBookIndex = books.indexOf(requestedBookValue);
       const requestedBook = requestedBookIndex >= 0
