@@ -329,6 +329,30 @@
     return bookmark;
   }
 
+  // Return true only when the pointer is over a visible, non-whitespace text glyph.
+  // The line box and its line-height gaps remain available as verse-selection space.
+  function isPointOnVerseText(event, verseText) {
+    if (!verseText) return false;
+    const walker = document.createTreeWalker(verseText, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      const value = node.nodeValue || "";
+      const range = document.createRange();
+      for (let index = 0; index < value.length; index += 1) {
+        if (/\\s/.test(value[index])) continue;
+        range.setStart(node, index);
+        range.setEnd(node, index + 1);
+        for (const rect of range.getClientRects()) {
+          if (
+            event.clientX >= rect.left && event.clientX <= rect.right &&
+            event.clientY >= rect.top && event.clientY <= rect.bottom
+          ) return true;
+        }
+      }
+    }
+    return false;
+  }
+
   // Update only the selected verse decoration. Keep the chapter DOM intact.
   function selectVerse(verseNumber, updateUrl = true) {
     if (!currentBook || !Number.isInteger(verseNumber) || verseNumber < 1) return;
@@ -530,12 +554,26 @@
           showChapter(selectedBook, 1);
         }
       });
-      // Select a verse from its non-text area while preserving normal text selection.
+      // Text glyphs retain normal text selection; all surrounding verse space selects the verse.
+      passage.addEventListener("pointermove", (event) => {
+        const verseLine = event.target.closest(".kjv-verse");
+        if (!verseLine || !passage.contains(verseLine)) return;
+        if (event.target.closest(".kjv-verse-bookmark")) {
+          verseLine.style.cursor = "default";
+          return;
+        }
+        const verseText = verseLine.querySelector(".kjv-verse-text");
+        verseLine.style.cursor = isPointOnVerseText(event, verseText) ? "text" : "pointer";
+      });
+
       passage.addEventListener("click", (event) => {
         const verseLine = event.target.closest(".kjv-verse");
         if (!verseLine || !passage.contains(verseLine)) return;
-        if (event.target.closest(".kjv-verse-text, .kjv-verse-bookmark")) return;
+        if (event.target.closest(".kjv-verse-bookmark")) return;
         if (!currentBook) return;
+
+        const verseText = verseLine.querySelector(".kjv-verse-text");
+        if (isPointOnVerseText(event, verseText)) return;
 
         const verseNumber = Number(verseLine.querySelector(".kjv-verse-number")?.textContent);
         if (!Number.isInteger(verseNumber) || verseNumber < 1 || verseNumber === currentTargetVerse) return;
