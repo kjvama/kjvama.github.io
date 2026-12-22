@@ -223,7 +223,7 @@
 #kjv-passage .kjv-verse-bookmark {
   position: absolute;
   top: calc(-1.65em - 2px);
-  left: 1em;
+  left: 1.7em;
   right: auto;
   bottom: auto;
   z-index: 1;
