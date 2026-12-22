@@ -784,12 +784,13 @@
   // existing reader instance; all other sidebar navigation remains untouched.
   if (!window.__kjvamaSidebarResetHandlerInstalled) {
     document.addEventListener("click", (event) => {
-      const link = event.target.closest("a[href]");
+      const target = event.target instanceof Element ? event.target : event.target.parentElement;
+      const link = target?.closest("a[href]");
       if (!link) return;
 
       const targetUrl = new URL(link.href, window.location.href);
-      const currentPath = window.location.pathname.replace(/index\\.html$/, "");
-      const targetPath = targetUrl.pathname.replace(/index\\.html$/, "");
+      const currentPath = window.location.pathname.replace(/index\.html$/, "");
+      const targetPath = targetUrl.pathname.replace(/index\.html$/, "");
       const readerPath = new URL("/bible-reading/reading-the-kjv/", window.location.origin).pathname;
 
       if (currentPath !== readerPath || targetPath !== readerPath) return;
