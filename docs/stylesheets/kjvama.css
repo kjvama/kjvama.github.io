@@ -45,3 +45,26 @@
   font-size: .66rem;
   white-space: nowrap;
 }
+
+/* Keep content links familiar and easy to recognize.
+   Navigation, buttons, and other controls retain their dedicated theme styling. */
+.md-content a:link {
+  color: #0000ee;
+}
+
+.md-content a:visited {
+  color: #551a8b;
+}
+
+.md-content a:hover,
+.md-content a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+/* Preserve the polished Material styling for sidebar and header navigation. */
+.md-header a,
+.md-tabs a,
+.md-sidebar a {
+  color: inherit;
+}
