@@ -11,7 +11,7 @@ Select a book and chapter to read the King James Version. The reader uses the or
     </select>
     <div class="kjv-reader-book-field">
       <select id="kjv-search-book" aria-label="Book" aria-describedby="kjv-reader-book-hint"><option value="all">All Books</option></select>
-      <p id="kjv-reader-book-hint" class="kjv-reader-book-hint">* Select the book you want to read first.</p>
+      <p id="kjv-reader-book-hint" class="kjv-reader-book-hint">&#42; Select the book you want to read first.</p>
     </div>
     <select id="kjv-search-chapter" aria-label="Chapter"><option value="1">Chapter 1</option></select>
     <button id="kjv-search-button" type="button">Search</button>
