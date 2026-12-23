@@ -39,6 +39,17 @@ async function cursorAt(page, point) {
 }
 
 test.describe("KJVAMA Bible Reader", () => {
+  test("Bible search input accepts English letters and removes Korean characters", async ({ page }) => {
+    await page.goto("/bible-reading/search-the-king-james-bible/");
+    const input = page.locator("#kjv-search-input");
+    await expect(input).toHaveAttribute("lang", "en");
+    await expect(input).toHaveAttribute("inputmode", "latin");
+    await input.fill("John 요한 10 shepherd");
+    await expect(input).toHaveValue("John  10 shepherd");
+    await input.fill("grace 은혜 and peace");
+    await expect(input).toHaveValue("grace  and peace");
+  });
+
   test("loads the requested chapter and highlights the requested verse", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
     await expect(page.locator("#kjv-passage-heading")).toHaveText("Matthew 8");
