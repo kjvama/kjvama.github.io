@@ -382,3 +382,29 @@
 #kjv-reader[data-reader-mode="search"] #kjv-history-builder-launcher { display: none; }
 #kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-history-builder-launcher { display: block; }
 #kjv-reader[data-reader-mode="browse"] #kjv-history-builder-launcher { display: none !important; }
+
+
+/* Search page: use the requested red emphasis for the search frame and its helper text. */
+#kjv-reader[data-reader-mode="search"] .kjv-bible-search {
+  border: 1px solid #c62828 !important;
+}
+#kjv-reader[data-reader-mode="search"] .kjv-bible-search-row input {
+  border: 1px solid #c62828 !important;
+}
+#kjv-reader[data-reader-mode="search"] .kjv-search-hint {
+  color: #c62828 !important;
+}
+
+/* Give the selected verse consistent breathing room on every side. */
+#kjv-passage .kjv-verse.kjv-verse-highlight {
+  box-sizing: border-box !important;
+  padding: .38em .9em !important;
+  grid-template-columns: 1.7em 1em minmax(0, 1fr) !important;
+  column-gap: .16em !important;
+}
+#kjv-passage .kjv-verse.kjv-verse-highlight::before {
+  top: -2px !important;
+  right: -2px !important;
+  bottom: -2px !important;
+  left: -2px !important;
+}
