@@ -130,3 +130,5 @@
 #kjv-chapter-tool #kjv-tool-download{background:#c58bb9;color:#211522;border:1px solid #a85c9b;font-weight:600}
 #kjv-chapter-tool #kjv-tool-chapter-status:empty{display:none}
 @media(max-width:600px){#kjv-chapter-tool .kjv-chapter-workspace-selection{grid-template-columns:1fr}}
+
+#kjv-chapter-tool .kjv-markdown-download-row[hidden]{display:none!important}
