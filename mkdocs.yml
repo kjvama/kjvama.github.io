@@ -44,7 +44,7 @@ nav:
   - Bible Reading:
       - Overview: bible-reading/index.md
       - Reading the King James Bible: bible-reading/reading-the-kjv.md
-      - Chapter Markdown Generator: bible-reading/chapter-markdown-generator.md
+      - Bible Reading History Builder: bible-reading/chapter-markdown-generator.md
       - Markdown Viewer: bible-reading/markdown-viewer.md
   - Bible Study:
       - Overview: bible-study/index.md
