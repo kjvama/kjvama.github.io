@@ -28,3 +28,27 @@
 
 /* Preserve KJV paragraph-start markers in the Markdown Viewer. */
 .kjv-viewer-verses li.kjv-paragraph-start::after{content:"¶";display:inline-block;margin-left:.45em;font-size:.78em;color:var(--muted);vertical-align:.08em}
+
+/* Keep each preview verse row full-width so Scripture text wraps as normal prose. */
+#kjv-chapter-tool .kjv-tool-chapter-preview,
+#kjv-chapter-tool .kjv-tool-chapter-preview > .kjv-paragraph {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+#kjv-chapter-tool .kjv-tool-chapter-preview .kjv-verse {
+  display: grid;
+  grid-template-columns: 1em 1.8em minmax(0, 1fr);
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+#kjv-chapter-tool .kjv-tool-chapter-preview .kjv-verse-text {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
