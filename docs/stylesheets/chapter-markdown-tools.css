@@ -296,7 +296,7 @@
 }
 @media (max-width: 600px) {
   .kjv-viewer-content {
-    font-size: min(1.45rem, 1.4rem);
+    font-size: min(var(--kjv-viewer-font, 1.45rem), 1.4rem);
   }
 }
 @media print {
@@ -320,6 +320,9 @@
   grid-template-columns: 1.55em .8em minmax(0, 1fr);
   column-gap: .12em;
   align-items: start;
+  box-sizing: border-box;
+  padding-top: .35em;
+  padding-bottom: .35em;
   text-indent: 0;
 }
 .kjv-viewer-content .kjv-verse-number {
