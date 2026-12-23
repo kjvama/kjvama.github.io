@@ -505,3 +505,19 @@
 #kjv-reader .kjv-reader-font-toolbar button{min-height:2.35rem;padding:.35rem .7rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.25rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color);cursor:pointer}
 #kjv-reader .kjv-reader-font-toolbar span{min-width:2.8rem;text-align:center;font-size:.75rem}
 @media(max-width:700px){#kjv-reader .kjv-builder-filter{grid-template-columns:1fr 1fr;gap:.6rem;padding:1rem}#kjv-reader .kjv-builder-filter button{width:100%}}
+
+
+/* Require an explicit book selection before opening a chapter in Reading. */
+#kjv-reader .kjv-builder-filter #kjv-search-book {
+  border: 2px solid #1976d2;
+}
+#kjv-reader .kjv-reader-book-hint {
+  grid-column: 2;
+  margin: -.55rem 0 0;
+  color: #1976d2;
+  font-size: .8rem;
+  line-height: 1.4;
+}
+@media (max-width: 700px) {
+  #kjv-reader .kjv-reader-book-hint { grid-column: 1 / -1; }
+}
