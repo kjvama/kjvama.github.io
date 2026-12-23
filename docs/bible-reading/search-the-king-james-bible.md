@@ -62,7 +62,6 @@ Search the King James Bible by word or phrase. Choose a testament or book to nar
   </div>
 
   <h2 id="kjv-browse-heading">Browse the Bible</h2>
-  <p>Select any book below to begin reading from its first chapter.</p>
   <div id="kjv-book-groups" class="kjv-book-groups"></div>
 </div>
 
