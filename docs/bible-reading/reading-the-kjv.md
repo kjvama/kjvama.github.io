@@ -29,8 +29,6 @@ Select a book and chapter to read the King James Version. The reader uses the or
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
 
-  <p class="kjv-reader-generator-link"><a id="kjv-open-generator" href="/bible-reading/chapter-markdown-generator/">Create a Markdown copy of this chapter</a></p>
-
   <div id="kjv-reader-controls" class="kjv-reader-controls">
     <div class="kjv-reader-field">
       <label for="kjv-book">Book</label>
@@ -60,6 +58,11 @@ Select a book and chapter to read the King James Version. The reader uses the or
     <button id="kjv-previous" type="button" disabled>← Previous</button>
     <button id="kjv-next" type="button" disabled>Next →</button>
   </div>
+
+  <section id="kjv-history-builder-launcher" class="kjv-history-builder-launcher" aria-label="Bible Reading History Builder" hidden>
+    <button id="kjv-history-builder-add" class="kjv-history-builder-add" type="button" disabled>Add Bible Chapter to Bible Reading History Builder</button>
+    <div id="kjv-history-builder-list" class="kjv-history-builder-list" aria-label="Added Bible chapters"></div>
+  </section>
 
   <h2 id="kjv-browse-heading">Browse the Bible</h2>
   <p>Select any book below to begin reading from its first chapter.</p>

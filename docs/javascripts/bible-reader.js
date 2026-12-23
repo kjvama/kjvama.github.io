@@ -32,7 +32,9 @@
   const fontDown = root.querySelector("#kjv-font-down");
   const fontUp = root.querySelector("#kjv-font-up");
   const fontValue = root.querySelector("#kjv-font-value");
-  const generatorLink = root.querySelector("#kjv-open-generator");
+  const historyBuilderLauncher = root.querySelector("#kjv-history-builder-launcher");
+  const historyBuilderAdd = root.querySelector("#kjv-history-builder-add");
+  const historyBuilderList = root.querySelector("#kjv-history-builder-list");
   const searchTestament = root.querySelector("#kjv-search-testament");
   const searchBook = root.querySelector("#kjv-search-book");
   const searchInput = root.querySelector("#kjv-search-input");
@@ -46,6 +48,9 @@
   let currentTargetVerse = 1;
   let fontSize = 1.45;
   let searchRequest = 0;
+  const historyBuilderEntries = [];
+  let historyBuilderWindow = null;
+  const historyBuilderWindowName = "KJVAMABibleReadingHistoryBuilder";
 
   const fileName = (number) => String(number).padStart(2, "0") + "-" + books[number - 1] + ".json";
 
@@ -554,8 +559,49 @@
     currentChapter = chapterNumber;
     currentTargetVerse = targetVerse;
     setStatus("");
+    if (historyBuilderLauncher) historyBuilderLauncher.hidden = false;
+    if (historyBuilderAdd) {
+      historyBuilderAdd.disabled = false;
+      historyBuilderAdd.textContent = "Add " + book.bookName + " Chapter " + chapterNumber + " to Bible Reading History Builder";
+    }
     if (targetVerse !== null && scrollToTarget) {
       requestAnimationFrame(() => passage.querySelector(".kjv-verse-highlight")?.scrollIntoView({ behavior: "smooth", block: "center" }));
+    }
+  }
+
+  function renderHistoryBuilderEntries() {
+    if (!historyBuilderList) return;
+    historyBuilderList.replaceChildren();
+    historyBuilderEntries.forEach((entry, index) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "kjv-history-builder-item";
+      button.textContent = "#" + (index + 1) + " " + entry.bookName + " " + entry.chapter;
+      button.setAttribute("aria-label", "Open " + entry.bookName + " Chapter " + entry.chapter + " in Bible Reading History Builder");
+      button.addEventListener("click", () => openHistoryBuilder(entry.bookNo, entry.chapter));
+      historyBuilderList.append(button);
+    });
+  }
+
+  function openHistoryBuilder(bookNumber, chapterNumber) {
+    const builderUrl = new URL("/bible-reading/chapter-markdown-generator/", window.location.origin);
+    builderUrl.searchParams.set("book", books[bookNumber - 1]);
+    builderUrl.searchParams.set("chapter", String(chapterNumber));
+    builderUrl.searchParams.set("verse", "1");
+
+    if (historyBuilderWindow && !historyBuilderWindow.closed) {
+      historyBuilderWindow.postMessage({
+        type: "kjvama-history-builder-select-chapter",
+        book: books[bookNumber - 1],
+        chapter: chapterNumber
+      }, window.location.origin);
+      historyBuilderWindow.focus();
+      return;
+    }
+
+    historyBuilderWindow = window.open(builderUrl.href, historyBuilderWindowName);
+    if (!historyBuilderWindow) {
+      setStatus("The Bible Reading History Builder could not be opened. Please allow pop-ups for this site.", true);
     }
   }
 
@@ -571,7 +617,6 @@
 
   async function showChapter(bookNumber, chapterNumber, targetVerse = 1, updateUrl = true) {
     if (updateUrl) updateReaderUrl(bookNumber, chapterNumber, targetVerse);
-    if (generatorLink) generatorLink.href = "/bible-reading/chapter-markdown-generator/?book=" + encodeURIComponent(books[bookNumber - 1]) + "&chapter=" + chapterNumber;
     setStatus("Loading Scripture…");
     passage.setAttribute("aria-busy", "true");
     try {
@@ -709,6 +754,17 @@
       searchInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") searchBible();
       });
+      if (historyBuilderAdd) {
+        historyBuilderAdd.addEventListener("click", () => {
+          if (!currentBook || !currentChapter) return;
+          historyBuilderEntries.push({
+            bookNo: currentBook.bookNo,
+            bookName: currentBook.bookName,
+            chapter: currentChapter
+          });
+          renderHistoryBuilderEntries();
+        });
+      }
       bookSelect.addEventListener("change", () => showChapter(Number(bookSelect.value), 1));
       chapterSelect.addEventListener("change", () => {
         if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value));
@@ -814,6 +870,7 @@
           passage.replaceChildren();
           heading.textContent = "";
           bottomHeading.textContent = "";
+          if (historyBuilderLauncher) historyBuilderLauncher.hidden = true;
           currentBook = null;
           currentChapter = 1;
           currentTargetVerse = 1;

@@ -10,6 +10,25 @@
     const addBtn=$("kjv-tool-add-full"),preview=$("kjv-tool-chapter-preview"),heading=$("kjv-tool-chapter-heading"),status=$("kjv-tool-chapter-status");
     const downloadRow=root.querySelector(".kjv-markdown-download-row"),filenameDisplay=$("kjv-tool-filename-display"),downloadBtn=$("kjv-tool-download");
     const cache=new Map();let current=null,documentChapters=[],generatedFilename="";
+    window.addEventListener("message", async event => {
+      if (event.origin !== window.location.origin || !event.data || event.data.type !== "kjvama-history-builder-select-chapter") return;
+      const bookNumber = slugs.indexOf(String(event.data.book || "").toLowerCase()) + 1;
+      const chapterNumber = Math.max(1, Number(event.data.chapter) || 1);
+      if (bookNumber < 1) return;
+      testament.value = bookNumber >= 40 ? "nt" : "all";
+      fillBooks();
+      bookSelect.value = String(bookNumber);
+      try {
+        const book = await load(bookNumber);
+        chapterSelect.replaceChildren();
+        book.chapters.forEach(ch => chapterSelect.add(new Option("Chapter " + ch.chapterNo, String(ch.chapterNo))));
+        const selectedChapter = Math.min(chapterNumber, book.chapters.length);
+        chapterSelect.value = String(selectedChapter);
+        await showChapter(bookNumber, selectedChapter, true);
+      } catch (error) {
+        status.textContent = error.message;
+      }
+    });
     const title=s=>s.replace(/(^|-|\\s)\\w/g,c=>c.toUpperCase()).replace(/-/g," ");
     const file=n=>String(n).padStart(2,"0")+"-"+slugs[n-1]+".json";
     async function load(n){if(!cache.has(n)){const r=await fetch("/data/bible-json/"+file(n),{cache:"force-cache"});if(!r.ok)throw Error("Bible data could not be loaded ("+r.status+").");cache.set(n,await r.json());}return cache.get(n);}
