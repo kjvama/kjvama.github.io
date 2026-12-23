@@ -27,33 +27,26 @@ Search the King James Bible, collect chapter links on this page, and save the se
     <div id="kjv-tool-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
 
-  <section class="kjv-chapter-workspace" aria-labelledby="kjv-chapter-workspace-title">
-    <h2 id="kjv-chapter-workspace-title">Bible Reading History</h2>
-    <p>Select a book and chapter to display links to each verse in Bible Reader. Choose **Add Chapter** to put the complete KJV chapter text into your Markdown document, then choose **Download Markdown** to save it.</p>
+  <section class="kjv-chapter-workspace" aria-label="Bible reading history builder">
     <div class="kjv-chapter-workspace-selection">
-      <label for="kjv-tool-book">Book</label>
-      <select id="kjv-tool-book"></select>
-      <label for="kjv-tool-chapter">Chapter</label>
-      <select id="kjv-tool-chapter"></select>
-      <button id="kjv-tool-add-full" type="button" disabled>Add Chapter</button>
+      <div class="kjv-workspace-field">
+        <label for="kjv-tool-book">Book</label>
+        <select id="kjv-tool-book"></select>
+      </div>
+      <div class="kjv-workspace-field">
+        <label for="kjv-tool-chapter">Chapter</label>
+        <select id="kjv-tool-chapter"></select>
+      </div>
     </div>
-    <div class="kjv-markdown-download-row">
-      <label for="kjv-tool-filename">Markdown file name</label>
-      <input id="kjv-tool-filename" type="text" value="kjv-reading-history.md" placeholder="my-bible-reading.md">
-      <button id="kjv-tool-download" type="button" disabled>Download Markdown</button>
+    <div class="kjv-markdown-build-row">
+      <button id="kjv-tool-add-full" type="button" disabled>Add Full Verse</button>
+      <span id="kjv-tool-filename-display" hidden></span>
+      <button id="kjv-tool-download" type="button" hidden disabled>Download Markdown</button>
     </div>
-    <p id="kjv-tool-chapter-status" role="status">Choose a book and chapter, or select a chapter from the search results.</p>
+    <p id="kjv-tool-chapter-status" role="status" aria-live="polite"></p>
     <h3 id="kjv-tool-chapter-heading"></h3>
     <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-links"></div>
-    <div class="kjv-tool-document-actions">
-      <a id="kjv-tool-open-reader" href="/bible-reading/reading-the-kjv/">Open in Bible Reader</a>
-      <button id="kjv-tool-view" type="button" disabled>Open in Markdown Viewer</button>
-      <button id="kjv-tool-download" type="button" disabled>Download Markdown</button>
-      <button id="kjv-tool-clear" type="button" disabled>Clear Document</button>
-    </div>
-    <p id="kjv-tool-document-status" role="status">The Markdown document is empty.</p>
   </section>
-</div>
 
 The document is ordinary Markdown. Each added chapter includes its complete KJV verse text.
 
