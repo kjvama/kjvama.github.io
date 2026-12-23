@@ -349,3 +349,10 @@
   grid-column: 3;
   min-width: 0;
 }
+
+
+/* Paragraph markers belong in the dedicated middle grid column, never after verse text. */
+.kjv-viewer-content .kjv-viewer-verses li.kjv-paragraph-start::after {
+  content: none !important;
+  display: none !important;
+}
