@@ -145,7 +145,7 @@
     if (submittedSearchCriteria) {
       const criteria = document.createElement("p");
       criteria.className = "kjv-search-criteria";
-      criteria.textContent = `Search: “${submittedSearchCriteria.query}” · ${submittedSearchCriteria.testament} · ${submittedSearchCriteria.book}`;
+      criteria.textContent = `Search: “${submittedSearchCriteria.query}” · ${submittedSearchCriteria.testament} · ${submittedSearchCriteria.book} · ${submittedSearchCriteria.chapter}`;
       searchResults.append(criteria);
     }
     const summary = document.createElement("p");
@@ -253,7 +253,7 @@
       searchResults.append(pagination);
     }
     searchStatus.textContent = submittedSearchCriteria
-      ? `Search completed: “${submittedSearchCriteria.query}” · ${submittedSearchCriteria.testament} · ${submittedSearchCriteria.book}.`
+      ? `Search completed: “${submittedSearchCriteria.query}” · ${submittedSearchCriteria.testament} · ${submittedSearchCriteria.book} · ${submittedSearchCriteria.chapter}.`
       : `Search completed for “${query}”.`;
   }
 
@@ -732,6 +732,11 @@
         }
         // Changing the search scope must not change the passage currently being read.
         // The reader navigates only after an explicit Search or result selection.
+      });
+      searchChapter.addEventListener("change", () => {
+        if (searchMatches.length) {
+          searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
+        }
       });
       // Unselected verse whitespace is clickable; the selected binder panel is inert.
       passage.addEventListener("pointermove", (event) => {
