@@ -404,3 +404,19 @@
   column-gap: .18em;
   outline-offset: 0;
 }
+
+
+/* Keep the Search-page shortcut directly below the Reading search panel. */
+.kjv-reader-search-link {
+  margin: -.7rem 0 1.25rem;
+  text-align: right;
+  font-size: .8rem;
+}
+.kjv-reader-search-link a {
+  color: var(--md-primary-fg-color);
+  text-decoration: none;
+}
+.kjv-reader-search-link a:hover {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
