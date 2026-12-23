@@ -582,7 +582,12 @@
       renderChapter(book, chapterNumber, targetVerse);
     } catch (error) {
       passage.replaceChildren();
-      setStatus("The Bible text could not be loaded. Please refresh the page and try again. " + error.message, true);
+      const message = "The Bible text could not be loaded. Please refresh the page and try again. " + error.message;
+      if (root.dataset.readerMode === "search") {
+        searchStatus.textContent = message;
+      } else {
+        setStatus(message, true);
+      }
     } finally {
       passage.removeAttribute("aria-busy");
     }
@@ -735,9 +740,12 @@
 
         await showChapter(bookNumber, chapterNumber);
         requestAnimationFrame(() => {
-          const anchor = navigationArea === "top"
-            ? root.querySelector("#kjv-reader-controls")
-            : root.querySelector("#kjv-browse-heading");
+          const isSearchPage = root.dataset.readerMode === "search";
+          const anchor = isSearchPage
+            ? (navigationArea === "top" ? heading : bottomHeading)
+            : (navigationArea === "top"
+              ? root.querySelector("#kjv-reader-controls")
+              : root.querySelector("#kjv-browse-heading"));
           anchor?.scrollIntoView({
             behavior: "smooth",
             block: navigationArea === "top" ? "start" : "end"
@@ -809,7 +817,12 @@
         requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
       });
     } catch (error) {
-      setStatus("The Bible Reading data could not be initialized. " + error.message, true);
+      const message = "The Bible Reading data could not be initialized. " + error.message;
+      if (root.dataset.readerMode === "search") {
+        searchStatus.textContent = message;
+      } else {
+        setStatus(message, true);
+      }
     }
   }
 
