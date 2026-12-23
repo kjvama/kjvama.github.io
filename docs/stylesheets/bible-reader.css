@@ -384,27 +384,23 @@
 #kjv-reader[data-reader-mode="browse"] #kjv-history-builder-launcher { display: none !important; }
 
 
-/* Search page: use the requested red emphasis for the search frame and its helper text. */
+/* Search page: red emphasis applies to the frame, input, and both guidance lines. */
 #kjv-reader[data-reader-mode="search"] .kjv-bible-search {
-  border: 1px solid #c62828 !important;
+  border: 1px solid #c62828;
 }
 #kjv-reader[data-reader-mode="search"] .kjv-bible-search-row input {
-  border: 1px solid #c62828 !important;
+  border: 1px solid #c62828;
 }
-#kjv-reader[data-reader-mode="search"] .kjv-search-hint {
-  color: #c62828 !important;
+#kjv-reader[data-reader-mode="search"] .kjv-search-hint,
+#kjv-reader[data-reader-mode="search"] #kjv-search-status {
+  color: #c62828;
 }
 
-/* Give the selected verse consistent breathing room on every side. */
+/* Keep the selected verse's border outside its padded content. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
-  box-sizing: border-box !important;
-  padding: .38em .9em !important;
-  grid-template-columns: 1.7em 1em minmax(0, 1fr) !important;
-  column-gap: .16em !important;
-}
-#kjv-passage .kjv-verse.kjv-verse-highlight::before {
-  top: -2px !important;
-  right: -2px !important;
-  bottom: -2px !important;
-  left: -2px !important;
+  box-sizing: border-box;
+  padding: .35em .8em;
+  grid-template-columns: 1.7em 1em minmax(0, 1fr);
+  column-gap: .18em;
+  outline-offset: 0;
 }
