@@ -357,3 +357,16 @@
   display: flex;
 }
 #kjv-reader[data-reader-mode="search"] .kjv-reader-controls { display: none; }
+
+
+/* Browse the Bible is a book-index page, not a reader or search page. */
+#kjv-reader[data-reader-mode="browse"] .kjv-bible-search,
+#kjv-reader[data-reader-mode="browse"] .kjv-reader-generator-link,
+#kjv-reader[data-reader-mode="browse"] #kjv-reader-controls,
+#kjv-reader[data-reader-mode="browse"] .kjv-chapter-navigation,
+#kjv-reader[data-reader-mode="browse"] #kjv-status,
+#kjv-reader[data-reader-mode="browse"] #kjv-passage-heading,
+#kjv-reader[data-reader-mode="browse"] #kjv-passage,
+#kjv-reader[data-reader-mode="browse"] #kjv-passage-heading-bottom {
+  display: none !important;
+}
