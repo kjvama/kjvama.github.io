@@ -69,3 +69,27 @@
   overflow-wrap: normal !important;
   word-break: normal !important;
 }
+
+/* Chapter selector displays navigation links, not a second Bible text preview. */
+#kjv-chapter-tool .kjv-chapter-verse-links {
+  columns: 3 12rem;
+  column-gap: 2rem;
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+#kjv-chapter-tool .kjv-chapter-verse-links li {
+  break-inside: avoid;
+  margin: .25rem 0;
+}
+#kjv-chapter-tool .kjv-tool-document-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin-top: 1.25rem;
+}
+#kjv-chapter-tool #kjv-tool-download {
+  border-color: var(--md-primary-fg-color);
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+  font-weight: 600;
+}
