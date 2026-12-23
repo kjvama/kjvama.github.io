@@ -1,0 +1,18 @@
+(() => {
+  "use strict";
+  const root=document.getElementById("kjv-markdown-viewer");if(!root||root.dataset.initialized)return;root.dataset.initialized="true";
+  const $=id=>root.querySelector("#"+id),file=$("kjv-viewer-file"),content=$("kjv-viewer-content"),status=$("kjv-viewer-status"),download=$("kjv-viewer-download");
+  let markdown="",font=1.18,dark=false;
+  const escape=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  function inline(s){return escape(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\`(.+?)\`/g,"<code>$1</code>");}
+  function render(){const lines=markdown.replace(/\r/g,"").split("\n");let html="",paragraph=[],list=false;const flush=()=>{if(paragraph.length){html+="<p>"+inline(paragraph.join(" "))+"</p>";paragraph=[];}};for(const line of lines){if(!line.trim()){flush();if(list){html+="</ol>";list=false;}continue;}const h=line.match(/^(#{1,3})\s+(.+)$/);if(h){flush();if(list){html+="</ol>";list=false;}const level=h[1].length;html+="<h"+level+">"+inline(h[2])+"</h"+level+">";continue;}if(/^---+$/.test(line.trim())){flush();if(list){html+="</ol>";list=false;}html+="<hr>";continue;}const item=line.match(/^(?:¶\s*)?(\d+)\.\s+(.+)$/);if(item){flush();if(!list){html+="<ol class='kjv-viewer-verses'>";list=true;}html+="<li value='"+Number(item[1])+"'>"+inline(item[2])+"</li>";continue;}if(list){html+="</ol>";list=false;}paragraph.push(line.trim());}flush();if(list)html+="</ol>";content.innerHTML=html||"<p class='kjv-viewer-empty'>The document is empty.</p>";content.style.setProperty("--kjv-viewer-font",font+"rem");root.classList.toggle("is-dark",dark);download.disabled=!markdown.trim();}
+  function setDocument(text,label){markdown=text;status.textContent=label+" · "+markdown.length.toLocaleString()+" characters.";render();}
+  file.addEventListener("change",async()=>{const f=file.files?.[0];if(!f)return;setDocument(await f.text(),f.name);});
+  $("kjv-viewer-font-down").addEventListener("click",()=>{font=Math.max(.9,Math.round((font-.1)*10)/10);render();});
+  $("kjv-viewer-font-up").addEventListener("click",()=>{font=Math.min(1.8,Math.round((font+.1)*10)/10);render();});
+  $("kjv-viewer-theme").addEventListener("click",e=>{dark=!dark;e.currentTarget.textContent=dark?"Light mode":"Dark mode";render();});
+  $("kjv-viewer-fullscreen").addEventListener("click",()=>{if(!document.fullscreenElement)root.requestFullscreen?.();else document.exitFullscreen?.();});
+  $("kjv-viewer-print").addEventListener("click",()=>window.print());
+  download.addEventListener("click",()=>{const blob=new Blob([markdown],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="kjv-markdown.md";a.click();URL.revokeObjectURL(url);});
+  const stored=sessionStorage.getItem("kjvama-markdown-document");if(stored){sessionStorage.removeItem("kjvama-markdown-document");setDocument(stored,"Generated chapter document");}
+})();
