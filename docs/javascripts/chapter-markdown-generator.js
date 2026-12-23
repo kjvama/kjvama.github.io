@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  function initializeChapterTool() {
   const root = document.getElementById("kjv-chapter-tool");
   if (!root || root.dataset.initialized) return;
   root.dataset.initialized = "true";
