@@ -1,6 +1,5 @@
 # Browse the Bible
 
-Choose a book and chapter to explore the King James Bible. Select any book below or use the chapter controls to move through Scripture.
 
 <div id="kjv-reader" class="kjv-reader-shell" data-reader-mode="browse">
   <section class="kjv-bible-search" aria-label="Search the King James Bible">
@@ -61,7 +60,6 @@ Choose a book and chapter to explore the King James Bible. Select any book below
     <button id="kjv-next" type="button" disabled>Next →</button>
   </div>
 
-  <h2 id="kjv-browse-heading">Browse the Bible</h2>
   <p>Select any book below to begin reading from its first chapter.</p>
   <div id="kjv-book-groups" class="kjv-book-groups"></div>
 </div>
