@@ -1,4 +1,5 @@
 const { test, expect } = require("@playwright/test");
+const fs = require("node:fs/promises");
 
 const readingPath = "/bible-reading/reading-the-kjv/";
 
@@ -189,4 +190,48 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     await button.click();
     await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
   });
+
+  test("Reader queues a chapter and opens that chapter in History Builder", async ({ page, context }) => {
+    await page.goto(`${readingPath}?book=genesis&chapter=1&verse=1`);
+    await expect(page.locator("#kjv-passage-heading")).toHaveText("Genesis 1");
+    await page.locator("#kjv-history-builder-add").click();
+
+    const queuedChapter = page.locator("#kjv-history-builder-list button");
+    await expect(queuedChapter).toHaveCount(1);
+    await expect(queuedChapter).toContainText("Genesis 1");
+
+    const popupPromise = context.waitForEvent("page");
+    await queuedChapter.click();
+    const builder = await popupPromise;
+    await builder.waitForLoadState("domcontentloaded");
+    await expect(builder).toHaveURL(/chapter-markdown-generator\\/?\\?book=genesis&chapter=1&verse=1/);
+    await expect(builder.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
+  });
+
+  test("History Builder downloads real Markdown that Markdown Viewer renders", async ({ page }) => {
+    await page.goto("/bible-reading/chapter-markdown-generator/?book=genesis&chapter=1&verse=1");
+    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
+    await page.locator("#kjv-tool-add-full").click();
+
+    const downloadPromise = page.waitForEvent("download");
+    await page.locator("#kjv-tool-download").click();
+    const download = await downloadPromise;
+    const filePath = await download.path();
+    const markdown = await fs.readFile(filePath, "utf8");
+
+    expect(markdown.startsWith("# Genesis 1\\n\\n1. ")).toBeTruthy();
+    expect(markdown.slice(0, 40)).not.toContain("\\\\n");
+    expect(markdown.match(/^\\d+\\. /gm)).toHaveLength(31);
+
+    await page.goto("/bible-reading/markdown-viewer/");
+    await page.locator("#kjv-viewer-file").setInputFiles({
+      name: download.suggestedFilename(),
+      mimeType: "text/markdown",
+      buffer: Buffer.from(markdown, "utf8")
+    });
+    await expect(page.locator("#kjv-viewer-content h1")).toHaveText("Genesis 1");
+    await expect(page.locator("#kjv-viewer-content .kjv-viewer-verses li")).toHaveCount(31);
+    await expect(page.locator("#kjv-viewer-content .kjv-viewer-verses li").first()).toContainText("In the beginning");
+  });
+
 });
