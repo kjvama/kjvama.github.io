@@ -7,9 +7,12 @@
       <option value="ot">Old Testament</option>
       <option value="nt">New Testament</option>
     </select>
-    <select id="kjv-tool-search-book" aria-label="Book">
-      <option value="all">All Books</option>
-    </select>
+    <div class="kjv-tool-book-field">
+      <select id="kjv-tool-search-book" aria-label="Book" aria-describedby="kjv-tool-book-hint">
+        <option value="all">All Books</option>
+      </select>
+      <p id="kjv-tool-book-hint" class="kjv-tool-book-hint">&#42; Select the book you want to read first.</p>
+    </div>
     <select id="kjv-tool-search-chapter" aria-label="Chapter">
       <option value="1">Chapter 1</option>
     </select>
