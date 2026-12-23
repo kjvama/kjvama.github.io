@@ -40,15 +40,16 @@ Search the King James Bible, collect chapter links on this page, and save the se
     </div>
     <div class="kjv-markdown-build-row">
       <button id="kjv-tool-add-full" type="button" disabled>Add Full Verse</button>
-      <span id="kjv-tool-filename-display" hidden></span>
-      <button id="kjv-tool-download" type="button" hidden disabled>Download Markdown</button>
     </div>
     <p id="kjv-tool-chapter-status" role="status" aria-live="polite"></p>
+    <div class="kjv-markdown-download-row" hidden>
+      <span id="kjv-tool-filename-display"></span>
+      <button id="kjv-tool-download" type="button" disabled>Download Markdown</button>
+    </div>
     <h3 id="kjv-tool-chapter-heading"></h3>
     <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-links"></div>
   </section>
-
-The document is ordinary Markdown. Each added chapter includes its complete KJV verse text.
+</div>
 
 ## Save and Reopen Your Reading Record
 
