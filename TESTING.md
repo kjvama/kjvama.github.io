@@ -80,8 +80,12 @@ For each additional site:
 A site's browser test environment is established only after its deployed-site workflow succeeds and its initial meaningful regression tests pass.
 
 ## Validated Baseline
-- Source revision: `3562964e19b4f664783858058de32bc09478b2f6`
-- Deployment: successful
-- Browser regression workflow: successful
+- Validation date: 2026-12-24 (Korea Standard Time)
+- Tested source revision: `7bf5aa1cab1380d123e6a4285e373b61e4b357c9`
+- Deployment workflow run: [51392537893](https://github.com/kjvama/kjvama.github.io/actions/runs/51392537893) — successful.
+- Browser regression workflow run: [51392706235](https://github.com/kjvama/kjvama.github.io/actions/runs/51392706235) — successful.
 - Browser: Chromium
-- Result: 4 passed
+- Deployment revision checkout, Node.js setup, Playwright installation, Chromium installation, deployed-site availability check, browser regression tests, and report upload all succeeded.
+- Report artifact: `kjvama-playwright-results` — uploaded successfully; retained for 14 days.
+
+This confirms the initial Bible Reader interaction regression suite on the deployed site. It is not complete coverage of every KJVAMA feature.
