@@ -37,6 +37,11 @@ Search the King James Bible, collect chapter links on this page, and save the se
       <select id="kjv-tool-chapter"></select>
       <button id="kjv-tool-add-full" type="button" disabled>Add Chapter</button>
     </div>
+    <div class="kjv-markdown-download-row">
+      <label for="kjv-tool-filename">Markdown file name</label>
+      <input id="kjv-tool-filename" type="text" value="kjv-reading-history.md" placeholder="my-bible-reading.md">
+      <button id="kjv-tool-download" type="button" disabled>Download Markdown</button>
+    </div>
     <p id="kjv-tool-chapter-status" role="status">Choose a book and chapter, or select a chapter from the search results.</p>
     <h3 id="kjv-tool-chapter-heading"></h3>
     <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-links"></div>
