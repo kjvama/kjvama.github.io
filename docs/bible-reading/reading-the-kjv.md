@@ -29,6 +29,8 @@ Select a book and chapter to read the King James Version. The reader uses the or
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
 
+  <p class="kjv-reader-generator-link"><a id="kjv-open-generator" href="/bible-reading/chapter-markdown-generator/">Create a Markdown copy of this chapter</a></p>
+
   <div id="kjv-reader-controls" class="kjv-reader-controls">
     <div class="kjv-reader-field">
       <label for="kjv-book">Book</label>
