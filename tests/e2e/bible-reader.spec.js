@@ -230,8 +230,21 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
       buffer: Buffer.from(markdown, "utf8")
     });
     await expect(page.locator("#kjv-viewer-content h1")).toHaveText("Genesis 1");
-    await expect(page.locator("#kjv-viewer-content .kjv-viewer-verses li")).toHaveCount(31);
-    await expect(page.locator("#kjv-viewer-content .kjv-viewer-verses li").first()).toContainText("In the beginning");
+    await expect(page.locator("#kjv-viewer-content .kjv-verse")).toHaveCount(31);
+    await expect(page.locator("#kjv-viewer-content .kjv-verse").first()).toContainText("In the beginning");
+    const paragraphStart = page.locator("#kjv-viewer-content .kjv-verse").filter({
+      has: page.locator(".kjv-pilcrow", { hasText: "¶" })
+    }).first();
+    await expect(paragraphStart.locator(".kjv-verse-number")).toHaveText("6");
+    await expect(paragraphStart.locator(".kjv-pilcrow")).toHaveText("¶");
+    const markerLayout = await paragraphStart.evaluate((verse) => {
+      const number = verse.querySelector(".kjv-verse-number").getBoundingClientRect();
+      const marker = verse.querySelector(".kjv-pilcrow").getBoundingClientRect();
+      const text = verse.querySelector(".kjv-verse-text").getBoundingClientRect();
+      return { numberRight: number.right, markerLeft: marker.left, markerRight: marker.right, textLeft: text.left };
+    });
+    expect(markerLayout.markerLeft).toBeGreaterThanOrEqual(markerLayout.numberRight);
+    expect(markerLayout.textLeft).toBeGreaterThanOrEqual(markerLayout.markerRight);
   });
 
 });
