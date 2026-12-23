@@ -396,13 +396,21 @@
   color: #c62828;
 }
 
-/* Keep the selected verse's border outside its padded content. */
+/* Selection changes only the visual frame, never the verse's layout or position. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
   box-sizing: border-box;
-  padding: .35em .8em;
-  grid-template-columns: 1.7em 1em minmax(0, 1fr);
-  column-gap: .18em;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: 0;
+  grid-template-columns: 1.55em .8em minmax(0, 1fr);
+  column-gap: .12em;
   outline-offset: 0;
+}
+#kjv-passage .kjv-verse.kjv-verse-highlight::before {
+  top: -.12em;
+  right: -.45em;
+  bottom: -.12em;
+  left: -.45em;
 }
 
 
