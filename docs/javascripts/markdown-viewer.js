@@ -33,7 +33,9 @@
     download.disabled=!markdown.trim();
   }
   function setDocument(text,label){markdown=text;status.textContent=label+" · "+markdown.length.toLocaleString()+" characters.";render();}
-  file.addEventListener("change",async()=>{const f=file.files?.[0];if(!f)return;setDocument(await f.text(),f.name);});
+  const browse=$("kjv-viewer-browse"),fileName=$("kjv-viewer-file-name");
+  browse.addEventListener("click",()=>file.click());
+  file.addEventListener("change",async()=>{const f=file.files?.[0];if(!f)return;fileName.textContent=f.name;setDocument(await f.text(),f.name);});
   $("kjv-viewer-font-down").addEventListener("click",()=>{font=Math.max(.9,Math.round((font-.1)*10)/10);render();});
   $("kjv-viewer-font-up").addEventListener("click",()=>{font=Math.min(1.8,Math.round((font+.1)*10)/10);render();});
   $("kjv-viewer-theme").addEventListener("click",e=>{dark=!dark;e.currentTarget.textContent=dark?"Light mode":"Dark mode";render();});
