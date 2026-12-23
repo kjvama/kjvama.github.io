@@ -43,6 +43,8 @@ nav:
   - Home: index.md
   - Bible Reading:
       - Overview: bible-reading/index.md
+      - Browse the Bible: bible-reading/browse-the-bible.md
+      - Search the King James Bible: bible-reading/search-the-king-james-bible.md
       - Reading the King James Bible: bible-reading/reading-the-kjv.md
       - Bible Reading History Builder: bible-reading/chapter-markdown-generator.md
       - Markdown Viewer: bible-reading/markdown-viewer.md
