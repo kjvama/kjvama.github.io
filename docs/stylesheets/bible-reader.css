@@ -407,10 +407,11 @@
   outline-offset: 0;
 }
 #kjv-passage .kjv-verse.kjv-verse-highlight::before {
-  top: -.12em;
-  right: -.45em;
-  bottom: -.12em;
-  left: -.45em;
+  /* Expand the frame on all four sides without moving the verse content. */
+  top: -.35em;
+  right: -.55em;
+  bottom: -.35em;
+  left: -.55em;
 }
 
 
