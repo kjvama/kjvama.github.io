@@ -340,7 +340,7 @@
   width: 1em;
   margin: .28em 0 0;
   color: var(--md-default-fg-color--light);
-  font-family: var(--md-text-font-family);
+  font-family: Georgia, 'Times New Roman', serif;
   font-size: .8em;
   line-height: 1;
   text-align: center;
