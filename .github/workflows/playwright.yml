@@ -1,0 +1,67 @@
+name: KJVAMA browser regression tests
+
+on:
+  workflow_run:
+    workflows:
+      - Deploy KJVAMA documentation
+    types:
+      - completed
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kjvama-playwright
+  cancel-in-progress: true
+
+jobs:
+  browser-tests:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out the deployed source revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || github.sha }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install Playwright
+        run: npm install
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Wait for the deployed site to become available
+        run: |
+          for attempt in {1..18}; do
+            if curl --fail --silent --show-error https://kjvama.com/bible-reading/reading-the-kjv/ >/dev/null; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "KJVAMA Reading page did not become available."
+          exit 1
+
+      - name: Run browser regression tests
+        run: npm run test:e2e
+        env:
+          CI: true
+          KJVAMA_BASE_URL: https://kjvama.com
+
+      - name: Upload Playwright report and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kjvama-playwright-results
+          path: |
+            playwright-report/
+            test-results/
+          if-no-files-found: ignore
+          retention-days: 14
