@@ -455,7 +455,7 @@
 }
 #kjv-reader .kjv-bible-search > label { margin-bottom: .75rem; font-size: 1rem; }
 #kjv-reader .kjv-bible-search-filters {
-  display: grid; grid-template-columns: 1.15fr 1.15fr 1.15fr;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem; margin-bottom: .75rem;
 }
 #kjv-reader .kjv-search-filter { min-width: 0; gap: .35rem; }
