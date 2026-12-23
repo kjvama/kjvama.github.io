@@ -32,6 +32,7 @@
   const fontDown = root.querySelector("#kjv-font-down");
   const fontUp = root.querySelector("#kjv-font-up");
   const fontValue = root.querySelector("#kjv-font-value");
+  const generatorLink = root.querySelector("#kjv-open-generator");
   const searchTestament = root.querySelector("#kjv-search-testament");
   const searchBook = root.querySelector("#kjv-search-book");
   const searchInput = root.querySelector("#kjv-search-input");
@@ -569,6 +570,7 @@
 
   async function showChapter(bookNumber, chapterNumber, targetVerse = 1, updateUrl = true) {
     if (updateUrl) updateReaderUrl(bookNumber, chapterNumber, targetVerse);
+    if (generatorLink) generatorLink.href = "/bible-reading/chapter-markdown-generator/?book=" + encodeURIComponent(books[bookNumber - 1]) + "&chapter=" + chapterNumber;
     setStatus("Loading Scripture…");
     passage.setAttribute("aria-busy", "true");
     try {
