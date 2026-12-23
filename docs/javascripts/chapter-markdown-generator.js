@@ -27,4 +27,8 @@
   searchBtn.addEventListener("click",search);input.addEventListener("keydown",e=>{if(e.key==="Enter")search();});testament.addEventListener("change",fillSearchBooks);searchBook.addEventListener("change",()=>{if(searchBook.value!=="all"){bookSelect.value=searchBook.value;showChapter(Number(searchBook.value),1);}});
   bookSelect.addEventListener("change",()=>showChapter(Number(bookSelect.value),1));chapterSelect.addEventListener("change",()=>showChapter(Number(bookSelect.value),Number(chapterSelect.value)));
   fillSearchBooks();populateBooks();showChapter(1,1);
+  }
+  if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") document$.subscribe(initializeChapterTool);
+  else if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initializeChapterTool, { once: true });
+  else initializeChapterTool();
 })();
