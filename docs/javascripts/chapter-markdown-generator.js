@@ -8,7 +8,7 @@
   const $ = id => root.querySelector("#"+id);
   const testament=$("kjv-tool-search-testament"), searchBook=$("kjv-tool-search-book"), input=$("kjv-tool-search-input"), searchBtn=$("kjv-tool-search-button"), searchStatus=$("kjv-tool-search-status"), results=$("kjv-tool-search-results");
   const bookSelect=$("kjv-tool-book"), chapterSelect=$("kjv-tool-chapter"), addBtn=$("kjv-tool-add-full"), preview=$("kjv-tool-chapter-preview"), heading=$("kjv-tool-chapter-heading"), chapterStatus=$("kjv-tool-chapter-status");
-  const viewBtn=$("kjv-tool-view"), downloadBtn=$("kjv-tool-download"), clearBtn=$("kjv-tool-clear"), docStatus=$("kjv-tool-document-status"), readerLink=$("kjv-tool-open-reader");
+  const viewBtn=$("kjv-tool-view"), downloadBtn=$("kjv-tool-download"), clearBtn=$("kjv-tool-clear"), docStatus=$("kjv-tool-document-status"), readerLink=$("kjv-tool-open-reader"), filenameInput=$("kjv-tool-filename");
   const cache=new Map(); let current=null; let documentChapters=[];
   const title=s=>s.replace(/(^|-|\s)\w/g,c=>c.toUpperCase()).replace(/-/g," ");
   const file=n=>String(n).padStart(2,"0")+"-"+slugs[n-1]+".json";
@@ -23,7 +23,7 @@
   function toMarkdown(){if(!current)return "";const {book,chapter}=current;let out="# "+book.bookName+" "+chapter.chapterNo+"\n\n";let started=false;chapter.verses.forEach(v=>{if(v.paragraphStart&&started)out+="\n";const verseText=v.textContent.replace(/\[([^\]]+)\]/g,"*$1*");out+=(v.isItPilcrow?"¶ ":"")+v.verseNo+". "+verseText+"\n";started=true;});if(chapter.chapterNo===book.chapters.length&&book.closingNote)out+="\n"+book.closingNote.trim()+"\n";return out;}
   function refreshDocument(){const md=documentChapters.join("\n---\n\n");const ready=!!md.trim();viewBtn.disabled=downloadBtn.disabled=clearBtn.disabled=!ready;docStatus.textContent=ready?documentChapters.length+" complete chapter(s) in the Markdown document.":"The Markdown document is empty.";return md;}
   addBtn.addEventListener("click",()=>{if(!current)return;const md=toMarkdown();if(documentChapters.includes(md)){chapterStatus.textContent="This chapter is already in the document.";return;}documentChapters.push(md);refreshDocument();chapterStatus.textContent="Added the complete "+current.book.bookName+" "+current.chapter.chapterNo+" chapter.";});
-  function download(){const blob=new Blob([refreshDocument()],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="kjv-chapters.md";a.click();URL.revokeObjectURL(url);}
+  function download(){const blob=new Blob([refreshDocument()],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;let name=(filenameInput?.value||"kjv-reading-history.md").trim();if(!name)name="kjv-reading-history.md";if(!name.toLowerCase().endsWith(".md"))name+=".md";a.download=name;a.click();URL.revokeObjectURL(url);}
   viewBtn.addEventListener("click",()=>{sessionStorage.setItem("kjvama-markdown-document",refreshDocument());window.location.href="/bible-reading/markdown-viewer/";});
   downloadBtn.addEventListener("click",download);clearBtn.addEventListener("click",()=>{documentChapters=[];refreshDocument();});
   searchBtn.addEventListener("click",search);input.addEventListener("keydown",e=>{if(e.key==="Enter")search();});testament.addEventListener("change",fillSearchBooks);searchBook.addEventListener("change",()=>{searchStatus.textContent="Search criteria changed. Press Search to run the search.";});
