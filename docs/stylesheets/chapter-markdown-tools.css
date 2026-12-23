@@ -367,3 +367,8 @@
   font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   font-style: italic;
 }
+
+/* Match the Bible Reader chapter heading's dark foreground color. */
+.kjv-viewer-content h1 {
+  color: var(--md-default-fg-color);
+}
