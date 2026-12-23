@@ -7,7 +7,7 @@
 .kjv-chapter-workspace button:disabled,.kjv-viewer-toolbar button:disabled{opacity:.4;cursor:not-allowed}
 #kjv-tool-add-full{border-color:var(--md-primary-fg-color);background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
 .kjv-tool-chapter-preview{max-width:52rem;margin:1rem auto;font-family:'IM Fell English',Georgia,serif;font-size:1.25rem;line-height:1.85}
-.kjv-tool-chapter-preview .kjv-verse{display:grid;grid-template-columns:1em 1.8em minmax(0,1fr);gap:.2em}
+.kjv-tool-chapter-preview .kjv-verse{display:grid;grid-template-columns:1em 1.8em minmax(0,1fr);gap:.2em;width:100%;box-sizing:border-box}
 .kjv-tool-chapter-preview .kjv-verse-number,.kjv-tool-chapter-preview .kjv-pilcrow{font-family:var(--md-text-font-family);font-size:.75em;color:var(--md-default-fg-color--light);margin-top:.35em;text-align:right}
 .kjv-tool-document-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--md-default-fg-color--lightest)}
 #kjv-tool-chapter-status,#kjv-tool-document-status{font-size:.8rem;color:var(--md-default-fg-color--light)}
