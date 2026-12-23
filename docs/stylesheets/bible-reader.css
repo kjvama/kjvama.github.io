@@ -348,7 +348,6 @@
   display: none;
 }
 #kjv-reader[data-reader-mode="search"].has-opened-search-result .kjv-reader-generator-link,
-#kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-status,
 #kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-passage-heading,
 #kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-passage,
 #kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-passage-heading-bottom {
