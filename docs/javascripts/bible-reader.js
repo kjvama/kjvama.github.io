@@ -37,6 +37,7 @@
   const historyBuilderList = root.querySelector("#kjv-history-builder-list");
   const searchTestament = root.querySelector("#kjv-search-testament");
   const searchBook = root.querySelector("#kjv-search-book");
+  const searchChapter = root.querySelector("#kjv-search-chapter");
   const searchInput = root.querySelector("#kjv-search-input");
   const searchButton = root.querySelector("#kjv-search-button");
   const searchStatus = root.querySelector("#kjv-search-status");
@@ -98,6 +99,15 @@
       searchBook.append(option);
     }
     searchBook.value = [...searchBook.options].some((option) => option.value === previousValue) ? previousValue : "all";
+  }
+
+  async function populateSearchChapters() {
+    const selectedBook = searchBook.value;
+    searchChapter.replaceChildren();
+    searchChapter.add(new Option("All Chapters", "all"));
+    if (selectedBook === "all") return;
+    const book = await loadBook(Number(selectedBook));
+    book.chapters.forEach((chapter) => searchChapter.add(new Option("Chapter " + chapter.chapterNo, String(chapter.chapterNo))));
   }
 
   async function loadSearchCorpus(requestId, bookNumbers) {
@@ -263,6 +273,7 @@
     searchTestament.value = "all";
     populateSearchBooks();
     searchBook.value = "all";
+    await populateSearchChapters();
     searchInput.value = "";
     searchMatches = [];
     submittedSearchCriteria = null;
@@ -290,7 +301,8 @@
     submittedSearchCriteria = {
       query,
       testament: searchTestament.options[searchTestament.selectedIndex]?.textContent || "All Testaments",
-      book: searchBook.options[searchBook.selectedIndex]?.textContent || "All Books"
+      book: searchBook.options[searchBook.selectedIndex]?.textContent || "All Books",
+      chapter: searchChapter.options[searchChapter.selectedIndex]?.textContent || "All Chapters"
     };
     searchMatches = [];
     searchPage = 1;
@@ -317,6 +329,7 @@
       for (const book of corpus) {
         if (requestId !== searchRequest) return;
         for (const chapter of book.chapters) {
+          if (searchChapter.value !== "all" && chapter.chapterNo !== Number(searchChapter.value)) continue;
           for (const verse of chapter.verses) {
             const searchableText = normalizeSearchText(verse.searchText || verse.textContent || "");
             if (searchableText.includes(needle)) {
@@ -704,13 +717,16 @@
       });
 
       populateSearchBooks();
+      await populateSearchChapters();
       searchTestament.addEventListener("change", () => {
         populateSearchBooks();
+        populateSearchChapters();
         if (searchMatches.length) {
           searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
         }
       });
       searchBook.addEventListener("change", () => {
+        populateSearchChapters();
         if (searchMatches.length) {
           searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
         }
@@ -770,10 +786,6 @@
       });
 
       searchButton.addEventListener("click", searchBible);
-      const searchHint = document.createElement("p");
-      searchHint.className = "kjv-search-hint";
-      searchHint.textContent = "* Letters only. Numbers and symbols ignored.";
-      searchInput.closest(".kjv-bible-search-row")?.insertAdjacentElement("afterend", searchHint);
       searchInput.addEventListener("keydown", (event) => {
         if (event.key === "Enter") searchBible();
       });
