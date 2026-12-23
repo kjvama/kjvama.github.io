@@ -414,18 +414,19 @@
 }
 
 
-/* Restore the vertical breathing room removed from ordinary verse rows.
-   Keep horizontal spacing unchanged so verse wrapping and word spacing stay stable. */
+/* Give each verse a clearly visible separation from the next verse.
+   Only vertical padding changes; text wrapping and word spacing remain untouched. */
 #kjv-passage .kjv-verse {
   box-sizing: border-box;
-  padding-top: .14em;
-  padding-bottom: .14em;
+  padding-top: .35em;
+  padding-bottom: .35em;
 }
 
-/* Selected rows retain the same vertical rhythm as their neighboring verses. */
+/* The selected verse gets additional inner breathing room and outer separation. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
-  padding-top: .14em;
-  padding-bottom: .14em;
+  margin-top: .25em;
+  margin-bottom: .25em;
+  padding: .35em .48em;
 }
 
 /* Keep the Search-page shortcut directly below the Reading search panel. */
