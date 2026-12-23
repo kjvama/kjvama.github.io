@@ -149,3 +149,44 @@ test.describe("KJVAMA Bible Reader", () => {
     expect(after.gridTemplateColumns).toBe(before.gridTemplateColumns);
   });
 });
+
+
+test.describe("KJVAMA Bible Reading History Builder", () => {
+  const historyPath = "/bible-reading/chapter-markdown-generator/";
+
+  test("populates all Bible books and filters them by testament", async ({ page }) => {
+    await page.goto(historyPath);
+    const testament = page.locator("#kjv-tool-search-testament");
+    const book = page.locator("#kjv-tool-search-book");
+    const search = page.locator("#kjv-tool-search-button");
+
+    await expect(book.locator("option")).toHaveCount(67);
+    await expect(book.locator("option").nth(1)).toHaveText("Genesis");
+
+    await testament.selectOption("ot");
+    await expect(book.locator("option")).toHaveCount(40);
+    await expect(book.locator("option").nth(1)).toHaveText("Genesis");
+    await expect(book.locator("option").last()).toHaveText("Malachi");
+
+    await testament.selectOption("nt");
+    await expect(book.locator("option")).toHaveCount(28);
+    await expect(book.locator("option").nth(1)).toHaveText("Matthew");
+    await expect(book.locator("option").last()).toHaveText("Revelation");
+
+    await testament.selectOption("all");
+    await expect(book.locator("option")).toHaveCount(67);
+    await book.selectOption("40");
+    await search.click();
+    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Matthew 1");
+  });
+
+  test("History Builder Search button has a pointer cursor and responds to click", async ({ page }) => {
+    await page.goto(historyPath);
+    const button = page.locator("#kjv-tool-search-button");
+    await expect(button).toBeVisible();
+    await expect(button).toHaveCSS("cursor", "pointer");
+    await page.locator("#kjv-tool-search-book").selectOption("1");
+    await button.click();
+    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
+  });
+});
