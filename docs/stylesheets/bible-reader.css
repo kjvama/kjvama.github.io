@@ -146,7 +146,7 @@
 /* Final reader layout override: keep paragraph markers separate from verse numbers. */
 #kjv-passage .kjv-verse {
   display: grid;
-  grid-template-columns: .7em 1.8em minmax(0, 1fr);
+  grid-template-columns: 1.8em .7em minmax(0, 1fr);
   column-gap: .12em;
   align-items: start;
 }
@@ -332,3 +332,29 @@
   font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
   font-style: italic;
 }
+
+
+/* Dedicated entry pages share the established reader engine without merging their purposes. */
+#kjv-reader[data-reader-mode="browse"] .kjv-bible-search { display: none; }
+#kjv-reader[data-reader-mode="search"] .kjv-reader-generator-link,
+#kjv-reader[data-reader-mode="search"] #kjv-reader-controls,
+#kjv-reader[data-reader-mode="search"] .kjv-chapter-navigation,
+#kjv-reader[data-reader-mode="search"] #kjv-status,
+#kjv-reader[data-reader-mode="search"] #kjv-passage-heading,
+#kjv-reader[data-reader-mode="search"] #kjv-passage,
+#kjv-reader[data-reader-mode="search"] #kjv-passage-heading-bottom,
+#kjv-reader[data-reader-mode="search"] #kjv-browse-heading,
+#kjv-reader[data-reader-mode="search"] #kjv-book-groups {
+  display: none;
+}
+#kjv-reader[data-reader-mode="search"].has-opened-search-result .kjv-reader-generator-link,
+#kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-status,
+#kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-passage-heading,
+#kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-passage,
+#kjv-reader[data-reader-mode="search"].has-opened-search-result #kjv-passage-heading-bottom {
+  display: block;
+}
+#kjv-reader[data-reader-mode="search"].has-opened-search-result .kjv-chapter-navigation {
+  display: flex;
+}
+#kjv-reader[data-reader-mode="search"] .kjv-reader-controls { display: none; }
