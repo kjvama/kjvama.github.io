@@ -2,7 +2,7 @@
   "use strict";
   function initializeMarkdownViewer(){const root=document.getElementById("kjv-markdown-viewer");if(!root||root.dataset.initialized)return;root.dataset.initialized="true";
   const $=id=>root.querySelector("#"+id),file=$("kjv-viewer-file"),content=$("kjv-viewer-content"),status=$("kjv-viewer-status"),download=$("kjv-viewer-download");
-  let markdown="",font=1.18,dark=false;
+  let markdown="",font=1.45,dark=false;
   const escape=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   function inline(s){return escape(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\`(.+?)\`/g,"<code>$1</code>");}
   function render(){
