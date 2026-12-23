@@ -427,6 +427,16 @@
       event.clientY <= rect.bottom + 2;
   }
 
+  // Remove cursor overrides applied while this verse was selected.
+  // Inline !important styles otherwise survive after the highlight is removed.
+  function clearVerseCursorOverrides(verseLine) {
+    if (!verseLine) return;
+    verseLine.style.removeProperty("cursor");
+    verseLine.querySelectorAll("*").forEach((element) => {
+      element.style.removeProperty("cursor");
+    });
+  }
+
   // Update only the selected verse decoration. Keep the chapter DOM intact.
   function selectVerse(verseNumber, updateUrl = true) {
     if (!currentBook || !Number.isInteger(verseNumber) || verseNumber < 1) return;
@@ -440,6 +450,7 @@
 
     const previousSelection = passage.querySelector(".kjv-verse-highlight");
     if (previousSelection) {
+      clearVerseCursorOverrides(previousSelection);
       previousSelection.classList.remove("kjv-verse-highlight");
       previousSelection.querySelector(".kjv-verse-bookmark")?.remove();
     }
