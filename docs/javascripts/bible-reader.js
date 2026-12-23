@@ -780,26 +780,46 @@
       const initialBook = Math.min(66, Math.max(1, requestedBook));
       const initialChapter = Math.max(1, requestedChapter);
 
-      // Normalize entry from the sidebar (or any URL without a verse) to an explicit reading position.
-      // Update the URL and book selector immediately, before the Scripture JSON finishes loading.
-      if (
-        !initialUrl.searchParams.has("book") ||
-        !initialUrl.searchParams.has("chapter") ||
-        !initialUrl.searchParams.has("verse")
-      ) {
-        updateReaderUrl(initialBook, initialChapter, requestedVerse, true);
-      }
+      const hasReaderPosition =
+        initialUrl.searchParams.has("book") &&
+        initialUrl.searchParams.has("chapter") &&
+        initialUrl.searchParams.has("verse");
       bookSelect.value = String(initialBook);
 
-      await showChapter(initialBook, initialChapter, requestedVerse, false);
-
-      // Every normal page entry starts at the top, even when the URL contains
-      // book/chapter/verse parameters. Chapter navigation buttons apply their
-      // own top/bottom anchors in navigateChapter().
-      requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+      // The Search page stays search-only until a result is selected.
+      // A complete reader position in the URL is still supported as a direct link.
+      if (root.dataset.readerMode !== "search" || hasReaderPosition) {
+        if (
+          !hasReaderPosition &&
+          root.dataset.readerMode !== "search"
+        ) {
+          updateReaderUrl(initialBook, initialChapter, requestedVerse, true);
+        }
+        if (root.dataset.readerMode === "search") {
+          root.classList.add("has-opened-search-result");
+        }
+        await showChapter(initialBook, initialChapter, requestedVerse, false);
+        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+      }
 
       window.addEventListener("popstate", async () => {
         const url = new URL(window.location.href);
+        const hasPosition =
+          url.searchParams.has("book") &&
+          url.searchParams.has("chapter") &&
+          url.searchParams.has("verse");
+
+        if (root.dataset.readerMode === "search" && !hasPosition) {
+          root.classList.remove("has-opened-search-result");
+          passage.replaceChildren();
+          heading.textContent = "";
+          bottomHeading.textContent = "";
+          currentBook = null;
+          currentChapter = 1;
+          currentTargetVerse = 1;
+          return;
+        }
+
         const bookValue = (url.searchParams.get("book") || "genesis").toLowerCase();
         const bookIndex = books.indexOf(bookValue);
         const requestedBook = bookIndex >= 0 ? bookIndex + 1 : (Number(bookValue) || 1);
@@ -807,13 +827,13 @@
         const chapterNo = Math.max(1, Number(url.searchParams.get("chapter")) || 1);
         const verseNo = Math.max(1, Number(url.searchParams.get("verse")) || 1);
         if (currentBook?.bookNo === bookNo && currentChapter === chapterNo) {
-          // Verse-only history navigation changes the binder without rebuilding
-          // the chapter or changing the page's scroll position.
           selectVerse(verseNo, false);
           return;
         }
+        if (root.dataset.readerMode === "search") {
+          root.classList.add("has-opened-search-result");
+        }
         await showChapter(bookNo, chapterNo, verseNo, false);
-        // A book/chapter history navigation restores the reader's normal entry position.
         requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
       });
     } catch (error) {
