@@ -7,12 +7,12 @@ copyright: "&copy; 2026 KJVAMA. All rights reserved."
 extra_css:
   - stylesheets/kjvama.css
   - stylesheets/bible-reader.css
-  - stylesheets/chapter-markdown-tools.css?v=20261223-07
+  - stylesheets/chapter-markdown-tools.css?v=20261223-08
 
 extra_javascript:
   - javascripts/bible-reader.js
-  - javascripts/chapter-markdown-generator.js?v=20261223-07
-  - javascripts/markdown-viewer.js?v=20261223-07
+  - javascripts/chapter-markdown-generator.js?v=20261223-08
+  - javascripts/markdown-viewer.js?v=20261223-08
 
 theme:
   name: material
