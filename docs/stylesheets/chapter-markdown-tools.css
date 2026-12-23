@@ -117,3 +117,16 @@
   background: var(--md-default-bg-color);
   color: var(--md-default-fg-color);
 }
+
+
+/* Match the approved builder layout: add action, generated filename, then download. */
+#kjv-chapter-tool .kjv-chapter-workspace-selection{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:.75rem;margin:1rem 0}
+#kjv-chapter-tool .kjv-workspace-field{display:grid;gap:.35rem}
+#kjv-chapter-tool .kjv-workspace-field label{font-size:.8rem;font-weight:600}
+#kjv-chapter-tool .kjv-workspace-field select{width:100%;min-height:2.4rem;padding:.35rem .55rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.25rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+#kjv-chapter-tool .kjv-markdown-build-row{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin:1rem 0}
+#kjv-chapter-tool #kjv-tool-add-full{background:#8fc9e8;color:#14232b;border:1px solid #269bc4;font-weight:600}
+#kjv-chapter-tool #kjv-tool-filename-display{color:var(--md-typeset-a-color);text-decoration:underline;overflow-wrap:anywhere}
+#kjv-chapter-tool #kjv-tool-download{background:#c58bb9;color:#211522;border:1px solid #a85c9b;font-weight:600}
+#kjv-chapter-tool #kjv-tool-chapter-status:empty{display:none}
+@media(max-width:600px){#kjv-chapter-tool .kjv-chapter-workspace-selection{grid-template-columns:1fr}}
