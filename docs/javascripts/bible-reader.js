@@ -895,11 +895,18 @@
         initialUrl.searchParams.has("chapter") &&
         initialUrl.searchParams.has("verse");
       bookSelect.value = String(initialBook);
-      searchTestament.value = initialBook >= 40 ? "nt" : "all";
-      populateSearchBooks();
-      searchBook.value = String(initialBook);
-      await populateSearchChapters();
-      searchChapter.value = String(initialChapter);
+      if (root.dataset.readerMode === "search" && !hasReaderPosition) {
+        // The standalone Search page has no chapter selector and starts with all books.
+        searchTestament.value = "all";
+        populateSearchBooks();
+        searchBook.value = "all";
+      } else {
+        searchTestament.value = initialBook >= 40 ? "nt" : "all";
+        populateSearchBooks();
+        searchBook.value = String(initialBook);
+        await populateSearchChapters();
+        if (searchChapter) searchChapter.value = String(initialChapter);
+      }
 
       // The Search page stays search-only until a result is selected.
       // A complete reader position in the URL is still supported as a direct link.
