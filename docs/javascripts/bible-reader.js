@@ -790,9 +790,11 @@
         selectVerse(verseNumber);
       });
 
-      searchButton.addEventListener("click", searchBible);
-      searchInput.addEventListener("keydown", (event) => {
-        if (event.key === "Enter") searchBible();
+      searchButton.addEventListener("click", async () => {
+        const selectedBook = searchBook.value === "all" ? 1 : Number(searchBook.value);
+        const selectedChapter = Number(searchChapter.value) || 1;
+        bookSelect.value = String(selectedBook);
+        await showChapter(selectedBook, selectedChapter, 1);
       });
       if (historyBuilderAdd) {
         historyBuilderAdd.addEventListener("click", () => {
@@ -881,6 +883,11 @@
         initialUrl.searchParams.has("chapter") &&
         initialUrl.searchParams.has("verse");
       bookSelect.value = String(initialBook);
+      searchTestament.value = initialBook >= 40 ? "nt" : "all";
+      populateSearchBooks();
+      searchBook.value = String(initialBook);
+      await populateSearchChapters();
+      searchChapter.value = String(initialChapter);
 
       // The Search page stays search-only until a result is selected.
       // A complete reader position in the URL is still supported as a direct link.
