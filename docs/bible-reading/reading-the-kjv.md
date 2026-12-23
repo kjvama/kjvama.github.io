@@ -20,6 +20,12 @@ Select a book and chapter to read the King James Version. The reader uses the or
           <option value="all">All Books</option>
         </select>
       </div>
+      <div class="kjv-search-filter">
+        <label for="kjv-search-chapter">Chapter</label>
+        <select id="kjv-search-chapter">
+          <option value="all">All Chapters</option>
+        </select>
+      </div>
     </div>
     <div class="kjv-bible-search-row">
       <input id="kjv-search-input" type="search" placeholder="Enter a word or phrase..." autocomplete="off">
@@ -28,7 +34,8 @@ Select a book and chapter to read the King James Version. The reader uses the or
     <p id="kjv-search-status" role="status" aria-live="polite"></p>
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
-  <p class="kjv-reader-search-link"><a href="/bible-reading/search-the-king-james-bible/">Go to Search →</a></p>
+  <p class="kjv-search-hint">Search English Bible text using letters only.<br>Numbers and punctuation are ignored.</p>
+  <p class="kjv-reader-search-link"><a href="/bible-reading/chapter-markdown-generator/">Open Bible Reading History Builder →</a></p>
 
   <div id="kjv-reader-controls" class="kjv-reader-controls">
     <div class="kjv-reader-field">
