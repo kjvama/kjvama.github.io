@@ -55,6 +55,7 @@ test.describe("KJVAMA Bible Reader", () => {
       has: page.locator(".kjv-verse-number", { hasText: /^14$/ })
     });
     await expect(verse14).toHaveCount(1);
+    await verse14.scrollIntoViewIfNeeded();
 
     const glyphPoint = await getFirstVerseGlyphPoint(verse14.locator(".kjv-verse-text"));
     expect(glyphPoint).not.toBeNull();
@@ -72,6 +73,7 @@ test.describe("KJVAMA Bible Reader", () => {
       has: page.locator(".kjv-verse-number", { hasText: /^14$/ })
     });
     await expect(verse14).toHaveCount(1);
+    await verse14.scrollIntoViewIfNeeded();
 
     const navigationStart = await page.evaluate(
       () => performance.getEntriesByType("navigation")[0]?.startTime
@@ -96,6 +98,7 @@ test.describe("KJVAMA Bible Reader", () => {
       has: page.locator(".kjv-verse-number", { hasText: /^14$/ })
     });
     await expect(verse13).toHaveClass(/kjv-verse-highlight/);
+    await verse14.scrollIntoViewIfNeeded();
 
     const measure = (element) => {
       const rect = element.getBoundingClientRect();
