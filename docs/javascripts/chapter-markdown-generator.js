@@ -27,7 +27,7 @@
   viewBtn.addEventListener("click",()=>{sessionStorage.setItem("kjvama-markdown-document",refreshDocument());window.location.href="/bible-reading/markdown-viewer/";});
   downloadBtn.addEventListener("click",download);clearBtn.addEventListener("click",()=>{documentChapters=[];refreshDocument();});
   searchBtn.addEventListener("click",search);input.addEventListener("keydown",e=>{if(e.key==="Enter")search();});testament.addEventListener("change",fillSearchBooks);searchBook.addEventListener("change",()=>{searchStatus.textContent="Search criteria changed. Press Search to run the search.";});
-  bookSelect.addEventListener("change",()=>{const n=Number(bookSelect.value);syncBookSelection(n);showChapter(n,1);});chapterSelect.addEventListener("change",()=>showChapter(Number(bookSelect.value),Number(chapterSelect.value)));
+  bookSelect.addEventListener("change",()=>{const n=Number(bookSelect.value);showChapter(n,1);});chapterSelect.addEventListener("change",()=>showChapter(Number(bookSelect.value),Number(chapterSelect.value)));
   fillSearchBooks();populateBooks();showChapter(1,1);
   }
   if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") document$.subscribe(initializeChapterTool);
