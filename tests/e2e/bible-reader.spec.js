@@ -67,6 +67,31 @@ test.describe("KJVAMA Bible Reader", () => {
     expect(await cursorAt(page, whitespacePoint)).toBe("pointer");
   });
 
+  test("restores the pointer cursor after a selected verse becomes unselected", async ({ page }) => {
+    await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
+    const verse13 = page.locator("#kjv-passage .kjv-verse").filter({
+      has: page.locator(".kjv-verse-number", { hasText: /^13$/ })
+    });
+    const verse14 = page.locator("#kjv-passage .kjv-verse").filter({
+      has: page.locator(".kjv-verse-number", { hasText: /^14$/ })
+    });
+    await expect(verse13).toHaveClass(/kjv-verse-highlight/);
+    await verse13.scrollIntoViewIfNeeded();
+    await verse14.scrollIntoViewIfNeeded();
+
+    const oldSelectionPoint = await getVerseNumberGutterPoint(verse13);
+    await page.mouse.move(oldSelectionPoint.x, oldSelectionPoint.y);
+    expect(await cursorAt(page, oldSelectionPoint)).toBe("default");
+
+    const newSelectionPoint = await getVerseNumberGutterPoint(verse14);
+    await page.mouse.click(newSelectionPoint.x, newSelectionPoint.y);
+    await expect(verse14).toHaveClass(/kjv-verse-highlight/);
+    await expect(verse13).not.toHaveClass(/kjv-verse-highlight/);
+
+    await page.mouse.move(oldSelectionPoint.x, oldSelectionPoint.y);
+    expect(await cursorAt(page, oldSelectionPoint)).toBe("pointer");
+  });
+
   test("selects a verse from number-column whitespace without reloading the page", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
     const verse14 = page.locator("#kjv-passage .kjv-verse").filter({
