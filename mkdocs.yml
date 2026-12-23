@@ -44,7 +44,7 @@ nav:
   - Bible Reading:
       - Overview: bible-reading/index.md
       - Reading the King James Bible: bible-reading/reading-the-kjv.md
-      - Bible Reading History Builder: bible-reading/chapter-markdown-generator.md
+      - Bible Reading History Builder: https://kjvama.com/bible-reading/chapter-markdown-generator/?book=genesis&chapter=1&verse=1
       - Markdown Viewer: bible-reading/markdown-viewer.md
   - Bible Study:
       - Overview: bible-study/index.md
