@@ -104,8 +104,10 @@
   async function populateSearchChapters() {
     const selectedBook = searchBook.value;
     searchChapter.replaceChildren();
-    searchChapter.add(new Option("All Chapters", "all"));
-    if (selectedBook === "all") return;
+    if (selectedBook === "all") {
+      searchChapter.add(new Option("Chapter 1", "1"));
+      return;
+    }
     const book = await loadBook(Number(selectedBook));
     book.chapters.forEach((chapter) => searchChapter.add(new Option("Chapter " + chapter.chapterNo, String(chapter.chapterNo))));
   }
