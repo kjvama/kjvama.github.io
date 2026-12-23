@@ -219,9 +219,9 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     const filePath = await download.path();
     const markdown = await fs.readFile(filePath, "utf8");
 
-    expect(markdown.startsWith("# Genesis 1\\n\\n1. ")).toBeTruthy();
-    expect(markdown.slice(0, 40)).not.toContain("\\\\n");
-    expect(markdown.match(/^\\d+\\. /gm)).toHaveLength(31);
+    expect(markdown.startsWith("# Genesis 1\n\n1. ")).toBeTruthy();
+    expect(markdown.slice(0, 40)).not.toContain("\\n");
+    expect(markdown.match(/^\d+\. /gm)).toHaveLength(31);
 
     await page.goto("/bible-reading/markdown-viewer/");
     await page.locator("#kjv-viewer-file").setInputFiles({
