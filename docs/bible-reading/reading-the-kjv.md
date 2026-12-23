@@ -25,9 +25,10 @@ Select a book and chapter to read the King James Version. The reader uses the or
       <input id="kjv-search-input" type="search" placeholder="Enter a word or phrase..." autocomplete="off">
       <button id="kjv-search-button" type="button">Search</button>
     </div>
-    <p id="kjv-search-status" role="status" aria-live="polite">Search all 66 books of the King James Bible.</p>
+    <p id="kjv-search-status" role="status" aria-live="polite"></p>
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
+  <p class="kjv-reader-search-link"><a href="/bible-reading/search-the-king-james-bible/">Go to Search →</a></p>
 
   <div id="kjv-reader-controls" class="kjv-reader-controls">
     <div class="kjv-reader-field">
