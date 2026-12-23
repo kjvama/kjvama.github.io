@@ -7,9 +7,12 @@ copyright: "&copy; 2026 KJVAMA. All rights reserved."
 extra_css:
   - stylesheets/kjvama.css
   - stylesheets/bible-reader.css
+  - stylesheets/chapter-markdown-tools.css
 
 extra_javascript:
   - javascripts/bible-reader.js
+  - javascripts/chapter-markdown-generator.js
+  - javascripts/markdown-viewer.js
 
 theme:
   name: material
@@ -41,6 +44,8 @@ nav:
   - Bible Reading:
       - Overview: bible-reading/index.md
       - Reading the King James Bible: bible-reading/reading-the-kjv.md
+      - Chapter Markdown Generator: bible-reading/chapter-markdown-generator.md
+      - Markdown Viewer: bible-reading/markdown-viewer.md
   - Bible Study:
       - Overview: bible-study/index.md
       - Study Approach: bible-study/study-approach.md
