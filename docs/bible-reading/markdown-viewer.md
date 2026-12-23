@@ -4,7 +4,11 @@ Open a Markdown document created with the Bible Chapter Markdown Generator, or c
 
 <div id="kjv-markdown-viewer" class="kjv-markdown-viewer">
   <div class="kjv-viewer-toolbar" role="toolbar" aria-label="Reading settings">
-    <label class="kjv-viewer-open">Open Markdown file<input id="kjv-viewer-file" type="file" accept=".md,.markdown,text/markdown,text/plain"></label>
+    <div class="kjv-viewer-open">
+      <button id="kjv-viewer-browse" type="button">Open Markdown file</button>
+      <input id="kjv-viewer-file" type="file" accept=".md,.markdown,text/markdown,text/plain" aria-label="Choose a Markdown file">
+      <span id="kjv-viewer-file-name" aria-live="polite">No file selected</span>
+    </div>
     <button id="kjv-viewer-font-down" type="button" aria-label="Decrease text size">A−</button>
     <button id="kjv-viewer-font-up" type="button" aria-label="Increase text size">A+</button>
     <button id="kjv-viewer-theme" type="button">Dark mode</button>
