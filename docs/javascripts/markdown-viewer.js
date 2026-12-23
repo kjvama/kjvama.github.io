@@ -5,7 +5,33 @@
   let markdown="",font=1.18,dark=false;
   const escape=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   function inline(s){return escape(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\`(.+?)\`/g,"<code>$1</code>");}
-  function render(){const lines=markdown.replace(/\r/g,"").split("\n");let html="",paragraph=[],list=false;const flush=()=>{if(paragraph.length){html+="<p>"+inline(paragraph.join(" "))+"</p>";paragraph=[];}};for(const line of lines){if(!line.trim()){flush();if(list){html+="</ol>";list=false;}continue;}const h=line.match(/^(#{1,3})\s+(.+)$/);if(h){flush();if(list){html+="</ol>";list=false;}const level=h[1].length;html+="<h"+level+">"+inline(h[2])+"</h"+level+">";continue;}if(/^---+$/.test(line.trim())){flush();if(list){html+="</ol>";list=false;}html+="<hr>";continue;}const item=line.match(/^(¶\s*)?(\d+)\.\s+(.+)$/);if(item){flush();if(!list){html+="<ol class='kjv-viewer-verses'>";list=true;}html+="<li"+(item[1]?" class='kjv-paragraph-start'":"")+" value='"+Number(item[2])+"'><span class='kjv-viewer-verse-text'>"+inline(item[3])+"</span></li>";continue;}if(list){html+="</ol>";list=false;}paragraph.push(line.trim());}flush();if(list)html+="</ol>";content.innerHTML=html||"<p class='kjv-viewer-empty'>The document is empty.</p>";content.style.setProperty("--kjv-viewer-font",font+"rem");root.classList.toggle("is-dark",dark);download.disabled=!markdown.trim();}
+  function render(){
+    const lines=markdown.replace(/\\r/g,"").split("\\n");
+    let html="",paragraphOpen=false,paragraphText=[];
+    const flushText=()=>{if(paragraphText.length){html+="<p>"+inline(paragraphText.join(" "))+"</p>";paragraphText=[];}};
+    const closeVerseParagraph=()=>{if(paragraphOpen){html+="</p>";paragraphOpen=false;}};
+    for(const line of lines){
+      if(!line.trim()){flushText();closeVerseParagraph();continue;}
+      const h=line.match(/^(#{1,3})\\s+(.+)$/);
+      if(h){flushText();closeVerseParagraph();const level=h[1].length;html+="<h"+level+">"+inline(h[2])+"</h"+level+">";continue;}
+      if(/^---+$/.test(line.trim())){flushText();closeVerseParagraph();html+="<hr>";continue;}
+      const item=line.match(/^(¶\\s*)?(\\d+)\\.\\s+(.+)$/);
+      if(item){
+        flushText();
+        if(item[1])closeVerseParagraph();
+        if(!paragraphOpen){html+="<p class='kjv-paragraph'>";paragraphOpen=true;}
+        html+="<span class='kjv-verse'><span class='kjv-verse-number' aria-label='Verse "+Number(item[2])+"'>"+Number(item[2])+"</span><span class='kjv-pilcrow'"+(item[1]?" aria-label='Paragraph marker'":" aria-hidden='true'")+">"+(item[1]?"¶":"")+"</span><span class='kjv-verse-text'>"+inline(item[3])+"</span></span>";
+        continue;
+      }
+      closeVerseParagraph();
+      paragraphText.push(line.trim());
+    }
+    flushText();closeVerseParagraph();
+    content.innerHTML=html||"<p class='kjv-viewer-empty'>The document is empty.</p>";
+    content.style.setProperty("--kjv-viewer-font",font+"rem");
+    root.classList.toggle("is-dark",dark);
+    download.disabled=!markdown.trim();
+  }
   function setDocument(text,label){markdown=text;status.textContent=label+" · "+markdown.length.toLocaleString()+" characters.";render();}
   file.addEventListener("change",async()=>{const f=file.files?.[0];if(!f)return;setDocument(await f.text(),f.name);});
   $("kjv-viewer-font-down").addEventListener("click",()=>{font=Math.max(.9,Math.round((font-.1)*10)/10);render();});
