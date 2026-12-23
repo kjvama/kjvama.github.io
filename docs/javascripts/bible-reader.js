@@ -153,6 +153,7 @@
       excerpt.textContent = match.textContent;
       button.append(reference, excerpt);
       button.addEventListener("click", async () => {
+        root.classList.add("has-opened-search-result");
         bookSelect.value = String(match.bookNo);
         await showChapter(match.bookNo, match.chapterNo, match.verseNo);
         heading.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -489,6 +490,12 @@
         verseLine.append(createVerseBookmark(book, chapterNumber));
       }
 
+      const number = document.createElement("span");
+      number.className = "kjv-verse-number";
+      number.textContent = String(verse.verseNo);
+      number.setAttribute("aria-label", "Verse " + verse.verseNo);
+      verseLine.append(number);
+
       const marker = document.createElement("span");
       marker.className = "kjv-pilcrow";
       if (verse.isItPilcrow) {
@@ -498,12 +505,6 @@
         marker.setAttribute("aria-hidden", "true");
       }
       verseLine.append(marker);
-
-      const number = document.createElement("span");
-      number.className = "kjv-verse-number";
-      number.textContent = String(verse.verseNo);
-      number.setAttribute("aria-label", "Verse " + verse.verseNo);
-      verseLine.append(number);
 
       const verseText = document.createElement("span");
       verseText.className = "kjv-verse-text";
