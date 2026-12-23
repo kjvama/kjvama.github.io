@@ -137,7 +137,7 @@
 /* Approved Bible Reading History Builder layout. */
 #kjv-chapter-tool .kjv-builder-filter{display:grid;grid-template-columns:1.15fr 1.15fr 1.15fr auto;gap:1rem;align-items:center;padding:1.5rem;border:2px solid var(--md-default-fg-color);border-radius:1rem;margin:1rem 0 1.5rem}
 #kjv-chapter-tool .kjv-builder-filter select{width:100%;min-width:0;min-height:2.5rem;padding:.25rem .6rem;border:1px solid var(--md-default-fg-color);border-radius:0;background:var(--md-default-bg-color);color:var(--md-default-fg-color);font-size:1rem}
-#kjv-chapter-tool .kjv-builder-filter button{min-height:2.5rem;padding:.35rem 1rem;border:1px solid #555;border-radius:.45rem;background:#777;color:#fff;font-size:1rem};cursor:pointer
+#kjv-chapter-tool .kjv-builder-filter button{display:inline-flex;align-items:center;justify-content:center;position:relative;z-index:2;pointer-events:auto;min-height:2.5rem;padding:.35rem 1rem;border:1px solid #555;border-radius:.45rem;background:#777;color:#fff;font-size:1rem;cursor:pointer}
 #kjv-chapter-tool .kjv-chapter-workspace{margin:0;padding:0;border:0}
 #kjv-chapter-tool .kjv-markdown-build-row{margin:1rem 0 .5rem}
 #kjv-chapter-tool #kjv-tool-add-full{background:#8fc9e8;color:#14232b;border:1px solid #269bc4;font-weight:600}
