@@ -638,11 +638,8 @@
         if (searchMatches.length) {
           searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
         }
-        const selectedBook = Number(searchBook.value);
-        if (selectedBook >= 1 && selectedBook <= 66) {
-          bookSelect.value = String(selectedBook);
-          showChapter(selectedBook, 1);
-        }
+        // Changing the search scope must not change the passage currently being read.
+        // The reader navigates only after an explicit Search or result selection.
       });
       // Unselected verse whitespace is clickable; the selected binder panel is inert.
       passage.addEventListener("pointermove", (event) => {
