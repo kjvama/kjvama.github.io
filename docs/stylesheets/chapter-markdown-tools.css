@@ -200,3 +200,109 @@
   #kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-chapter { grid-column:1;grid-row:2; }
   #kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-button { grid-column:2;grid-row:2; }
 }
+
+
+/* Markdown Viewer: mirror the Bible Reader's Scripture typography and verse grid. */
+.kjv-markdown-viewer {
+  --paper: var(--md-default-bg-color);
+  --ink: var(--md-default-fg-color);
+  --muted: var(--md-default-fg-color--light);
+  margin: 1rem 0 3rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
+.kjv-markdown-viewer.is-dark {
+  --paper: #242321;
+  --ink: #e9e1d2;
+  --muted: #b7ad9d;
+  background: var(--paper);
+  color: var(--ink);
+}
+.kjv-viewer-content {
+  max-width: 52rem;
+  margin: 2rem auto;
+  padding: 0;
+  font-family: 'IM Fell English', Georgia, 'Times New Roman', serif;
+  font-size: 1.45rem;
+  line-height: 1.9;
+  word-spacing: .08em;
+}
+.kjv-viewer-content h1,
+.kjv-viewer-content h2,
+.kjv-viewer-content h3 {
+  margin: 2rem 0 1.2rem;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+  font-weight: 400;
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1;
+  line-height: 1.25;
+}
+.kjv-viewer-content .kjv-viewer-verses {
+  display: block;
+  margin: 0 0 1.15rem;
+  padding: 0;
+  list-style: none;
+}
+.kjv-viewer-content .kjv-viewer-verses li {
+  display: grid;
+  grid-template-columns: 1.55em .8em minmax(0, 1fr);
+  column-gap: .12em;
+  align-items: start;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+.kjv-viewer-content .kjv-viewer-verses li::before {
+  content: attr(value);
+  grid-column: 1;
+  position: static;
+  display: block;
+  width: auto;
+  margin: .28em 0 0;
+  padding: 0;
+  color: var(--md-default-fg-color--light);
+  font-family: var(--md-text-font-family);
+  font-size: .9em;
+  font-weight: 700;
+  line-height: 1;
+  text-align: right;
+}
+.kjv-viewer-content .kjv-viewer-verses li.kjv-paragraph-start::after {
+  content: "¶";
+  grid-column: 2;
+  display: block;
+  width: 1em;
+  margin: .28em 0 0;
+  color: var(--md-default-fg-color--light);
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: .8em;
+  line-height: 1;
+  text-align: center;
+}
+.kjv-viewer-content .kjv-viewer-verse-text {
+  grid-column: 3;
+  display: block;
+  min-width: 0;
+}
+.kjv-viewer-content .kjv-viewer-empty {
+  text-align: center;
+  color: var(--md-default-fg-color--light);
+  padding: 3rem 1rem;
+}
+@media (max-width: 600px) {
+  .kjv-viewer-content {
+    font-size: min(1.45rem, 1.4rem);
+  }
+}
+@media print {
+  .kjv-markdown-viewer {
+    border: 0;
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
