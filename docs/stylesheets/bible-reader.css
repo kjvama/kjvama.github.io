@@ -425,8 +425,9 @@
 
 /* The selected verse gets additional inner breathing room and outer separation. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
-  margin-top: .25em;
-  margin-bottom: .25em;
+  /* Increase the gap to adjacent verses without changing the content columns. */
+  margin-top: .8em;
+  margin-bottom: .8em;
   padding: .35em 0;
 }
 
