@@ -25,3 +25,6 @@
 .kjv-viewer-empty{text-align:center;color:var(--muted);padding:3rem 1rem}
 .kjv-markdown-viewer:fullscreen{overflow:auto;padding:2rem}
 @media print{.md-header,.md-tabs,.md-sidebar,.md-footer,.kjv-viewer-toolbar,#kjv-viewer-status{display:none!important}.kjv-markdown-viewer{border:0;background:#fff!important;color:#000!important}.kjv-viewer-content{max-width:none;margin:0;padding:0}}
+
+/* Preserve KJV paragraph-start markers in the Markdown Viewer. */
+.kjv-viewer-verses li.kjv-paragraph-start::after{content:"¶";display:inline-block;margin-left:.45em;font-size:.78em;color:var(--muted);vertical-align:.08em}
