@@ -1,43 +1,22 @@
 # Bible Reading History Builder
 
-Search the King James Bible, collect chapter links on this page, and save the selected chapter text in a downloadable Markdown reading record.
-
 <div id="kjv-chapter-tool" class="kjv-reader-shell">
-  <section class="kjv-bible-search" aria-label="Search the King James Bible">
-    <label for="kjv-tool-search-input">Search the King James Bible</label>
-    <div class="kjv-bible-search-filters">
-      <div class="kjv-search-filter">
-        <label for="kjv-tool-search-testament">Testament</label>
-        <select id="kjv-tool-search-testament">
-          <option value="all">Old &amp; New Testament</option>
-          <option value="ot">Old Testament</option>
-          <option value="nt">New Testament</option>
-        </select>
-      </div>
-      <div class="kjv-search-filter">
-        <label for="kjv-tool-search-book">Book</label>
-        <select id="kjv-tool-search-book"><option value="all">All Books</option></select>
-      </div>
-    </div>
-    <div class="kjv-bible-search-row">
-      <input id="kjv-tool-search-input" type="search" placeholder="Enter a word or phrase..." autocomplete="off">
-      <button id="kjv-tool-search-button" type="button">Search</button>
-    </div>
-    <p id="kjv-tool-search-status" role="status" aria-live="polite">Search all 66 books of the King James Bible.</p>
-    <div id="kjv-tool-search-results" class="kjv-search-results" aria-live="polite"></div>
+  <section class="kjv-builder-filter" aria-label="Select a Bible chapter">
+    <select id="kjv-tool-search-testament" aria-label="Testament">
+      <option value="all">Old &amp; New Testament</option>
+      <option value="ot">Old Testament</option>
+      <option value="nt">New Testament</option>
+    </select>
+    <select id="kjv-tool-search-book" aria-label="Book">
+      <option value="all">All Books</option>
+    </select>
+    <select id="kjv-tool-search-chapter" aria-label="Chapter">
+      <option value="1">Chapter 1</option>
+    </select>
+    <button id="kjv-tool-search-button" type="button">Search</button>
   </section>
 
   <section class="kjv-chapter-workspace" aria-label="Bible reading history builder">
-    <div class="kjv-chapter-workspace-selection">
-      <div class="kjv-workspace-field">
-        <label for="kjv-tool-book">Book</label>
-        <select id="kjv-tool-book"></select>
-      </div>
-      <div class="kjv-workspace-field">
-        <label for="kjv-tool-chapter">Chapter</label>
-        <select id="kjv-tool-chapter"></select>
-      </div>
-    </div>
     <div class="kjv-markdown-build-row">
       <button id="kjv-tool-add-full" type="button" disabled>Add Full Verse</button>
     </div>
@@ -46,13 +25,8 @@ Search the King James Bible, collect chapter links on this page, and save the se
       <span id="kjv-tool-filename-display"></span>
       <button id="kjv-tool-download" type="button" disabled>Download Markdown</button>
     </div>
-    <h3 id="kjv-tool-chapter-heading"></h3>
+    <h2 id="kjv-tool-chapter-heading"></h2>
+    <p class="kjv-builder-instruction">Click a verse link to open that verse in Bible Reader.</p>
     <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-links"></div>
   </section>
 </div>
-
-## Save and Reopen Your Reading Record
-
-After creating your document, select **Download Markdown** and save the `.md` file in a folder where you can find it later. Keep this file as your saved copy of the document. You can open it again at any time with the [Markdown Viewer](markdown-viewer.md): open the Viewer page and choose **Open Markdown file** to select the saved file from your computer.
-
-The generated document is not automatically stored online. Keep your downloaded `.md` file if you want to preserve your work.
