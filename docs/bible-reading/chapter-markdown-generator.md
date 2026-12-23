@@ -41,6 +41,7 @@ Find a passage in the King James Bible, review the complete chapter, and create 
     <h3 id="kjv-tool-chapter-heading"></h3>
     <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-preview"></div>
     <div class="kjv-tool-document-actions">
+      <a id="kjv-tool-open-reader" href="/bible-reading/reading-the-kjv/">Open in Bible Reader</a>
       <button id="kjv-tool-view" type="button" disabled>Open in Markdown Viewer</button>
       <button id="kjv-tool-download" type="button" disabled>Download Markdown</button>
       <button id="kjv-tool-clear" type="button" disabled>Clear Document</button>
