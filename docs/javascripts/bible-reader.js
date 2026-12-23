@@ -798,7 +798,11 @@
           await searchBible();
           return;
         }
-        const selectedBook = searchBook.value === "all" ? 1 : Number(searchBook.value);
+        if (searchBook.value === "all") {
+          searchBook.focus();
+          return;
+        }
+        const selectedBook = Number(searchBook.value);
         const selectedChapter = Number(searchChapter?.value) || 1;
         bookSelect.value = String(selectedBook);
         await showChapter(selectedBook, selectedChapter, 1);
