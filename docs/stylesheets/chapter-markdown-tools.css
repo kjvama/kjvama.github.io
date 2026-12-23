@@ -29,26 +29,42 @@
 /* Preserve KJV paragraph-start markers in the Markdown Viewer. */
 .kjv-viewer-verses li.kjv-paragraph-start::after{content:"¶";display:inline-block;margin-left:.45em;font-size:.78em;color:var(--muted);vertical-align:.08em}
 
-/* Keep each preview verse row full-width so Scripture text wraps as normal prose. */
-#kjv-chapter-tool .kjv-tool-chapter-preview,
+/* Use a flex row for the Generator preview: fixed markers, fluid Scripture text. */
+#kjv-chapter-tool .kjv-tool-chapter-preview {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+}
 #kjv-chapter-tool .kjv-tool-chapter-preview > .kjv-paragraph {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
 }
 #kjv-chapter-tool .kjv-tool-chapter-preview .kjv-verse {
-  display: grid;
-  grid-template-columns: 1em 1.8em minmax(0, 1fr);
-  width: 100%;
-  min-width: 0;
+  display: flex !important;
+  align-items: flex-start;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
   box-sizing: border-box;
+  gap: .2em;
+}
+#kjv-chapter-tool .kjv-tool-chapter-preview .kjv-pilcrow {
+  flex: 0 0 1em;
+  width: 1em;
+}
+#kjv-chapter-tool .kjv-tool-chapter-preview .kjv-verse-number {
+  flex: 0 0 1.8em;
+  width: 1.8em;
 }
 #kjv-chapter-tool .kjv-tool-chapter-preview .kjv-verse-text {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  white-space: normal;
-  overflow-wrap: normal;
-  word-break: normal;
+  display: block !important;
+  flex: 1 1 0%;
+  width: auto !important;
+  min-width: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: break-word;
+  word-break: normal !important;
 }
