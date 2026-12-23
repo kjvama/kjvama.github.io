@@ -17,7 +17,7 @@ async function getFirstVerseGlyphPoint(verseText) {
     let node;
     while ((node = walker.nextNode())) {
       for (let index = 0; index < node.nodeValue.length; index += 1) {
-        if (/\\s/.test(node.nodeValue[index])) continue;
+        if (/\s/.test(node.nodeValue[index])) continue;
         const range = document.createRange();
         range.setStart(node, index);
         range.setEnd(node, index + 1);
@@ -221,7 +221,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
 
     expect(markdown.startsWith("# Genesis 1\n\n1. ")).toBeTruthy();
     expect(markdown.slice(0, 40)).not.toContain("\\n");
-    expect(markdown.match(/^\d+\. /gm)).toHaveLength(31);
+    expect(markdown.match(/^(?:¶ )?\d+\. /gm)).toHaveLength(31);
 
     await page.goto("/bible-reading/markdown-viewer/");
     await page.locator("#kjv-viewer-file").setInputFiles({
