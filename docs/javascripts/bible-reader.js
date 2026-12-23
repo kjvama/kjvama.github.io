@@ -102,6 +102,7 @@
   }
 
   async function populateSearchChapters() {
+    if (!searchChapter) return;
     const selectedBook = searchBook.value;
     searchChapter.replaceChildren();
     if (selectedBook === "all") {
@@ -304,7 +305,7 @@
       query,
       testament: searchTestament.options[searchTestament.selectedIndex]?.textContent || "All Testaments",
       book: searchBook.options[searchBook.selectedIndex]?.textContent || "All Books",
-      chapter: searchChapter.options[searchChapter.selectedIndex]?.textContent || "All Chapters"
+      chapter: searchChapter?.options[searchChapter.selectedIndex]?.textContent || "All Chapters"
     };
     searchMatches = [];
     searchPage = 1;
@@ -331,7 +332,7 @@
       for (const book of corpus) {
         if (requestId !== searchRequest) return;
         for (const chapter of book.chapters) {
-          if (searchChapter.value !== "all" && chapter.chapterNo !== Number(searchChapter.value)) continue;
+          if (searchChapter && searchChapter.value !== "1" && chapter.chapterNo !== Number(searchChapter.value)) continue;
           for (const verse of chapter.verses) {
             const searchableText = normalizeSearchText(verse.searchText || verse.textContent || "");
             if (searchableText.includes(needle)) {
@@ -735,7 +736,7 @@
         // Changing the search scope must not change the passage currently being read.
         // The reader navigates only after an explicit Search or result selection.
       });
-      searchChapter.addEventListener("change", () => {
+      searchChapter?.addEventListener("change", () => {
         if (searchMatches.length) {
           searchStatus.textContent = "Search criteria changed. The previous results remain until you press Search.";
         }
@@ -793,11 +794,20 @@
       });
 
       searchButton.addEventListener("click", async () => {
+        if (root.dataset.readerMode === "search") {
+          await searchBible();
+          return;
+        }
         const selectedBook = searchBook.value === "all" ? 1 : Number(searchBook.value);
-        const selectedChapter = Number(searchChapter.value) || 1;
+        const selectedChapter = Number(searchChapter?.value) || 1;
         bookSelect.value = String(selectedBook);
         await showChapter(selectedBook, selectedChapter, 1);
       });
+      if (root.dataset.readerMode === "search") {
+        searchInput.addEventListener("keydown", (event) => {
+          if (event.key === "Enter") searchBible();
+        });
+      }
       if (historyBuilderAdd) {
         historyBuilderAdd.addEventListener("click", () => {
           if (!currentBook || !currentChapter) return;
