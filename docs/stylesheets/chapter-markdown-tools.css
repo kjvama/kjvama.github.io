@@ -93,3 +93,27 @@
   color: var(--md-primary-bg-color);
   font-weight: 600;
 }
+
+/* Markdown filename and download control sit between search/selection and verse links. */
+#kjv-chapter-tool .kjv-markdown-download-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .6rem;
+  margin: 1rem 0;
+}
+#kjv-chapter-tool .kjv-markdown-download-row label {
+  flex: 0 0 100%;
+  font-size: .8rem;
+  font-weight: 700;
+}
+#kjv-chapter-tool .kjv-markdown-download-row input {
+  flex: 1 1 16rem;
+  min-width: 12rem;
+  min-height: 2.4rem;
+  padding: .4rem .6rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .25rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+}
