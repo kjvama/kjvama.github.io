@@ -153,3 +153,50 @@
 #kjv-chapter-tool .kjv-verse-link-grid td a{display:block;color:var(--md-typeset-a-color);font-weight:500;text-decoration:underline}
 #kjv-chapter-tool .kjv-verse-link-grid td.kjv-verse-link-empty{background:#bdbdbd}
 @media(max-width:700px){#kjv-chapter-tool .kjv-builder-filter{grid-template-columns:1fr 1fr;gap:.6rem;padding:1rem}#kjv-chapter-tool .kjv-builder-filter button{width:100%}#kjv-chapter-tool .kjv-verse-link-grid td{font-size:.78rem;padding:.2rem}}
+
+
+/* Match the Reading page's required Book selection guidance and layout. */
+#kjv-chapter-tool .kjv-builder-filter > .kjv-tool-book-field {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: stretch;
+  align-self: start;
+  gap: .35rem;
+}
+#kjv-chapter-tool .kjv-builder-filter > .kjv-tool-book-field > #kjv-tool-search-book {
+  flex: 0 0 auto;
+  border: 2px solid #1976d2;
+}
+#kjv-chapter-tool .kjv-tool-book-hint {
+  display: block;
+  position: static;
+  margin: 0;
+  color: #1976d2;
+  font-size: .8rem;
+  line-height: 1.4;
+  white-space: normal;
+}
+#kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-testament {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: start;
+}
+#kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-chapter {
+  grid-column: 3;
+  grid-row: 1;
+  align-self: start;
+}
+#kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-button {
+  grid-column: 4;
+  grid-row: 1;
+  align-self: start;
+}
+@media(max-width:700px) {
+  #kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-testament { grid-column:1;grid-row:1; }
+  #kjv-chapter-tool .kjv-builder-filter > .kjv-tool-book-field { grid-column:2;grid-row:1; }
+  #kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-chapter { grid-column:1;grid-row:2; }
+  #kjv-chapter-tool .kjv-builder-filter > #kjv-tool-search-button { grid-column:2;grid-row:2; }
+}
