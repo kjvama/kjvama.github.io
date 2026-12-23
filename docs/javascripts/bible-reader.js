@@ -601,7 +601,7 @@
     try {
       const isBuilderPage =
         builderWindow.location.origin === window.location.origin &&
-        builderWindow.location.pathname.replace(/\\/$/, "") === "/bible-reading/chapter-markdown-generator";
+        (builderWindow.location.pathname === "/bible-reading/chapter-markdown-generator/" || builderWindow.location.pathname === "/bible-reading/chapter-markdown-generator");
       if (isBuilderPage) {
         builderWindow.postMessage({
           type: "kjvama-history-builder-select-chapter",
