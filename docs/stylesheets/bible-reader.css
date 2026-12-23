@@ -533,11 +533,21 @@
 #kjv-reader .kjv-builder-filter > .kjv-reader-book-field {
   grid-column: 2;
   grid-row: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto;
-  align-content: start;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: stretch;
+  align-self: start;
   gap: .35rem;
+}
+#kjv-reader .kjv-builder-filter > .kjv-reader-book-field > #kjv-search-book {
+  flex: 0 0 auto;
+}
+#kjv-reader .kjv-builder-filter > .kjv-reader-book-field > .kjv-reader-book-hint {
+  display: block;
+  position: static;
+  margin: 0;
+  white-space: normal;
 }
 #kjv-reader .kjv-builder-filter > #kjv-search-chapter {
   grid-column: 3;
