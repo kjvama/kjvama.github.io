@@ -29,7 +29,7 @@ Search the King James Bible, collect chapter links on this page, and save the se
 
   <section class="kjv-chapter-workspace" aria-labelledby="kjv-chapter-workspace-title">
     <h2 id="kjv-chapter-workspace-title">Bible Reading History</h2>
-    <p>Search results are grouped by chapter. Select a chapter to display its verse links here, then add the complete chapter text to your Markdown reading record.</p>
+    <p>Select a book and chapter to display links to each verse in Bible Reader. Choose **Add Chapter** to put the complete KJV chapter text into your Markdown document, then choose **Download Markdown** to save it.</p>
     <div class="kjv-chapter-workspace-selection">
       <label for="kjv-tool-book">Book</label>
       <select id="kjv-tool-book"></select>
@@ -39,7 +39,7 @@ Search the King James Bible, collect chapter links on this page, and save the se
     </div>
     <p id="kjv-tool-chapter-status" role="status">Choose a book and chapter, or select a chapter from the search results.</p>
     <h3 id="kjv-tool-chapter-heading"></h3>
-    <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-preview"></div>
+    <div id="kjv-tool-chapter-preview" class="kjv-tool-chapter-links"></div>
     <div class="kjv-tool-document-actions">
       <a id="kjv-tool-open-reader" href="/bible-reading/reading-the-kjv/">Open in Bible Reader</a>
       <button id="kjv-tool-view" type="button" disabled>Open in Markdown Viewer</button>
