@@ -50,3 +50,9 @@ Find a passage in the King James Bible, review the complete chapter, and create 
 </div>
 
 The document is ordinary Markdown. The generator adds complete chapters only; edit the downloaded file separately if you need a shorter excerpt.
+
+## Save and Reopen Your Markdown Document
+
+After creating your document, select **Download Markdown** and save the `.md` file in a folder where you can find it later. Keep this file as your saved copy of the document. You can open it again at any time with the [Markdown Viewer](markdown-viewer.md): open the Viewer page and choose **Open Markdown file** to select the saved file from your computer.
+
+The generated document is not automatically stored online. Keep your downloaded `.md` file if you want to preserve your work.
