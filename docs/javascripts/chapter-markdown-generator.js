@@ -29,7 +29,7 @@
         status.textContent = error.message;
       }
     });
-    const title=s=>s.replace(/(^|-|\\s)\\w/g,c=>c.toUpperCase()).replace(/-/g," ");
+    const title=s=>s.replace(/(^|-|\s)\w/g,c=>c.toUpperCase()).replace(/-/g," ");
     const file=n=>String(n).padStart(2,"0")+"-"+slugs[n-1]+".json";
     async function load(n){if(!cache.has(n)){const r=await fetch("/data/bible-json/"+file(n),{cache:"force-cache"});if(!r.ok)throw Error("Bible data could not be loaded ("+r.status+").");cache.set(n,await r.json());}return cache.get(n);}
     function fillBooks(){const old=bookSelect.value,t=testament.value,first=t==="nt"?40:1,last=t==="ot"?39:66;bookSelect.replaceChildren(new Option("All Books","all"));for(let n=first;n<=last;n++)bookSelect.add(new Option(title(slugs[n-1]),String(n)));const oldNumber=Number(old);const oldIsAllowed=old&&old!=="all"&&oldNumber>=first&&oldNumber<=last;bookSelect.value=oldIsAllowed?old:"all";}
