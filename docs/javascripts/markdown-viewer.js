@@ -1,6 +1,6 @@
 (() => {
   "use strict";
-  const root=document.getElementById("kjv-markdown-viewer");if(!root||root.dataset.initialized)return;root.dataset.initialized="true";
+  function initializeMarkdownViewer(){const root=document.getElementById("kjv-markdown-viewer");if(!root||root.dataset.initialized)return;root.dataset.initialized="true";
   const $=id=>root.querySelector("#"+id),file=$("kjv-viewer-file"),content=$("kjv-viewer-content"),status=$("kjv-viewer-status"),download=$("kjv-viewer-download");
   let markdown="",font=1.18,dark=false;
   const escape=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
