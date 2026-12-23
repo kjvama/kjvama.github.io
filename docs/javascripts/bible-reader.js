@@ -42,6 +42,25 @@
   const searchButton = root.querySelector("#kjv-search-button");
   const searchStatus = root.querySelector("#kjv-search-status");
   const searchResults = root.querySelector("#kjv-search-results");
+  let searchInputComposing = false;
+  const keepEnglishSearchCharacters = (value) => value.replace(/[^A-Za-z\\s]/g, "").replace(/\\s+/g, " ");
+  if (searchInput) {
+    searchInput.lang = "en";
+    searchInput.setAttribute("inputmode", "latin");
+    searchInput.setAttribute("autocapitalize", "none");
+    searchInput.setAttribute("spellcheck", "false");
+    searchInput.addEventListener("compositionstart", () => { searchInputComposing = true; });
+    searchInput.addEventListener("compositionend", () => {
+      searchInputComposing = false;
+      const cleaned = keepEnglishSearchCharacters(searchInput.value);
+      if (searchInput.value !== cleaned) searchInput.value = cleaned;
+    });
+    searchInput.addEventListener("input", () => {
+      if (searchInputComposing) return;
+      const cleaned = keepEnglishSearchCharacters(searchInput.value);
+      if (searchInput.value !== cleaned) searchInput.value = cleaned;
+    });
+  }
   const cache = new Map();
   let groups = [];
   let currentBook = null;
