@@ -19,3 +19,7 @@ Open a Markdown document created with the Bible Chapter Markdown Generator, or c
 </div>
 
 The viewer changes only how the document is displayed. It does not modify the original Markdown file.
+
+## Open a Previously Saved Document
+
+If you created a document with the [Bible Chapter Search & Markdown Generator](chapter-markdown-generator.md), download the `.md` file and keep it in a folder on your computer. Whenever you want to read it again, return to this page, select **Open Markdown file**, and choose that saved file. You can keep and reopen the same file whenever you need it; opening it here does not upload or change the original file.
