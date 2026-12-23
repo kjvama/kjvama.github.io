@@ -15,4 +15,6 @@
   $("kjv-viewer-print").addEventListener("click",()=>window.print());
   download.addEventListener("click",()=>{const blob=new Blob([markdown],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="kjv-markdown.md";a.click();URL.revokeObjectURL(url);});
   const stored=sessionStorage.getItem("kjvama-markdown-document");if(stored){sessionStorage.removeItem("kjvama-markdown-document");setDocument(stored,"Generated chapter document");}
+  }
+  if(typeof document$!=="undefined"&&document$&&typeof document$.subscribe==="function")document$.subscribe(initializeMarkdownViewer);else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initializeMarkdownViewer,{once:true});else initializeMarkdownViewer();
 })();
