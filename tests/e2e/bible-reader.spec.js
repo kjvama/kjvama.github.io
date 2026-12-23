@@ -209,6 +209,29 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
   });
 
   test("History Builder downloads real Markdown that Markdown Viewer renders", async ({ page }) => {
+    await page.goto(`${readingPath}?book=genesis&chapter=1&verse=1`);
+    const readingMetrics = await page.locator("#kjv-passage .kjv-verse").first().evaluate((verse) => {
+      const passage = document.querySelector("#kjv-passage");
+      const paragraph = verse.closest(".kjv-paragraph");
+      const text = verse.querySelector(".kjv-verse-text");
+      const marker = verse.querySelector(".kjv-pilcrow");
+      const passageStyle = getComputedStyle(passage);
+      const verseStyle = getComputedStyle(verse);
+      return {
+        fontFamily: passageStyle.fontFamily,
+        fontSize: passageStyle.fontSize,
+        lineHeight: passageStyle.lineHeight,
+        wordSpacing: passageStyle.wordSpacing,
+        paragraphMarginBottom: getComputedStyle(paragraph).marginBottom,
+        versePaddingTop: verseStyle.paddingTop,
+        versePaddingBottom: verseStyle.paddingBottom,
+        gridTemplateColumns: verseStyle.gridTemplateColumns,
+        columnGap: verseStyle.columnGap,
+        verseTextFontFamily: getComputedStyle(text).fontFamily,
+        markerFontFamily: getComputedStyle(marker).fontFamily
+      };
+    });
+
     await page.goto("/bible-reading/chapter-markdown-generator/?book=genesis&chapter=1&verse=1");
     await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
     await page.locator("#kjv-tool-add-full").click();
@@ -232,6 +255,28 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     await expect(page.locator("#kjv-viewer-content h1")).toHaveText("Genesis 1");
     await expect(page.locator("#kjv-viewer-content .kjv-verse")).toHaveCount(31);
     await expect(page.locator("#kjv-viewer-content .kjv-verse").first()).toContainText("In the beginning");
+    const viewerMetrics = await page.locator("#kjv-viewer-content .kjv-verse").first().evaluate((verse) => {
+      const passage = document.querySelector("#kjv-viewer-content");
+      const paragraph = verse.closest(".kjv-paragraph");
+      const text = verse.querySelector(".kjv-verse-text");
+      const marker = verse.querySelector(".kjv-pilcrow");
+      const passageStyle = getComputedStyle(passage);
+      const verseStyle = getComputedStyle(verse);
+      return {
+        fontFamily: passageStyle.fontFamily,
+        fontSize: passageStyle.fontSize,
+        lineHeight: passageStyle.lineHeight,
+        wordSpacing: passageStyle.wordSpacing,
+        paragraphMarginBottom: getComputedStyle(paragraph).marginBottom,
+        versePaddingTop: verseStyle.paddingTop,
+        versePaddingBottom: verseStyle.paddingBottom,
+        gridTemplateColumns: verseStyle.gridTemplateColumns,
+        columnGap: verseStyle.columnGap,
+        verseTextFontFamily: getComputedStyle(text).fontFamily,
+        markerFontFamily: getComputedStyle(marker).fontFamily
+      };
+    });
+    expect(viewerMetrics).toEqual(readingMetrics);
     const paragraphStart = page.locator("#kjv-viewer-content .kjv-verse").filter({
       has: page.locator(".kjv-pilcrow", { hasText: "¶" })
     }).first();
