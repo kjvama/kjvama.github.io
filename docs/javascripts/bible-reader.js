@@ -43,7 +43,7 @@
   const searchStatus = root.querySelector("#kjv-search-status");
   const searchResults = root.querySelector("#kjv-search-results");
   let searchInputComposing = false;
-  const keepEnglishSearchCharacters = (value) => value.replace(/[^A-Za-z\\s]/g, "").replace(/\\s+/g, " ");
+  const keepEnglishSearchCharacters = (value) => value.replace(/[^A-Za-z\s]/g, "").replace(/\s+/g, " ");
   if (searchInput) {
     searchInput.lang = "en";
     searchInput.setAttribute("inputmode", "latin");
