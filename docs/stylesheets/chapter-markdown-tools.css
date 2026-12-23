@@ -1,0 +1,27 @@
+/* Shared search controls inherit the established Bible Reader styles. */
+.kjv-chapter-workspace{margin-top:2rem;padding:1.1rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.5rem}
+.kjv-chapter-workspace-selection{display:flex;flex-wrap:wrap;align-items:end;gap:.55rem;margin:1rem 0}
+.kjv-chapter-workspace-selection label{font-size:.78rem;font-weight:700}
+.kjv-chapter-workspace-selection select{min-height:2.4rem;min-width:8rem;padding:.35rem .55rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.25rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color)}
+.kjv-chapter-workspace button,.kjv-viewer-toolbar button,.kjv-viewer-open{min-height:2.4rem;padding:.4rem .75rem;border:1px solid var(--md-default-fg-color--lightest);border-radius:.25rem;background:var(--md-default-bg-color);color:var(--md-default-fg-color);cursor:pointer}
+.kjv-chapter-workspace button:disabled,.kjv-viewer-toolbar button:disabled{opacity:.4;cursor:not-allowed}
+#kjv-tool-add-full{border-color:var(--md-primary-fg-color);background:var(--md-primary-fg-color);color:var(--md-primary-bg-color)}
+.kjv-tool-chapter-preview{max-width:52rem;margin:1rem auto;font-family:'IM Fell English',Georgia,serif;font-size:1.25rem;line-height:1.85}
+.kjv-tool-chapter-preview .kjv-verse{display:grid;grid-template-columns:1em 1.8em minmax(0,1fr);gap:.2em}
+.kjv-tool-chapter-preview .kjv-verse-number,.kjv-tool-chapter-preview .kjv-pilcrow{font-family:var(--md-text-font-family);font-size:.75em;color:var(--md-default-fg-color--light);margin-top:.35em;text-align:right}
+.kjv-tool-document-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--md-default-fg-color--lightest)}
+#kjv-tool-chapter-status,#kjv-tool-document-status{font-size:.8rem;color:var(--md-default-fg-color--light)}
+.kjv-markdown-viewer{--paper:#f5f0e5;--ink:#30291f;--muted:#746a5d;margin:1rem 0 3rem;padding:clamp(.7rem,2vw,1.5rem);border:1px solid #d8cfbd;border-radius:.45rem;background:var(--paper);color:var(--ink)}
+.kjv-markdown-viewer.is-dark{--paper:#242321;--ink:#e9e1d2;--muted:#b7ad9d;border-color:#4b4740}
+.kjv-viewer-toolbar{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;padding-bottom:1rem;border-bottom:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
+.kjv-viewer-open{display:inline-flex;align-items:center}.kjv-viewer-open input{max-width:12rem;margin-left:.5rem;font-size:.75rem}
+#kjv-viewer-status{font-size:.78rem;color:var(--muted)}
+.kjv-viewer-content{max-width:54rem;margin:2rem auto;padding:clamp(.4rem,3vw,2rem);font-family:'IM Fell English',Georgia,'Times New Roman',serif;font-size:var(--kjv-viewer-font,1.18rem);line-height:1.95}
+.kjv-viewer-content h1,.kjv-viewer-content h2,.kjv-viewer-content h3{text-align:center;font-weight:400;line-height:1.35;margin:1.8em 0 1em}
+.kjv-viewer-content h1{font-size:1.8em}.kjv-viewer-content h2{font-size:1.45em}.kjv-viewer-content p{margin:0 0 1.15em}
+.kjv-viewer-verses{list-style:none;counter-reset:none;padding:0;margin:0}
+.kjv-viewer-verses li{position:relative;margin:0 0 .35em;padding-left:2.5em}
+.kjv-viewer-verses li::before{content:attr(value);position:absolute;left:0;width:1.8em;text-align:right;font-family:Georgia,serif;font-size:.72em;color:var(--muted);padding-top:.4em}
+.kjv-viewer-empty{text-align:center;color:var(--muted);padding:3rem 1rem}
+.kjv-markdown-viewer:fullscreen{overflow:auto;padding:2rem}
+@media print{.md-header,.md-tabs,.md-sidebar,.md-footer,.kjv-viewer-toolbar,#kjv-viewer-status{display:none!important}.kjv-markdown-viewer{border:0;background:#fff!important;color:#000!important}.kjv-viewer-content{max-width:none;margin:0;padding:0}}
