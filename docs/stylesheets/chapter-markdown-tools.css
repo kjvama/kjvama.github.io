@@ -306,3 +306,46 @@
     color: #000 !important;
   }
 }
+
+
+/* Exact Reading DOM layout: paragraph wrappers contain inline verse rows. */
+.kjv-viewer-content p.kjv-paragraph {
+  display: block;
+  margin: 0 0 1.15rem;
+  text-indent: 0;
+}
+.kjv-viewer-content .kjv-verse {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.55em .8em minmax(0, 1fr);
+  column-gap: .12em;
+  align-items: start;
+  text-indent: 0;
+}
+.kjv-viewer-content .kjv-verse-number {
+  display: block;
+  position: static;
+  width: auto;
+  margin: .28em 0 0;
+  color: var(--md-default-fg-color--light);
+  font-family: var(--md-text-font-family);
+  font-size: .9em;
+  font-weight: 700;
+  line-height: 1;
+  text-align: right;
+}
+.kjv-viewer-content .kjv-pilcrow {
+  display: block;
+  position: static;
+  width: 1em;
+  margin: .28em 0 0;
+  color: var(--md-default-fg-color--light);
+  font-size: .8em;
+  line-height: 1;
+  text-align: center;
+}
+.kjv-viewer-content .kjv-verse-text {
+  display: block;
+  grid-column: 3;
+  min-width: 0;
+}
