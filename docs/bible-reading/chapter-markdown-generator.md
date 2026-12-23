@@ -1,6 +1,6 @@
-# Bible Chapter Search & Markdown Generator
+# Bible Reading History Builder
 
-Find a passage in the King James Bible, review the complete chapter, and create a standard Markdown document for reading, study, or editing.
+Search the King James Bible, collect chapter links on this page, and save the selected chapter text in a downloadable Markdown reading record.
 
 <div id="kjv-chapter-tool" class="kjv-reader-shell">
   <section class="kjv-bible-search" aria-label="Search the King James Bible">
@@ -28,14 +28,14 @@ Find a passage in the King James Bible, review the complete chapter, and create 
   </section>
 
   <section class="kjv-chapter-workspace" aria-labelledby="kjv-chapter-workspace-title">
-    <h2 id="kjv-chapter-workspace-title">Chapter Markdown</h2>
-    <p>Search results are grouped by chapter. Open a chapter to review its complete text, then add the full chapter to the Markdown document.</p>
+    <h2 id="kjv-chapter-workspace-title">Bible Reading History</h2>
+    <p>Search results are grouped by chapter. Select a chapter to display its verse links here, then add the complete chapter text to your Markdown reading record.</p>
     <div class="kjv-chapter-workspace-selection">
       <label for="kjv-tool-book">Book</label>
       <select id="kjv-tool-book"></select>
       <label for="kjv-tool-chapter">Chapter</label>
       <select id="kjv-tool-chapter"></select>
-      <button id="kjv-tool-add-full" type="button" disabled>Add Full Verse</button>
+      <button id="kjv-tool-add-full" type="button" disabled>Add Chapter</button>
     </div>
     <p id="kjv-tool-chapter-status" role="status">Choose a book and chapter, or select a chapter from the search results.</p>
     <h3 id="kjv-tool-chapter-heading"></h3>
@@ -50,9 +50,9 @@ Find a passage in the King James Bible, review the complete chapter, and create 
   </section>
 </div>
 
-The document is ordinary Markdown. The generator adds complete chapters only; edit the downloaded file separately if you need a shorter excerpt.
+The document is ordinary Markdown. Each added chapter includes its complete KJV verse text.
 
-## Save and Reopen Your Markdown Document
+## Save and Reopen Your Reading Record
 
 After creating your document, select **Download Markdown** and save the `.md` file in a folder where you can find it later. Keep this file as your saved copy of the document. You can open it again at any time with the [Markdown Viewer](markdown-viewer.md): open the Viewer page and choose **Open Markdown file** to select the saved file from your computer.
 
