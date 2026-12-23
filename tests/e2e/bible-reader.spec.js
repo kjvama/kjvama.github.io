@@ -2,6 +2,41 @@ const { test, expect } = require("@playwright/test");
 
 const readingPath = "/bible-reading/reading-the-kjv/";
 
+async function getVerseNumberGutterPoint(verse) {
+  return verse.evaluate((element) => {
+    const number = element.querySelector(".kjv-verse-number");
+    const rect = number.getBoundingClientRect();
+    return { x: rect.left + 1, y: rect.top + rect.height / 2 };
+  });
+}
+
+async function getFirstVerseGlyphPoint(verseText) {
+  return verseText.evaluate((element) => {
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      for (let index = 0; index < node.nodeValue.length; index += 1) {
+        if (/\\s/.test(node.nodeValue[index])) continue;
+        const range = document.createRange();
+        range.setStart(node, index);
+        range.setEnd(node, index + 1);
+        const rect = range.getBoundingClientRect();
+        if (rect.width && rect.height) {
+          return { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
+        }
+      }
+    }
+    return null;
+  });
+}
+
+async function cursorAt(page, point) {
+  return page.evaluate(({ x, y }) => {
+    const target = document.elementFromPoint(x, y);
+    return target ? getComputedStyle(target).cursor : null;
+  }, point);
+}
+
 test.describe("KJVAMA Bible Reader", () => {
   test("loads the requested chapter and highlights the requested verse", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
@@ -14,64 +49,45 @@ test.describe("KJVAMA Bible Reader", () => {
     await expect(page).toHaveURL(/book=matthew.*chapter=8.*verse=13/);
   });
 
-  test("keeps the verse text cursor and clickable whitespace behavior distinct", async ({ page }) => {
+  test("uses a text cursor on verse glyphs and a pointer on clickable number-column whitespace", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
-    await expect(page.locator("#kjv-passage .kjv-verse")).not.toHaveCount(0);
-
-    const unselectedVerse = page.locator("#kjv-passage .kjv-verse").filter({
+    const verse14 = page.locator("#kjv-passage .kjv-verse").filter({
       has: page.locator(".kjv-verse-number", { hasText: /^14$/ })
     });
-    await expect(unselectedVerse).toHaveCount(1);
+    await expect(verse14).toHaveCount(1);
 
-    const verseText = unselectedVerse.locator(".kjv-verse-text");
-    await verseText.hover();
-    const textCursor = await verseText.evaluate((element) =>
-      getComputedStyle(element).cursor
-    );
-    expect(["text", "auto"]).toContain(textCursor);
+    const glyphPoint = await getFirstVerseGlyphPoint(verse14.locator(".kjv-verse-text"));
+    expect(glyphPoint).not.toBeNull();
+    await page.mouse.move(glyphPoint.x, glyphPoint.y);
+    expect(await cursorAt(page, glyphPoint)).toBe("text");
 
-    const lineBox = await unselectedVerse.boundingBox();
-    const textBox = await verseText.boundingBox();
-    expect(lineBox).not.toBeNull();
-    expect(textBox).not.toBeNull();
-
-    // Move to the right-side whitespace within the verse row, when such
-    // whitespace exists. The runtime pointer handler should expose a pointer.
-    const whitespaceX = Math.min(
-      lineBox.x + lineBox.width - 3,
-      textBox.x + textBox.width + 12
-    );
-    const whitespaceY = lineBox.y + Math.min(lineBox.height / 2, 12);
-    if (whitespaceX > textBox.x + textBox.width + 2) {
-      await page.mouse.move(whitespaceX, whitespaceY);
-      const cursor = await page.evaluate(({ x, y }) => {
-        const target = document.elementFromPoint(x, y);
-        return target ? getComputedStyle(target).cursor : null;
-      }, { x: whitespaceX, y: whitespaceY });
-      expect(cursor).toBe("pointer");
-    }
+    const whitespacePoint = await getVerseNumberGutterPoint(verse14);
+    await page.mouse.move(whitespacePoint.x, whitespacePoint.y);
+    expect(await cursorAt(page, whitespacePoint)).toBe("pointer");
   });
 
-  test("selecting clickable verse whitespace updates the verse URL without reloading the page", async ({ page }) => {
+  test("selects a verse from number-column whitespace without reloading the page", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
-    const targetVerse = page.locator("#kjv-passage .kjv-verse").filter({
+    const verse14 = page.locator("#kjv-passage .kjv-verse").filter({
       has: page.locator(".kjv-verse-number", { hasText: /^14$/ })
     });
-    await expect(targetVerse).toHaveCount(1);
+    await expect(verse14).toHaveCount(1);
 
-    const before = await page.evaluate(() => performance.getEntriesByType("navigation")[0]?.startTime);
-    const numberBox = await targetVerse.locator(".kjv-verse-number").boundingBox();
-    expect(numberBox).not.toBeNull();
+    const navigationStart = await page.evaluate(
+      () => performance.getEntriesByType("navigation")[0]?.startTime
+    );
+    const whitespacePoint = await getVerseNumberGutterPoint(verse14);
+    await page.mouse.click(whitespacePoint.x, whitespacePoint.y);
 
-    // The verse number is a non-body clickable area in the reader.
-    await page.mouse.click(numberBox.x + numberBox.width / 2, numberBox.y + numberBox.height / 2);
     await expect(page).toHaveURL(/verse=14/);
-    await expect(targetVerse).toHaveClass(/kjv-verse-highlight/);
-    const after = await page.evaluate(() => performance.getEntriesByType("navigation")[0]?.startTime);
-    expect(after).toBe(before);
+    await expect(verse14).toHaveClass(/kjv-verse-highlight/);
+    const navigationEnd = await page.evaluate(
+      () => performance.getEntriesByType("navigation")[0]?.startTime
+    );
+    expect(navigationEnd).toBe(navigationStart);
   });
 
-  test("keeps the reader's main verse layout metrics stable when selection changes", async ({ page }) => {
+  test("keeps verse text position and line metrics stable when selection changes", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
     const verse13 = page.locator("#kjv-passage .kjv-verse").filter({
       has: page.locator(".kjv-verse-number", { hasText: /^13$/ })
@@ -81,7 +97,7 @@ test.describe("KJVAMA Bible Reader", () => {
     });
     await expect(verse13).toHaveClass(/kjv-verse-highlight/);
 
-    const before = await verse14.evaluate((element) => {
+    const measure = (element) => {
       const rect = element.getBoundingClientRect();
       const text = element.querySelector(".kjv-verse-text").getBoundingClientRect();
       const style = getComputedStyle(element);
@@ -91,27 +107,16 @@ test.describe("KJVAMA Bible Reader", () => {
         lineHeight: style.lineHeight,
         gridTemplateColumns: style.gridTemplateColumns
       };
-    });
+    };
+    const before = await verse14.evaluate(measure);
 
-    await page.mouse.click(
-      (await verse14.locator(".kjv-verse-number").boundingBox()).x + 2,
-      (await verse14.locator(".kjv-verse-number").boundingBox()).y + 2
-    );
+    const whitespacePoint = await getVerseNumberGutterPoint(verse14);
+    await page.mouse.click(whitespacePoint.x, whitespacePoint.y);
     await expect(verse14).toHaveClass(/kjv-verse-highlight/);
 
-    const after = await verse14.evaluate((element) => {
-      const rect = element.getBoundingClientRect();
-      const text = element.querySelector(".kjv-verse-text").getBoundingClientRect();
-      const style = getComputedStyle(element);
-      return {
-        textLeft: text.left,
-        rowHeight: rect.height,
-        lineHeight: style.lineHeight,
-        gridTemplateColumns: style.gridTemplateColumns
-      };
-    });
-
+    const after = await verse14.evaluate(measure);
     expect(after.textLeft).toBeCloseTo(before.textLeft, 0);
+    expect(after.rowHeight).toBeCloseTo(before.rowHeight, 0);
     expect(after.lineHeight).toBe(before.lineHeight);
     expect(after.gridTemplateColumns).toBe(before.gridTemplateColumns);
   });
