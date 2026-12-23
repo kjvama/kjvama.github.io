@@ -1,6 +1,6 @@
-# Reading the King James Bible
+# Search the King James Bible
 
-Select a book and chapter to read the King James Version. The reader uses the original KJVAMA Bible JSON files and preserves their verse wording and paragraph markers.
+Search the King James Bible by word or phrase. Choose a testament or book to narrow your search, then select a result to open its Scripture passage.
 
 <div id="kjv-reader" class="kjv-reader-shell" data-reader-mode="search">
   <section class="kjv-bible-search" aria-label="Search the King James Bible">
