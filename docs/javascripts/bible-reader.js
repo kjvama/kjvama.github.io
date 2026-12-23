@@ -49,7 +49,6 @@
   let fontSize = 1.45;
   let searchRequest = 0;
   const historyBuilderEntries = [];
-  let historyBuilderWindow = null;
   const historyBuilderWindowName = "KJVAMABibleReadingHistoryBuilder";
 
   const fileName = (number) => String(number).padStart(2, "0") + "-" + books[number - 1] + ".json";
@@ -589,20 +588,33 @@
     builderUrl.searchParams.set("chapter", String(chapterNumber));
     builderUrl.searchParams.set("verse", "1");
 
-    if (historyBuilderWindow && !historyBuilderWindow.closed) {
-      historyBuilderWindow.postMessage({
-        type: "kjvama-history-builder-select-chapter",
-        book: books[bookNumber - 1],
-        chapter: chapterNumber
-      }, window.location.origin);
-      historyBuilderWindow.focus();
+    // Reuse the named Builder browsing context, including when it was opened
+    // from another Bible Reader tab. Only navigate when it is not on the Builder page.
+    const builderWindow = window.open("", historyBuilderWindowName);
+    if (!builderWindow) {
+      const message = "The Bible Reading History Builder could not be opened. Please allow pop-ups for this site.";
+      if (root.dataset.readerMode === "search") searchStatus.textContent = message;
+      else setStatus(message, true);
       return;
     }
 
-    historyBuilderWindow = window.open(builderUrl.href, historyBuilderWindowName);
-    if (!historyBuilderWindow) {
-      setStatus("The Bible Reading History Builder could not be opened. Please allow pop-ups for this site.", true);
+    try {
+      const isBuilderPage =
+        builderWindow.location.origin === window.location.origin &&
+        builderWindow.location.pathname.replace(/\\/$/, "") === "/bible-reading/chapter-markdown-generator";
+      if (isBuilderPage) {
+        builderWindow.postMessage({
+          type: "kjvama-history-builder-select-chapter",
+          book: books[bookNumber - 1],
+          chapter: chapterNumber
+        }, window.location.origin);
+      } else {
+        builderWindow.location.href = builderUrl.href;
+      }
+    } catch {
+      builderWindow.location.href = builderUrl.href;
     }
+    builderWindow.focus();
   }
 
   function updateReaderUrl(bookNumber, chapterNumber, targetVerse = 1, replace = false) {
