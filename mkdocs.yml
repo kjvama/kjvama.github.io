@@ -5,7 +5,7 @@ site_author: KJVAMA
 copyright: "&copy; 2026 KJVAMA. All rights reserved."
 
 extra_css:
-  - stylesheets/kjvama.css?v=20261224-01
+  - stylesheets/kjvama.css?v=20261225-05
   - stylesheets/bible-reader.css?v=20261224-25
   - stylesheets/chapter-markdown-tools.css?v=20261224-33
 
