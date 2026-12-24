@@ -20,7 +20,6 @@
 
   const bookSelect = root.querySelector("#kjv-book");
   const chapterSelect = root.querySelector("#kjv-chapter");
-  const bookGroups = root.querySelector("#kjv-book-groups");
   const passage = root.querySelector("#kjv-passage");
   const heading = root.querySelector("#kjv-passage-heading");
   const bottomHeading = root.querySelector("#kjv-passage-heading-bottom");
@@ -75,7 +74,6 @@
     searchInput.addEventListener("input", filterSearchInput);
   }
   const cache = new Map();
-  let groups = [];
   let currentBook = null;
   let currentChapter = 1;
   let currentTargetVerse = 1;
@@ -709,42 +707,9 @@
     }
   }
 
-  function renderBookGroups() {
-    bookGroups.replaceChildren();
-    groups
-      .slice()
-      .sort((a, b) => a.DisplayOrder - b.DisplayOrder)
-      .forEach((group) => {
-        const section = document.createElement("section");
-        section.className = "kjv-book-group";
-        const title = document.createElement("h3");
-        title.textContent = group.EnglishName;
-        section.append(title);
-        const list = document.createElement("div");
-        list.className = "kjv-book-list";
-        group.Books.forEach((number) => {
-          const link = document.createElement("a");
-          link.className = "kjv-book-button";
-          const bookSlug = books[number - 1];
-          const destination = new URL("/bible-reading/reading-the-kjv/", window.location.origin);
-          destination.searchParams.set("book", bookSlug);
-          destination.searchParams.set("chapter", "1");
-          destination.searchParams.set("verse", "1");
-          link.href = destination.pathname + destination.search;
-          link.textContent = bookSlug.replace(/(^|-)\w/g, (part) => part.toUpperCase()).replace(/-/g, " ");
-          list.append(link);
-        });
-        section.append(list);
-        bookGroups.append(section);
-      });
-  }
 
   async function initialize() {
     try {
-      const groupData = await loadJson(DATA_ROOT + "bible-groups.json");
-      groups = groupData.groups;
-      renderBookGroups();
-
       books.forEach((slug, index) => {
         const option = document.createElement("option");
         option.value = String(index + 1);
