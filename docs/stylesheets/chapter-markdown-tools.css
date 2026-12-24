@@ -385,6 +385,12 @@
   margin: 0 0 1.15rem;
   text-indent: 0;
 }
+
+/* Closing notes follow the final verse and align with the verse text column. */
+.kjv-viewer-content p.kjv-closing-notes {
+  margin: 1.65em 0 0 calc(2.59em + .24em);
+  text-indent: 0;
+}
 .kjv-viewer-content .kjv-verse {
   position: relative;
   display: grid;
