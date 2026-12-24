@@ -98,3 +98,65 @@
     width: 100%;
   }
 }
+
+
+/* Mobile-only browser navigation controls. Desktop layout is not affected. */
+.kjv-mobile-navigation {
+  display: none;
+}
+
+@media screen and (max-width: 760px) {
+  .kjv-mobile-navigation {
+    position: fixed;
+    z-index: 120;
+    right: auto;
+    bottom: calc(.65rem + env(safe-area-inset-bottom, 0px));
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+    width: max-content;
+    max-width: calc(100vw - 1rem);
+    padding: .35rem;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: .65rem;
+    background: color-mix(in srgb, var(--md-default-bg-color) 94%, transparent);
+    box-shadow: 0 2px 12px rgb(0 0 0 / 18%);
+    transform: translateX(-50%);
+    backdrop-filter: blur(8px);
+  }
+
+  .kjv-mobile-navigation-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.65rem;
+    height: 2.55rem;
+    padding: 0;
+    border: 1px solid var(--md-default-fg-color--lightest);
+    border-radius: .4rem;
+    background: var(--md-default-bg-color);
+    color: var(--md-default-fg-color);
+    font: inherit;
+    font-size: 1.35rem;
+    line-height: 1;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .kjv-mobile-navigation-button:active {
+    background: var(--md-code-bg-color);
+  }
+
+  .kjv-mobile-navigation-button:focus-visible {
+    outline: 2px solid var(--md-accent-fg-color);
+    outline-offset: 2px;
+  }
+}
+
+@media screen and (min-width: 761px) {
+  .kjv-mobile-navigation {
+    display: none !important;
+  }
+}
