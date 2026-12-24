@@ -153,22 +153,23 @@ Jesus identifies Himself as the door.
 
 Ephesians 2:12–18 further develops the relationship between Israel, the Gentiles, and Christ.
 
-<details>
+<details markdown="1">
   <summary>Read Ephesians 2:12–18</summary>
 
   > **12** That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:
-  
+  >
   > **13** But now in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ.
-  
+  >
   > **14** For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us;
-  
+  >
   > **15** Having abolished in his flesh the enmity, even the law of commandments contained in ordinances; for to make in himself of twain one new man, so making peace;
-  
+  >
   > **16** And that he might reconcile both unto God in one body by the cross, having slain the enmity thereby:
-  
+  >
   > **17** And came and preached peace to you which were afar off, and to them that were nigh.
-  
+  >
   > **18** For through him we both have access by one Spirit unto the Father.
+
 </details>
 
 Ephesians 2:12 describes the former condition of the Gentiles, who were without Christ, aliens from the commonwealth of Israel, and strangers from the covenants of promise.
