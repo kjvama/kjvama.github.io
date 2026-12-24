@@ -101,12 +101,12 @@
 
 
 /* Mobile-only browser navigation controls. Desktop layout is not affected. */
-.kjv-mobile-navigation {
+.site-mobile-navigation {
   display: none;
 }
 
 @media screen and (max-width: 760px) {
-  .kjv-mobile-navigation {
+  .site-mobile-navigation {
     position: fixed;
     z-index: 120;
     right: auto;
@@ -127,7 +127,7 @@
     backdrop-filter: blur(8px);
   }
 
-  .kjv-mobile-navigation-button {
+  .site-mobile-navigation-button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -145,18 +145,18 @@
     -webkit-tap-highlight-color: transparent;
   }
 
-  .kjv-mobile-navigation-button:active {
+  .site-mobile-navigation-button:active {
     background: var(--md-code-bg-color);
   }
 
-  .kjv-mobile-navigation-button:focus-visible {
+  .site-mobile-navigation-button:focus-visible {
     outline: 2px solid var(--md-accent-fg-color);
     outline-offset: 2px;
   }
 }
 
 @media screen and (min-width: 761px) {
-  .kjv-mobile-navigation {
+  .site-mobile-navigation {
     display: none !important;
   }
 }
