@@ -7,7 +7,7 @@ copyright: "&copy; 2026 KJVAMA. All rights reserved."
 extra_css:
   - stylesheets/kjvama.css
   - stylesheets/bible-reader.css
-  - stylesheets/chapter-markdown-tools.css?v=20261224-28
+  - stylesheets/chapter-markdown-tools.css?v=20261224-29
 
 extra_javascript:
   - javascripts/bible-reader.js
