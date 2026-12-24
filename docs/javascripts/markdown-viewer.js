@@ -8,7 +8,7 @@
   function render(){
     const lines=markdown.replace(/\r/g,"").split("\n");
     let html="",paragraphOpen=false,paragraphText=[],hasVerseContent=false;
-    const flushText=()=>{if(paragraphText.length){html+=hasVerseContent?"<p class=\"kjv-closing-notes\">"+inline(paragraphText.join(" "))+"</p>":"<p>"+inline(paragraphText.join(" "))+"</p>";paragraphText=[];}};
+    const flushText=()=>{if(paragraphText.length){const text=paragraphText.join(" ");if(hasVerseContent){const closing=text.match(/^¶\\s*(.*)$/);html+=closing?"<p class=\"kjv-closing-notes\"><span class=\"kjv-pilcrow\" aria-label=\"Paragraph marker\">¶</span><span class=\"kjv-closing-notes-text\">"+inline(closing[1])+"</span></p>":"<p class=\"kjv-closing-notes\">"+inline(text)+"</p>";}else{html+="<p>"+inline(text)+"</p>";}paragraphText=[];}};
     const closeVerseParagraph=()=>{if(paragraphOpen){html+="</p>";paragraphOpen=false;}};
     for(const line of lines){
       if(!line.trim()){flushText();closeVerseParagraph();continue;}
@@ -37,8 +37,8 @@
   const browse=$("kjv-viewer-browse"),fileName=$("kjv-viewer-file-name");
   browse.addEventListener("click",()=>file.click());
   file.addEventListener("change",async()=>{const f=file.files?.[0];if(!f)return;fileName.textContent=f.name;setDocument(await f.text(),f.name);});
-  $("kjv-viewer-font-down").addEventListener("click",()=>{font=Math.max(.9,Math.round((font-.1)*10)/10);render();});
-  $("kjv-viewer-font-up").addEventListener("click",()=>{font=Math.min(1.8,Math.round((font+.1)*10)/10);render();});
+  $("kjv-viewer-font-down").addEventListener("click",()=>{font=Math.max(.9,Math.round((font-.1)*100)/100);render();});
+  $("kjv-viewer-font-up").addEventListener("click",()=>{font=Math.min(1.8,Math.round((font+.1)*100)/100);render();});
   $("kjv-viewer-theme").addEventListener("click",e=>{dark=!dark;e.currentTarget.textContent=dark?"Light mode":"Dark mode";render();});
   const fullscreenButton=$("kjv-viewer-fullscreen");
   const syncFullscreenButton=()=>{
