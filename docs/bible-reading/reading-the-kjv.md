@@ -48,8 +48,5 @@ Select a book and chapter to read the King James Version. The reader uses the or
     <div id="kjv-history-builder-list" class="kjv-history-builder-list" aria-label="Added Bible chapters"></div>
   </section>
 
-  <h2 id="kjv-browse-heading">Browse the Bible</h2>
-  <p>Select any book below to begin reading from its first chapter.</p>
-  <div id="kjv-book-groups" class="kjv-book-groups"></div>
 </div>
 
