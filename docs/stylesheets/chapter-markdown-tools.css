@@ -577,3 +577,18 @@
 .kjv-markdown-viewer.is-dark .kjv-viewer-content .kjv-pilcrow {
   color: #c8c0b3 !important;
 }
+
+
+@media print {
+  .kjv-markdown-viewer .kjv-viewer-content,
+  .kjv-markdown-viewer .kjv-viewer-content h1,
+  .kjv-markdown-viewer .kjv-viewer-content h2,
+  .kjv-markdown-viewer .kjv-viewer-content h3,
+  .kjv-markdown-viewer .kjv-viewer-content p,
+  .kjv-markdown-viewer .kjv-viewer-content .kjv-verse,
+  .kjv-markdown-viewer .kjv-viewer-content .kjv-verse-number,
+  .kjv-markdown-viewer .kjv-viewer-content .kjv-verse-text {
+    color: #000 !important;
+    opacity: 1 !important;
+  }
+}
