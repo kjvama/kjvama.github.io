@@ -4,7 +4,7 @@
 
 **Key Scriptures**
 
-John 15:1–7; Second John 1:9; 2 Corinthians 5:7
+John 15:1–7; Second John 1:9; Second Corinthians 5:7
 
 <hr style="border: 0; border-top: 1px solid var(--md-default-fg-color--lightest); margin: 0.75rem 0;">
 
@@ -57,9 +57,7 @@ Hebrews 10:39 says:
 <details markdown="1">
   <summary>Read Hebrews 10:39</summary>
 
-  <blockquote>
-    But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.
-  </blockquote>
+  > But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.
 </details>
 
 Notice the expression `of them`.
@@ -75,9 +73,7 @@ A similar expression appears in First John 5:19:
 <details markdown="1">
   <summary>Read First John 5:19</summary>
 
-  <blockquote>
-    And we know that we are of God, and the whole world lieth in wickedness.
-  </blockquote>
+  > And we know that we are of God, and the whole world lieth in wickedness.
 </details>
 
 The expression `we are of God` is particularly meaningful.
@@ -130,9 +126,7 @@ Psalm 14:5 includes the expression:
 <details markdown="1">
   <summary>Read Psalm 14:5</summary>
 
-  <blockquote>
-    There were they in great fear: for God is in the generation of the righteous.
-  </blockquote>
+  > There were they in great fear: for God is in the generation of the righteous.
 </details>
 
 The phrase `the generation of the righteous` invites us to consider the idea of a righteous community.
@@ -144,9 +138,7 @@ Now consider the words of Jesus in John 10:9:
 <details markdown="1">
   <summary>Read John 10:9</summary>
 
-  <blockquote>
-    I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.
-  </blockquote>
+  > I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.
 </details>
 
 Jesus identifies Himself as the door.
@@ -197,9 +189,7 @@ In Luke 24:27, Jesus explained the things concerning Himself from Moses and all 
 <details markdown="1">
   <summary>Read Luke 24:27</summary>
 
-  <blockquote>
-    And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.
-  </blockquote>
+  > And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.
 </details>
 
 Romans 15:4 teaches that the things written before were written for our learning.
@@ -207,9 +197,7 @@ Romans 15:4 teaches that the things written before were written for our learning
 <details markdown="1">
   <summary>Read Romans 15:4</summary>
 
-  <blockquote>
-    For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
-  </blockquote>
+  > For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 </details>
 
 Second Timothy 3:16–17 also explains that all Scripture is given by inspiration of God and is profitable for teaching, correction, and instruction in righteousness.
@@ -235,9 +223,7 @@ John 14:15 says:
 <details markdown="1">
   <summary>Read John 14:15</summary>
 
-  <blockquote>
-    If ye love me, keep my commandments.
-  </blockquote>
+  > If ye love me, keep my commandments.
 </details>
 
 DO has not simply disappeared.
@@ -251,9 +237,7 @@ John 15:5 says:
 <details markdown="1">
   <summary>Read John 15:5</summary>
 
-  <blockquote>
-    I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.
-  </blockquote>
+  > I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.
 </details>
 
 Here, abiding in Christ and bearing fruit are closely connected.
@@ -271,7 +255,7 @@ Romans 10:2–4 provides an important connection.
 
   > **2** For I bear them record that they have a zeal of God, but not according to knowledge.
   
-  > **3** For they being ignorant of God’s righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.
+  > **3** For they being ignorant of God's righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.
 
   > **4** For Christ is the end of the law for righteousness to every one that believeth.
 </details>
@@ -329,9 +313,7 @@ John 15:7 is an important passage for understanding ABIDE:
 <details markdown="1">
   <summary>Read John 15:7</summary>
 
-  <blockquote>
-    If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
-  </blockquote>
+  > If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
 </details>
 
 Notice the two expressions:
@@ -350,9 +332,7 @@ Now consider Second John 1:9:
 <details markdown="1">
   <summary>Read Second John 1:9</summary>
 
-  <blockquote>
-    Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
-  </blockquote>
+  > Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
 </details>
 
 
@@ -383,17 +363,13 @@ John 15:7 and Second John 1:9 together help us consider that ABIDE is not merely
 <details markdown="1">
   <summary>Read John 15:7</summary>
 
-  <blockquote>
-    If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
-  </blockquote>
+  > If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
 </details>
 
 <details markdown="1">
   <summary>Read Second John 1:9</summary>
 
-  <blockquote>
-    Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
-  </blockquote>
+  > Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
 </details>
 
 We must consider not only what we do, but also in whom we abide and whose words remain in us.
@@ -419,9 +395,7 @@ John 1:14 says:
 <details markdown="1">
   <summary>Read John 1:14</summary>
 
-  <blockquote>
-    And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
-  </blockquote>
+  > And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
 </details>
 
 The Word was made flesh.
@@ -457,9 +431,7 @@ Second Corinthians 5:7 says:
 <details markdown="1">
   <summary>Read Second Corinthians 5:7</summary>
 
-  <blockquote>
-    (For we walk by faith, not by sight:)
-  </blockquote>
+  > (For we walk by faith, not by sight:)
 </details>
 
 This verse gives us another important perspective on WALK.
@@ -473,9 +445,7 @@ Now consider Hebrews 11:1:
 <details markdown="1">
   <summary>Read Hebrews 11:1</summary>
 
-  <blockquote>
-    Now faith is the substance of things hoped for, the evidence of things not seen.
-  </blockquote>
+  > Now faith is the substance of things hoped for, the evidence of things not seen.
 </details>
 
 These two passages invite us to consider the relationship between faith and the unseen.
@@ -508,9 +478,7 @@ First John 5:1 says:
 <details markdown="1">
   <summary>Read First John 5:1</summary>
 
-  <blockquote>
-    Whosoever believeth that Jesus is the Christ is born of God: and every one that loveth him that begat loveth him also that is begotten of him.
-  </blockquote>
+  > Whosoever believeth that Jesus is the Christ is born of God: and every one that loveth him that begat loveth him also that is begotten of him.
 </details>
 
 Verse 4 continues:
@@ -520,9 +488,7 @@ Verse 4 continues:
 <details markdown="1">
   <summary>Read First John 5:4</summary>
 
-  <blockquote>
-    For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.
-  </blockquote>
+  > For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.
 </details>
 
 The passage connects being born of God with overcoming the world, and identifies faith as the victory.
