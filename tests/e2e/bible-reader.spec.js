@@ -250,6 +250,63 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     await expect(builder.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
   });
 
+
+  test("Markdown Viewer aligns Closing notes marker and text with verse columns", async ({ page }) => {
+    await page.goto("/bible-reading/markdown-viewer/");
+    const markdown = [
+      "# Malachi 4",
+      "",
+      "4. Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.",
+      "¶ 5. Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the LORD:",
+      "6. And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.",
+      "",
+      "¶ THE END OF THE PROPHETS."
+    ].join("\n");
+    await page.locator("#kjv-viewer-file").setInputFiles({
+      name: "malachi_chapter4_added_20261224_2100.md",
+      mimeType: "text/markdown",
+      buffer: Buffer.from(markdown, "utf8")
+    });
+
+    const closing = page.locator("#kjv-viewer-content .kjv-closing-notes");
+    await expect(closing).toHaveCount(1);
+    await expect(closing.locator(":scope > .kjv-pilcrow")).toHaveText("¶");
+    await expect(closing.locator(":scope > .kjv-closing-notes-text")).toHaveText("THE END OF THE PROPHETS.");
+
+    const alignment = await page.locator("#kjv-viewer-content").evaluate((content) => {
+      const verse = [...content.querySelectorAll(".kjv-verse")].find((item) =>
+        item.querySelector(".kjv-verse-number")?.textContent === "6"
+      );
+      const closing = content.querySelector(".kjv-closing-notes");
+      const number = verse.querySelector(".kjv-verse-number").getBoundingClientRect();
+      const verseText = verse.querySelector(".kjv-verse-text").getBoundingClientRect();
+      const markerElement = verse.querySelector(".kjv-pilcrow");
+      const closingMarkerElement = closing.querySelector(".kjv-pilcrow");
+      const closingText = closing.querySelector(".kjv-closing-notes-text");
+      const marker = markerElement.getBoundingClientRect();
+      const closingMarker = closingMarkerElement.getBoundingClientRect();
+      const text = closingText.getBoundingClientRect();
+      const verseMarkerStyle = getComputedStyle(markerElement);
+      const closingMarkerStyle = getComputedStyle(closingMarkerElement);
+      return {
+        markerRightDelta: Math.abs(closingMarker.right - number.right),
+        textLeftDelta: Math.abs(text.left - verseText.left),
+        textWidth: text.width,
+        markerFontFamilyMatches: closingMarkerStyle.fontFamily === verseMarkerStyle.fontFamily,
+        markerFontSizeMatches: closingMarkerStyle.fontSize === verseMarkerStyle.fontSize,
+        markerFontWeightMatches: closingMarkerStyle.fontWeight === verseMarkerStyle.fontWeight,
+        markerLineHeightMatches: closingMarkerStyle.lineHeight === verseMarkerStyle.lineHeight
+      };
+    });
+    expect(alignment.markerRightDelta).toBeLessThanOrEqual(1);
+    expect(alignment.textLeftDelta).toBeLessThanOrEqual(1);
+    expect(alignment.textWidth).toBeGreaterThan(300);
+    expect(alignment.markerFontFamilyMatches).toBeTruthy();
+    expect(alignment.markerFontSizeMatches).toBeTruthy();
+    expect(alignment.markerFontWeightMatches).toBeTruthy();
+    expect(alignment.markerLineHeightMatches).toBeTruthy();
+  });
+
   test("History Builder downloads real Markdown that Markdown Viewer renders", async ({ page }) => {
     await page.goto(`${readingPath}?book=genesis&chapter=1&verse=1`);
     const readingMetrics = await page.locator("#kjv-passage .kjv-verse").first().evaluate((verse) => {
