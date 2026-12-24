@@ -575,3 +575,33 @@
 #kjv-reader[data-reader-mode="search"] #kjv-search-status {
   color: #000;
 }
+
+
+/* Mobile landscape: use the wider viewport for uninterrupted Scripture reading. */
+@media screen and (orientation: landscape) and (min-width: 480px) and (max-height: 600px) {
+  body:has(#kjv-reader) .md-main__inner,
+  body:has(#kjv-reader) .md-content__inner {
+    max-width: none;
+    width: 100%;
+  }
+  body:has(#kjv-reader) .md-content__inner {
+    margin: 0;
+    padding-right: clamp(.65rem, 2vw, 1.25rem);
+    padding-left: clamp(.65rem, 2vw, 1.25rem);
+  }
+  #kjv-reader,
+  #kjv-reader #kjv-passage {
+    width: 100%;
+    max-width: none;
+  }
+  #kjv-reader .kjv-builder-filter {
+    margin-top: .5rem;
+    margin-bottom: .65rem;
+    padding: .75rem;
+    gap: .55rem;
+  }
+  #kjv-reader .kjv-chapter-navigation {
+    margin-top: .55rem;
+    margin-bottom: .55rem;
+  }
+}
