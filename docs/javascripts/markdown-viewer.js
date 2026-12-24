@@ -8,7 +8,7 @@
   function render(){
     const lines=markdown.replace(/\r/g,"").split("\n");
     let html="",paragraphOpen=false,paragraphText=[],hasVerseContent=false;
-    const flushText=()=>{if(paragraphText.length){const text=paragraphText.join(" ");if(hasVerseContent){const closing=text.match(/^¶\\s*(.*)$/);html+=closing?"<p class=\"kjv-closing-notes\"><span class=\"kjv-pilcrow\" aria-label=\"Paragraph marker\">¶</span><span class=\"kjv-closing-notes-text\">"+inline(closing[1])+"</span></p>":"<p class=\"kjv-closing-notes\">"+inline(text)+"</p>";}else{html+="<p>"+inline(text)+"</p>";}paragraphText=[];}};
+    const flushText=()=>{if(paragraphText.length){const text=paragraphText.join(" ");if(hasVerseContent){const closing=text.match(/^¶\s*(.*)$/);html+=closing?"<p class=\"kjv-closing-notes\"><span class=\"kjv-pilcrow\" aria-label=\"Paragraph marker\">¶</span><span class=\"kjv-closing-notes-text\">"+inline(closing[1])+"</span></p>":"<p class=\"kjv-closing-notes\">"+inline(text)+"</p>";}else{html+="<p>"+inline(text)+"</p>";}paragraphText=[];}};
     const closeVerseParagraph=()=>{if(paragraphOpen){html+="</p>";paragraphOpen=false;}};
     for(const line of lines){
       if(!line.trim()){flushText();closeVerseParagraph();continue;}
