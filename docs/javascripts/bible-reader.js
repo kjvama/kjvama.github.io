@@ -50,20 +50,27 @@
     searchInput.setAttribute("autocapitalize", "none");
     searchInput.setAttribute("spellcheck", "false");
 
-    const filterSearchInput = () => {
+    const filterSearchInput = (event) => {
       const original = searchInput.value;
       const cleaned = keepEnglishSearchCharacters(original);
       const hadRejectedCharacters = original !== cleaned;
-      if (original !== cleaned) searchInput.value = cleaned;
+      if (hadRejectedCharacters) searchInput.value = cleaned;
 
-      // Base the hint on the actual accepted input, not the keyboard mode.
-      if (searchHint) searchHint.hidden = !hadRejectedCharacters || /[A-Za-z]/.test(cleaned);
+      // Keep the warning visible when rejected characters are entered,
+      // even if valid English text was already in the field. Hide it only
+      // after a subsequent valid English input event.
+      if (searchHint) {
+        if (hadRejectedCharacters) {
+          searchHint.hidden = false;
+        } else if (!event.isComposing && /[A-Za-z]/.test(cleaned)) {
+          searchHint.hidden = true;
+        }
+      }
     };
 
     // Filter every input event, including IME composition updates, so
     // non-English characters never remain visible in the search field.
     searchInput.addEventListener("input", filterSearchInput);
-    searchInput.addEventListener("compositionend", filterSearchInput);
   }
   const cache = new Map();
   let groups = [];
