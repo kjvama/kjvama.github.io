@@ -47,7 +47,7 @@
 .kjv-book-group { padding: .85rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .35rem; }
 .kjv-book-group h3 { margin: 0 0 .65rem; font-size: .95rem; }
 .kjv-book-list { display: flex; flex-wrap: wrap; gap: .35rem; }
-.kjv-book-button { padding: .25rem .45rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .2rem; background: transparent; color: var(--md-default-fg-color); font-size: .75rem; cursor: pointer; }
+.kjv-book-button { display: inline-block; padding: .25rem .45rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .2rem; background: transparent; color: var(--md-default-fg-color); font-size: .75rem; text-decoration: none; cursor: pointer; }
 .kjv-book-button:hover, .kjv-reader-actions button:hover, .kjv-chapter-navigation button:hover { border-color: var(--md-primary-fg-color); color: var(--md-primary-fg-color); }
 @media (max-width: 600px) { .kjv-reader-controls { align-items: stretch; } .kjv-reader-field { flex-basis: 100%; } #kjv-passage { font-size: min(var(--kjv-reader-font-size), 1.4rem); } .kjv-paragraph { text-indent: 0; } }
 .kjv-closing-note { display: grid; grid-template-columns: 1.8em minmax(0, 1fr); column-gap: .22em; margin: .9rem 0 1.15rem; font-family: 'IM Fell English', Georgia, 'Times New Roman', serif; font-size: 1em; line-height: 1.9; }
