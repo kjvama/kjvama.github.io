@@ -642,7 +642,7 @@
   }
 
   function openHistoryBuilder(bookNumber, chapterNumber) {
-    const builderUrl = new URL("/bible-reading/chapter-markdown-generator/", window.location.origin);
+    const builderUrl = new URL("/bible-reading/bible-reading-history-builder/", window.location.origin);
     builderUrl.searchParams.set("book", books[bookNumber - 1]);
     builderUrl.searchParams.set("chapter", String(chapterNumber));
     builderUrl.searchParams.set("verse", "1");
@@ -660,7 +660,7 @@
     try {
       const isBuilderPage =
         builderWindow.location.origin === window.location.origin &&
-        (builderWindow.location.pathname === "/bible-reading/chapter-markdown-generator/" || builderWindow.location.pathname === "/bible-reading/chapter-markdown-generator");
+        (builderWindow.location.pathname === "/bible-reading/bible-reading-history-builder/" || builderWindow.location.pathname === "/bible-reading/bible-reading-history-builder");
       if (isBuilderPage) {
         builderWindow.postMessage({
           type: "kjvama-history-builder-select-chapter",
