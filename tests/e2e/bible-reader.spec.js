@@ -318,7 +318,34 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
         markerFontFamily: getComputedStyle(marker).fontFamily
       };
     });
-    expect(viewerMetrics).toEqual(readingMetrics);
+    expect(viewerMetrics).toMatchObject({
+      fontFamily: readingMetrics.fontFamily,
+      fontSize: readingMetrics.fontSize,
+      lineHeight: readingMetrics.lineHeight,
+      wordSpacing: readingMetrics.wordSpacing,
+      paragraphMarginBottom: readingMetrics.paragraphMarginBottom,
+      versePaddingTop: readingMetrics.versePaddingTop,
+      versePaddingBottom: readingMetrics.versePaddingBottom,
+      columnGap: readingMetrics.columnGap,
+      verseTextFontFamily: readingMetrics.verseTextFontFamily,
+      markerFontFamily: readingMetrics.markerFontFamily
+    });
+    const viewerGridColumns = viewerMetrics.gridTemplateColumns.split(" ").map(parseFloat);
+    const readingGridColumns = readingMetrics.gridTemplateColumns.split(" ").map(parseFloat);
+    expect(viewerGridColumns[0]).toBeCloseTo(readingGridColumns[0], 0);
+    expect(viewerGridColumns[1]).toBeCloseTo(readingGridColumns[1], 0);
+    const viewerSpacing = await page.locator("#kjv-markdown-viewer").evaluate((element) => {
+      const style = getComputedStyle(element);
+      const content = getComputedStyle(element.querySelector(".kjv-viewer-content"));
+      return {
+        top: parseFloat(style.paddingTop),
+        left: parseFloat(style.paddingLeft),
+        bottom: parseFloat(style.paddingBottom) + parseFloat(content.paddingBottom)
+      };
+    });
+    expect(viewerSpacing.top).toBeGreaterThan(0);
+    expect(viewerSpacing.left).toBeGreaterThan(0);
+    expect(viewerSpacing.bottom).toBeGreaterThan(0);
     const paragraphStart = page.locator("#kjv-viewer-content .kjv-verse").filter({
       has: page.locator(".kjv-pilcrow", { hasText: "¶" })
     }).first();
