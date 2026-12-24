@@ -1,8 +1,18 @@
 # WALK Is Not Simply DO
 
-**Key Scriptures:** John 15:1–7; 2 John 1:9; 2 Corinthians 5:7
+<div style="border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.5rem; padding: 1rem; margin: 1rem 0;" markdown="1">
 
-**Subject:** The Relationship Between DO, ABIDE, and WALK
+**Key Scriptures**
+
+John 15:1–7; 2 John 1:9; 2 Corinthians 5:7
+
+<hr style="border: 0; border-top: 1px solid var(--md-default-fg-color--lightest); margin: 0.75rem 0;">
+
+**Subject**
+
+The Relationship Between DO, ABIDE, and WALK
+
+</div>
 
 **WALK is not simply DO. It is DO with ABIDE.**
 
