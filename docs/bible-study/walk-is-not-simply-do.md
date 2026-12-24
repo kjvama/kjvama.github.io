@@ -1,8 +1,12 @@
 # WALK Is Not Simply DO
 
+**Key Scriptures:** John 15:1–7; 2 John 1:9; 2 Corinthians 5:7
+
+**Subject:** The Relationship Between DO, ABIDE, and WALK
+
 **WALK is not simply DO. It is DO with ABIDE.**
 
-> **Scripture quotations:** Unless otherwise indicated, all Scripture quotations in this study are from the King James Version (KJV).
+> **Scripture Quotations:** All Scripture quotations in this study are from the King James Version (KJV).
 
 ## Purpose of This Study
 
