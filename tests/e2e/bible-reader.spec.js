@@ -49,7 +49,10 @@ test.describe("KJVAMA Bible Reader", () => {
     await input.fill("grace 은혜 and peace");
     await expect(input).toHaveValue("grace and peace");
 
-    // Let Korean IME composition finish, then remove non-English characters.
+    const hint = page.locator("#kjv-search-hint");
+    await expect(hint).toBeHidden();
+
+    // Reject Korean input immediately, including during IME composition.
     await input.evaluate((element) => {
       element.dispatchEvent(new CompositionEvent("compositionstart", { bubbles: true }));
       element.value = "요한복음";
@@ -60,11 +63,13 @@ test.describe("KJVAMA Bible Reader", () => {
         isComposing: true
       }));
     });
-    await expect(input).toHaveValue("요한복음");
-    await input.evaluate((element) => {
-      element.dispatchEvent(new CompositionEvent("compositionend", { bubbles: true, data: "요한복음" }));
-    });
     await expect(input).toHaveValue("");
+    await expect(hint).toBeVisible();
+
+    // A valid English result hides the keyboard-mode hint.
+    await input.fill("Jesus");
+    await expect(input).toHaveValue("Jesus");
+    await expect(hint).toBeHidden();
   });
 
   test("loads the requested chapter and highlights the requested verse", async ({ page }) => {
