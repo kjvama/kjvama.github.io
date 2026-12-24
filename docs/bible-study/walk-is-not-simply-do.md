@@ -68,12 +68,12 @@ The writer distinguishes between two groups: those who draw back unto perdition 
 
 This is not merely a distinction based on what people do. It also concerns which group they belong to.
 
-A similar expression appears in 1 John 5:19:
+A similar expression appears in First John 5:19:
 
 > And we know that we are of God, and the whole world lieth in wickedness.
 
 <details markdown="1">
-  <summary>Read 1 John 5:19</summary>
+  <summary>Read First John 5:19</summary>
 
   <blockquote>
     And we know that we are of God, and the whole world lieth in wickedness.
