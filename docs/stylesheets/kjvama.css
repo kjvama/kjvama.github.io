@@ -68,3 +68,33 @@
 .md-sidebar a {
   color: inherit;
 }
+
+
+/* Site-wide mobile landscape layout: give every content page more usable width. */
+@media screen and (orientation: landscape) and (min-width: 480px) and (max-height: 600px) {
+  .md-grid {
+    max-width: none;
+    width: 100%;
+  }
+
+  .md-content,
+  .md-content__inner {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+  }
+
+  .md-content__inner {
+    margin: 0;
+    padding: 0 clamp(.55rem, 1.8vw, 1.1rem) 2rem;
+  }
+
+  .md-typeset {
+    max-width: none;
+  }
+
+  .md-typeset table:not([class]) {
+    display: table;
+    width: 100%;
+  }
+}
