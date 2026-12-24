@@ -723,15 +723,16 @@
         const list = document.createElement("div");
         list.className = "kjv-book-list";
         group.Books.forEach((number) => {
-          const button = document.createElement("button");
-          button.type = "button";
-          button.className = "kjv-book-button";
-          button.textContent = books[number - 1].replace(/(^|-)\w/g, (part) => part.toUpperCase()).replace(/-/g, " ");
-          button.addEventListener("click", () => {
-            bookSelect.value = String(number);
-            showChapter(number, 1);
-          });
-          list.append(button);
+          const link = document.createElement("a");
+          link.className = "kjv-book-button";
+          const bookSlug = books[number - 1];
+          const destination = new URL("/bible-reading/reading-the-kjv/", window.location.origin);
+          destination.searchParams.set("book", bookSlug);
+          destination.searchParams.set("chapter", "1");
+          destination.searchParams.set("verse", "1");
+          link.href = destination.pathname + destination.search;
+          link.textContent = bookSlug.replace(/(^|-)\w/g, (part) => part.toUpperCase()).replace(/-/g, " ");
+          list.append(link);
         });
         section.append(list);
         bookGroups.append(section);
