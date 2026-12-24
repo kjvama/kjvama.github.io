@@ -39,7 +39,23 @@
   $("kjv-viewer-font-down").addEventListener("click",()=>{font=Math.max(.9,Math.round((font-.1)*10)/10);render();});
   $("kjv-viewer-font-up").addEventListener("click",()=>{font=Math.min(1.8,Math.round((font+.1)*10)/10);render();});
   $("kjv-viewer-theme").addEventListener("click",e=>{dark=!dark;e.currentTarget.textContent=dark?"Light mode":"Dark mode";render();});
-  $("kjv-viewer-fullscreen").addEventListener("click",()=>{if(!document.fullscreenElement)root.requestFullscreen?.();else document.exitFullscreen?.();});
+  const fullscreenButton=$("kjv-viewer-fullscreen");
+  const syncFullscreenButton=()=>{
+    const isFullscreen=document.fullscreenElement===root;
+    fullscreenButton.textContent=isFullscreen?"Exit full screen":"Full screen";
+    fullscreenButton.setAttribute("aria-label",isFullscreen?"Exit full screen":"Enter full screen");
+    fullscreenButton.setAttribute("aria-pressed",String(isFullscreen));
+  };
+  fullscreenButton.addEventListener("click",async()=>{
+    try{
+      if(document.fullscreenElement===root)await document.exitFullscreen();
+      else if(!document.fullscreenElement)await root.requestFullscreen();
+    }catch(error){
+      status.textContent="Unable to change full screen mode in this browser.";
+    }
+  });
+  document.addEventListener("fullscreenchange",syncFullscreenButton);
+  syncFullscreenButton();
   $("kjv-viewer-print").addEventListener("click",()=>window.print());
   download.addEventListener("click",()=>{const blob=new Blob([markdown],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="kjv-markdown.md";a.click();URL.revokeObjectURL(url);});
   const stored=sessionStorage.getItem("kjvama-markdown-document");if(stored){sessionStorage.removeItem("kjvama-markdown-document");setDocument(stored,"Generated chapter document");}
