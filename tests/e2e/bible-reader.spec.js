@@ -246,7 +246,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     await queuedChapter.click();
     const builder = await popupPromise;
     await builder.waitForLoadState("domcontentloaded");
-    await expect(builder).toHaveURL(/chapter-markdown-generator\/\?book=genesis&chapter=1&verse=1/);
+    await expect(builder).toHaveURL(/bible-reading-history-builder\/\?book=genesis&chapter=1&verse=1/);
     await expect(builder.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
   });
 
