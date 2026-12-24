@@ -958,7 +958,9 @@
           root.classList.add("has-opened-search-result");
         }
         await showChapter(initialBook, initialChapter, requestedVerse, false);
-        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+        if (requestedVerse <= 1) {
+          requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+        }
       }
 
       window.addEventListener("popstate", async () => {
@@ -994,7 +996,9 @@
           root.classList.add("has-opened-search-result");
         }
         await showChapter(bookNo, chapterNo, verseNo, false);
-        requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+        if (verseNo <= 1) {
+          requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "auto" }));
+        }
       });
     } catch (error) {
       const message = "The Bible Reading data could not be initialized. " + error.message;
