@@ -16,6 +16,7 @@ Open a Markdown document created with the Bible Chapter Markdown Generator, or c
     <button id="kjv-viewer-print" type="button">Print</button>
     <button id="kjv-viewer-download" type="button" disabled>Download .md</button>
   </div>
+  <p class="kjv-viewer-note">For the best reading experience, use Markdown files created with the <a href="chapter-markdown-generator.md">Bible Chapter Markdown Generator</a>. This viewer supports KJVAMA chapter formatting and basic Markdown; other Markdown files may not display all formatting.</p>
   <p id="kjv-viewer-status" role="status">Open a Markdown file to begin reading.</p>
   <article id="kjv-viewer-content" class="kjv-viewer-content" aria-live="polite">
     <p class="kjv-viewer-empty">Your Markdown document will appear here.</p>
