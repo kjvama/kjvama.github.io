@@ -195,7 +195,7 @@ test.describe("KJVAMA Bible Reader", () => {
 
 
 test.describe("KJVAMA Bible Reading History Builder", () => {
-  const historyPath = "/bible-reading/chapter-markdown-generator/";
+  const historyPath = "/bible-reading/bible-reading-history-builder/";
 
   test("populates all Bible books and filters them by testament", async ({ page }) => {
     await page.goto(historyPath);
@@ -331,7 +331,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
       };
     });
 
-    await page.goto("/bible-reading/chapter-markdown-generator/?book=genesis&chapter=1&verse=1");
+    await page.goto("/bible-reading/bible-reading-history-builder/?book=genesis&chapter=1&verse=1");
     await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
     await page.locator("#kjv-tool-add-full").click();
 
