@@ -54,6 +54,14 @@ Hebrews 10:39 says:
 
 > But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.
 
+<details>
+  <summary>Read Hebrews 10:39</summary>
+
+  <blockquote>
+    But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.
+  </blockquote>
+</details>
+
 Notice the expression `of them`.
 
 The writer distinguishes between two groups: those who draw back unto perdition and those who believe to the saving of the soul.
