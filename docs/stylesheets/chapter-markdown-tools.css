@@ -299,11 +299,81 @@
     font-size: min(var(--kjv-viewer-font, 1.45rem), 1.4rem);
   }
 }
+@page {
+  size: auto;
+  margin: 14mm 16mm;
+}
+
 @media print {
+  /* Print the Scripture only; omit the website chrome and viewer controls. */
+  .md-header,
+  .md-tabs,
+  .md-sidebar,
+  .md-footer,
+  .md-content > .md-content__inner > h1,
+  .md-content > .md-content__inner > p,
+  .kjv-viewer-toolbar,
+  #kjv-viewer-status,
+  #kjv-viewer-file-name {
+    display: none !important;
+  }
+
+  .md-content,
+  .md-content__inner,
   .kjv-markdown-viewer {
-    border: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
     background: #fff !important;
     color: #000 !important;
+    box-shadow: none !important;
+  }
+
+  .kjv-viewer-content {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 10.5pt !important;
+    line-height: 1.5 !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+  }
+
+  .kjv-viewer-content *,
+  .kjv-viewer-content h1,
+  .kjv-viewer-content h2,
+  .kjv-viewer-content h3,
+  .kjv-viewer-content .kjv-verse-number,
+  .kjv-viewer-content .kjv-pilcrow,
+  .kjv-viewer-content .kjv-verse-text {
+    color: #000 !important;
+    background: transparent !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  .kjv-viewer-content h1 {
+    margin: 0 0 1.25rem !important;
+    font-size: 16pt !important;
+    font-weight: 600 !important;
+    page-break-after: avoid;
+  }
+
+  .kjv-viewer-content p.kjv-paragraph {
+    margin-bottom: .65rem !important;
+  }
+
+  .kjv-viewer-content .kjv-verse {
+    padding-top: .12em !important;
+    padding-bottom: .12em !important;
+  }
+
+  a {
+    color: #000 !important;
+    text-decoration: none !important;
   }
 }
 
