@@ -160,3 +160,11 @@
     display: none !important;
   }
 }
+
+
+/* Make unavailable MkDocs previous/next actions visibly disabled in the mobile bar. */
+.site-mobile-navigation-button:disabled {
+  opacity: .35;
+  cursor: default;
+  pointer-events: none;
+}
