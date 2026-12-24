@@ -489,3 +489,20 @@
   .kjv-markdown-viewer .kjv-viewer-toolbar > button { flex: 1 1 auto; }
 }
 
+
+/* Keep chapter titles, verse numbers, and paragraph marks readable when the
+   viewer's own dark theme is enabled independently of the site palette. */
+.kjv-markdown-viewer .kjv-viewer-content h1,
+.kjv-markdown-viewer .kjv-viewer-content h2,
+.kjv-markdown-viewer .kjv-viewer-content h3 {
+  color: var(--ink) !important;
+}
+.kjv-markdown-viewer .kjv-viewer-content .kjv-verse-number,
+.kjv-markdown-viewer .kjv-viewer-content .kjv-pilcrow {
+  color: var(--muted) !important;
+  opacity: 1;
+}
+.kjv-markdown-viewer.is-dark .kjv-viewer-content .kjv-verse-number,
+.kjv-markdown-viewer.is-dark .kjv-viewer-content .kjv-pilcrow {
+  color: #c8c0b3 !important;
+}
