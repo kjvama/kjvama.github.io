@@ -52,7 +52,9 @@ nav:
   - Bible Study:
       - Overview: bible-study/index.md
       - Study Approach: bible-study/study-approach.md
-      - WALK Is Not Simply DO (Draft): bible-study/walk-is-not-simply-do.md
+      - The Difference Between the Old and New Testaments:
+          - Overview: bible-study/difference-between-old-and-new-testaments.md
+          - WALK Is Not Simply DO (Draft): bible-study/walk-is-not-simply-do.md
   - Resources:
       - Overview: resources/index.md
       - About KJVAMA: resources/about.md
