@@ -626,3 +626,32 @@
   display: block;
   min-width: 0;
 }
+
+/* Closing notes use a fixed marker gutter and a flexible text column.
+   Flex avoids the narrow/stacked text column seen in the previous grid layout. */
+.kjv-viewer-content p.kjv-closing-notes {
+  display: flex !important;
+  align-items: flex-start;
+  gap: .12em;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 1.65em 0 0 !important;
+}
+.kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
+  flex: 0 0 1.55em;
+  width: 1.55em;
+  margin: .28em 0 0;
+  font-family: var(--md-text-font-family);
+  font-size: .9em;
+  font-weight: 700;
+  line-height: 1;
+  text-align: right;
+}
+.kjv-viewer-content p.kjv-closing-notes > .kjv-closing-notes-text {
+  display: block;
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: normal;
+  word-break: normal;
+}
