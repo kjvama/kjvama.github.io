@@ -61,10 +61,10 @@
     const now=new Date();
     const stamp=now.getFullYear()+String(now.getMonth()+1).padStart(2,"0")+String(now.getDate()).padStart(2,"0")+"_"+String(now.getHours()).padStart(2,"0")+String(now.getMinutes()).padStart(2,"0");
     const sourceName=fileName.textContent.trim();
-    const sourceBase=sourceName.replace(/\\.(md|markdown)$/i,"");
-    const downloadedBase=/_added_\\d{8}_\\d{4}$/i.test(sourceBase)
-      ?sourceBase.replace(/_added_\\d{8}_\\d{4}$/i,"_downloaded_"+stamp)
-      :sourceBase.replace(/_downloaded_\\d{8}_\\d{4}$/i,"")+"_downloaded_"+stamp;
+    const sourceBase=sourceName.replace(/\.(md|markdown)$/i,"");
+    const downloadedBase=/_added_\d{8}_\d{4}$/i.test(sourceBase)
+      ?sourceBase.replace(/_added_\d{8}_\d{4}$/i,"_downloaded_"+stamp)
+      :sourceBase.replace(/_downloaded_\d{8}_\d{4}$/i,"")+"_downloaded_"+stamp;
     const blob=new Blob([markdown],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
     a.href=url;a.download=downloadedBase+".md";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
   });
