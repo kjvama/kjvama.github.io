@@ -220,7 +220,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     await expect(book.locator("option")).toHaveCount(67);
     await book.selectOption("40");
     await search.click();
-    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Matthew 1");
+    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Matthew ch.1");
   });
 
   test("History Builder Search button has a pointer cursor and responds to click", async ({ page }) => {
