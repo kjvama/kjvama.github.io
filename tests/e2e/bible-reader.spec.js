@@ -281,7 +281,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     const downloadPromise = page.waitForEvent("download");
     await page.locator("#kjv-tool-download").click();
     const download = await downloadPromise;
-    expect(download.suggestedFilename()).toMatch(/^genesis_chapter1_added_\\d{8}_\\d{4}\\.md$/);
+    expect(download.suggestedFilename()).toMatch(/^genesis_chapter1_added_\d{8}_\d{4}\.md$/);
     const filePath = await download.path();
     const markdown = await fs.readFile(filePath, "utf8");
 
@@ -301,7 +301,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     const viewerDownloadPromise = page.waitForEvent("download");
     await page.locator("#kjv-viewer-download").click();
     const viewerDownload = await viewerDownloadPromise;
-    expect(viewerDownload.suggestedFilename()).toMatch(/^genesis_chapter1_downloaded_\\d{8}_\\d{4}\\.md$/);
+    expect(viewerDownload.suggestedFilename()).toMatch(/^genesis_chapter1_downloaded_\d{8}_\d{4}\.md$/);
     const viewerMetrics = await page.locator("#kjv-viewer-content .kjv-verse").first().evaluate((verse) => {
       const passage = document.querySelector("#kjv-viewer-content");
       const paragraph = verse.closest(".kjv-paragraph");
