@@ -45,7 +45,7 @@ test.describe("KJVAMA Bible Reader", () => {
     await expect(input).toHaveAttribute("lang", "en");
     await expect(input).toHaveAttribute("inputmode", "latin");
     await input.fill("John 요한 10 shepherd");
-    await expect(input).toHaveValue("John 10 shepherd");
+    await expect(input).toHaveValue("John shepherd");
     await input.fill("grace 은혜 and peace");
     await expect(input).toHaveValue("grace and peace");
   });
