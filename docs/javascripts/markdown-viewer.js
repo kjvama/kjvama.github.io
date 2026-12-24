@@ -3,6 +3,33 @@
   function initializeMarkdownViewer(){const root=document.getElementById("kjv-markdown-viewer");if(!root||root.dataset.initialized)return;root.dataset.initialized="true";
   const $=id=>root.querySelector("#"+id),file=$("kjv-viewer-file"),content=$("kjv-viewer-content"),status=$("kjv-viewer-status"),download=$("kjv-viewer-download");
   let markdown="",font=1.45,dark=false;
+  const builderLink=root.querySelector(".kjv-viewer-note a");
+  const bookSlugs=["genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth","1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther","job","psalms","proverbs","ecclesiastes","song-of-solomon","isaiah","jeremiah","lamentations","ezekiel","daniel","hosea","joel","amos","obadiah","jonah","micah","nahum","habakkuk","zephaniah","haggai","zechariah","malachi","matthew","mark","luke","john","acts","romans","1-corinthians","2-corinthians","galatians","ephesians","philippians","colossians","1-thessalonians","2-thessalonians","1-timothy","2-timothy","titus","philemon","hebrews","james","1-peter","2-peter","3-john","jude","revelation"];
+  function findChapterReference(text,label){
+    const source=String(label||"").replace(/\\.(md|markdown)$/i,"");
+    const filenameMatch=source.match(/^(.+?)_chapter(\\d+)(?:_(?:added|downloaded)_\\d{8}_\\d{4})?$/i);
+    if(filenameMatch){
+      const slug=filenameMatch[1].toLowerCase(),index=bookSlugs.indexOf(slug);
+      if(index>=0)return{book:slug,chapter:Number(filenameMatch[2])};
+    }
+    const heading=String(text||"").match(/^#\\s+(.+?)\\s+(\\d+)\\s*$/m);
+    if(!heading)return null;
+    const normalize=value=>value.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+    const bookName=normalize(heading[1]);
+    const slug=bookSlugs.find(item=>normalize(item.replace(/-/g," "))===bookName);
+    return slug?{book:slug,chapter:Number(heading[2])}:null;
+  }
+  function updateBuilderLink(text,label){
+    if(!builderLink)return;
+    const reference=findChapterReference(text,label);
+    const url=new URL("/bible-reading/bible-reading-history-builder/",window.location.origin);
+    if(reference&&Number.isInteger(reference.chapter)&&reference.chapter>0){
+      url.searchParams.set("book",reference.book);
+      url.searchParams.set("chapter",String(reference.chapter));
+      url.searchParams.set("verse","1");
+    }
+    builderLink.href=url.pathname+url.search;
+  }
   const escape=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   function inline(s){return escape(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\`(.+?)\`/g,"<code>$1</code>");}
   function render(){
@@ -33,7 +60,7 @@
     root.classList.toggle("is-dark",dark);
     download.disabled=!markdown.trim();
   }
-  function setDocument(text,label){markdown=text;status.textContent=label+" · "+markdown.length.toLocaleString()+" characters.";render();}
+  function setDocument(text,label){markdown=text;updateBuilderLink(markdown,label);status.textContent=label+" · "+markdown.length.toLocaleString()+" characters.";render();}
   const browse=$("kjv-viewer-browse"),fileName=$("kjv-viewer-file-name");
   browse.addEventListener("click",()=>file.click());
   file.addEventListener("change",async()=>{const f=file.files?.[0];if(!f)return;fileName.textContent=f.name;setDocument(await f.text(),f.name);});
