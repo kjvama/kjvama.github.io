@@ -49,11 +49,10 @@ test.describe("KJVAMA Bible Reader", () => {
     await input.fill("grace 은혜 and peace");
     await expect(input).toHaveValue("grace and peace");
 
-    // Reproduce the IME composition path: Korean characters must not remain
-    // in the field even while composition is active.
+    // Let Korean IME composition finish, then remove non-English characters.
     await input.evaluate((element) => {
       element.dispatchEvent(new CompositionEvent("compositionstart", { bubbles: true }));
-      element.value = "요한복음 John";
+      element.value = "요한복음";
       element.dispatchEvent(new InputEvent("input", {
         bubbles: true,
         inputType: "insertCompositionText",
@@ -61,11 +60,11 @@ test.describe("KJVAMA Bible Reader", () => {
         isComposing: true
       }));
     });
-    await expect(input).toHaveValue(" John");
+    await expect(input).toHaveValue("요한복음");
     await input.evaluate((element) => {
       element.dispatchEvent(new CompositionEvent("compositionend", { bubbles: true, data: "요한복음" }));
     });
-    await expect(input).toHaveValue(" John");
+    await expect(input).toHaveValue("");
   });
 
   test("loads the requested chapter and highlights the requested verse", async ({ page }) => {
