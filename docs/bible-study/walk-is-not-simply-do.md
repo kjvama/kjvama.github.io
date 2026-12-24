@@ -529,6 +529,14 @@ The passage connects being born of God with overcoming the world, and identifies
 
 When we continue through verses 19–20, the theme of belonging becomes clear again.
 
+<details markdown="1">
+  <summary>Read First John 5:19–20</summary>
+
+  > **19** And we know that we are of God, and the whole world lieth in wickedness.
+  
+  > **20** And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.
+</details>
+
 We are of God. The Son of God has come and has given us understanding, so that we may know Him that is true and be in Him that is true, even in His Son Jesus Christ.
 
 The central issue is not simply the amount of religious activity a person performs.
