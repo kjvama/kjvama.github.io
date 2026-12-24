@@ -25,7 +25,7 @@ Search the King James Bible by word or phrase. Choose a testament or book to nar
       <input id="kjv-search-input" type="search" placeholder="Enter English words only..." autocomplete="off" lang="en" inputmode="latin" autocapitalize="none" spellcheck="false">
       <button id="kjv-search-button" type="button">Search</button>
     </div>
-    <p class="kjv-search-hint">* English letters only. Other characters, including Korean, are removed.</p>
+    <p class="kjv-search-hint">Switch your keyboard to ENG before typing.</p>
     <p id="kjv-search-status" role="status" aria-live="polite">Search all 66 books of the King James Bible.</p>
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
