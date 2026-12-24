@@ -857,7 +857,7 @@
             ? (navigationArea === "top" ? heading : bottomHeading)
             : (navigationArea === "top"
               ? root.querySelector("#kjv-reader-controls")
-              : root.querySelector("#kjv-browse-heading"));
+              : root.querySelector(".kjv-chapter-navigation-bottom"));
           anchor?.scrollIntoView({
             behavior: "smooth",
             block: navigationArea === "top" ? "start" : "end"
