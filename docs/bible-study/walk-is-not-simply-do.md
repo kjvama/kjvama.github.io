@@ -4,7 +4,7 @@
 
 **Key Scriptures**
 
-John 15:1–7; 2 John 1:9; 2 Corinthians 5:7
+John 15:1–7; Second John 1:9; 2 Corinthians 5:7
 
 <hr style="border: 0; border-top: 1px solid var(--md-default-fg-color--lightest); margin: 0.75rem 0;">
 
@@ -343,12 +343,12 @@ Abiding in Christ and having His words abide in us are presented together.
 
 This is more than simply reading or memorizing words. It concerns our continuing relationship with Christ and living in accordance with His words.
 
-Now consider 2 John 1:9:
+Now consider Second John 1:9:
 
 > Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
 
 <details markdown="1">
-  <summary>Read 2 John 1:9</summary>
+  <summary>Read Second John 1:9</summary>
 
   <blockquote>
     Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
@@ -358,10 +358,10 @@ Now consider 2 John 1:9:
 
 This passage places great importance on abiding in the doctrine of Christ.
 
-Its context in 2 John 1:7–11 concerns deceivers who do not confess Jesus Christ as coming in the flesh.
+Its context in Second John 1:7–11 concerns deceivers who do not confess Jesus Christ as coming in the flesh.
 
 <details markdown="1">
-  <summary>Read 2 John 1:7–11</summary>
+  <summary>Read Second John 1:7–11</summary>
 
   > **7** For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.
   
@@ -378,7 +378,7 @@ Therefore, this passage should be understood in its context rather than applied 
 
 Nevertheless, it provides a clear connection between abiding in Christ's doctrine and having the Father and the Son.
 
-John 15:7 and 2 John 1:9 together help us consider that ABIDE is not merely another religious activity.
+John 15:7 and Second John 1:9 together help us consider that ABIDE is not merely another religious activity.
 
 <details markdown="1">
   <summary>Read John 15:7</summary>
@@ -389,7 +389,7 @@ John 15:7 and 2 John 1:9 together help us consider that ABIDE is not merely anot
 </details>
 
 <details markdown="1">
-  <summary>Read 2 John 1:9</summary>
+  <summary>Read Second John 1:9</summary>
 
   <blockquote>
     Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
