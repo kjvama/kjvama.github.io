@@ -2,6 +2,8 @@
 
 **WALK is not simply DO. It is DO with ABIDE.**
 
+> **Scripture quotations:** Unless otherwise indicated, all Scripture quotations in this study are from the King James Version (KJV).
+
 ## Purpose of This Study
 
 This study explores how different passages of Scripture can be connected through meditation, careful reading, and practical application.
