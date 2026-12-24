@@ -608,6 +608,9 @@
 }
 .kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
   grid-column: 1;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: right;
 }
 .kjv-viewer-content p.kjv-closing-notes > .kjv-closing-notes-gutter {
   grid-column: 2;
