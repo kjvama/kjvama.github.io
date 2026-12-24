@@ -48,6 +48,24 @@ test.describe("KJVAMA Bible Reader", () => {
     await expect(input).toHaveValue("John shepherd");
     await input.fill("grace 은혜 and peace");
     await expect(input).toHaveValue("grace and peace");
+
+    // Reproduce the IME composition path: Korean characters must not remain
+    // in the field even while composition is active.
+    await input.evaluate((element) => {
+      element.dispatchEvent(new CompositionEvent("compositionstart", { bubbles: true }));
+      element.value = "요한복음 John";
+      element.dispatchEvent(new InputEvent("input", {
+        bubbles: true,
+        inputType: "insertCompositionText",
+        data: "요한복음",
+        isComposing: true
+      }));
+    });
+    await expect(input).toHaveValue(" John");
+    await input.evaluate((element) => {
+      element.dispatchEvent(new CompositionEvent("compositionend", { bubbles: true, data: "요한복음" }));
+    });
+    await expect(input).toHaveValue(" John");
   });
 
   test("loads the requested chapter and highlights the requested verse", async ({ page }) => {
