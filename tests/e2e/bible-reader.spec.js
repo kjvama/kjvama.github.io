@@ -44,12 +44,19 @@ test.describe("KJVAMA Bible Reader", () => {
     const input = page.locator("#kjv-search-input");
     await expect(input).toHaveAttribute("lang", "en");
     await expect(input).toHaveAttribute("inputmode", "latin");
+    const hint = page.locator("#kjv-search-hint");
+    await expect(hint).toBeHidden();
+
     await input.fill("John 요한 10 shepherd");
     await expect(input).toHaveValue("John shepherd");
+    await expect(hint).toBeVisible();
+
     await input.fill("grace 은혜 and peace");
     await expect(input).toHaveValue("grace and peace");
+    await expect(hint).toBeVisible();
 
-    const hint = page.locator("#kjv-search-hint");
+    // A fresh English-only input hides the warning.
+    await input.fill("Jesus");
     await expect(hint).toBeHidden();
 
     // Reject Korean input immediately, including after English text
