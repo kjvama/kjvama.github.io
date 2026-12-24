@@ -359,6 +359,22 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     });
     expect(markerLayout.markerLeft).toBeGreaterThanOrEqual(markerLayout.numberRight);
     expect(markerLayout.textLeft).toBeGreaterThanOrEqual(markerLayout.markerRight);
+
+    await page.emulateMedia({ media: "print" });
+    await expect(page.locator(".kjv-viewer-toolbar")).toBeHidden();
+    await expect(page.locator("#kjv-viewer-status")).toBeHidden();
+    const pageChromeHidden = await page.locator(".md-content__inner > :not(#kjv-markdown-viewer)").evaluateAll((elements) =>
+      elements.every((element) => getComputedStyle(element).display === "none")
+    );
+    expect(pageChromeHidden).toBeTruthy();
+    const printStyles = await page.locator("#kjv-viewer-content h1").evaluate((heading) => ({
+      color: getComputedStyle(heading).color,
+      fontSize: getComputedStyle(document.querySelector("#kjv-viewer-content")).fontSize,
+      background: getComputedStyle(document.querySelector("#kjv-markdown-viewer")).backgroundColor
+    }));
+    expect(printStyles.color).toBe("rgb(0, 0, 0)");
+    expect(printStyles.fontSize).toBe("14px");
+    expect(printStyles.background).toBe("rgb(255, 255, 255)");
   });
 
 });
