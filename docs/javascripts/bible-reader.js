@@ -711,6 +711,7 @@
 
 
   function renderBookGroups() {
+    if (!bookGroups) return;
     bookGroups.replaceChildren();
     groups
       .slice()
@@ -743,9 +744,13 @@
 
   async function initialize() {
     try {
-      const groupData = await loadJson(DATA_ROOT + "bible-groups.json");
-      groups = groupData.groups;
-      renderBookGroups();
+      // The book-group renderer belongs only to the Browse page.
+      // Reader and Search pages share this script but do not contain this element.
+      if (bookGroups) {
+        const groupData = await loadJson(DATA_ROOT + "bible-groups.json");
+        groups = groupData.groups;
+        renderBookGroups();
+      }
 
       books.forEach((slug, index) => {
         const option = document.createElement("option");
