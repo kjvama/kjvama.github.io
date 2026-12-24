@@ -28,7 +28,7 @@
     }
     flushText();closeVerseParagraph();
     content.innerHTML=html||"<p class='kjv-viewer-empty'>The document is empty.</p>";
-    content.style.setProperty("--kjv-viewer-font",font+"rem");
+    content.style.fontSize=font+"rem";
     root.classList.toggle("is-dark",dark);
     download.disabled=!markdown.trim();
   }
