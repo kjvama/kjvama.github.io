@@ -625,3 +625,12 @@
   overflow-wrap: normal;
   word-break: normal;
 }
+
+
+/* Keep the file-format guidance visible but secondary to the viewer controls. */
+.kjv-viewer-note {
+  margin: .65rem .25rem .25rem;
+  color: var(--muted);
+  font-size: .76rem;
+  line-height: 1.5;
+}
