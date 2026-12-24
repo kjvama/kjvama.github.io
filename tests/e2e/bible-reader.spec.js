@@ -52,10 +52,12 @@ test.describe("KJVAMA Bible Reader", () => {
     const hint = page.locator("#kjv-search-hint");
     await expect(hint).toBeHidden();
 
-    // Reject Korean input immediately, including during IME composition.
+    // Reject Korean input immediately, including after English text
+    // has already been entered. The warning must still appear.
+    await input.fill("Jesus");
     await input.evaluate((element) => {
       element.dispatchEvent(new CompositionEvent("compositionstart", { bubbles: true }));
-      element.value = "요한복음";
+      element.value = "Jesus요한복음";
       element.dispatchEvent(new InputEvent("input", {
         bubbles: true,
         inputType: "insertCompositionText",
@@ -63,12 +65,12 @@ test.describe("KJVAMA Bible Reader", () => {
         isComposing: true
       }));
     });
-    await expect(input).toHaveValue("");
+    await expect(input).toHaveValue("Jesus");
     await expect(hint).toBeVisible();
 
-    // A valid English result hides the keyboard-mode hint.
-    await input.fill("Jesus");
-    await expect(input).toHaveValue("Jesus");
+    // A subsequent valid English input hides the warning again.
+    await input.fill("Jesus Christ");
+    await expect(input).toHaveValue("Jesus Christ");
     await expect(hint).toBeHidden();
   });
 
