@@ -1,9 +1,5 @@
 # WALK Is Not Simply DO
 
-> **DRAFT — WORK IN PROGRESS**
->
-> This Bible study is published as a working draft for review. Scripture references, quotations, cross-references, and explanations will be checked against the King James Bible, and verse-level links will be added before the final version is published.
-
 **WALK is not simply DO. It is DO with ABIDE.**
 
 ## Purpose of This Study
@@ -349,7 +345,3 @@ It is to understand who Jesus Christ is, what God has accomplished through Him, 
 **DO is important, but DO alone is not the whole of WALK.**
 
 To abide in Christ and in His words while living a life of faith and obedience: this is the meaning of WALK that we have been exploring.
-
----
-
-*This is a working draft. Scripture quotations and references will be checked against the King James Bible, linked to the corresponding passages, and reviewed before the final version is published.*
