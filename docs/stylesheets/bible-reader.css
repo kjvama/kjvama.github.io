@@ -564,3 +564,14 @@
   #kjv-reader .kjv-builder-filter > #kjv-search-chapter { grid-column: 1; grid-row: 2; }
   #kjv-reader .kjv-builder-filter > #kjv-search-button { grid-column: 2; grid-row: 2; }
 }
+
+/* Search page: restore neutral black styling for the search panel and status. */
+#kjv-reader[data-reader-mode="search"] .kjv-bible-search {
+  border-color: #000;
+}
+#kjv-reader[data-reader-mode="search"] .kjv-bible-search-row input {
+  border-color: #000;
+}
+#kjv-reader[data-reader-mode="search"] #kjv-search-status {
+  color: #000;
+}
