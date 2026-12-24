@@ -310,8 +310,9 @@
   .md-tabs,
   .md-sidebar,
   .md-footer,
-  .md-content > .md-content__inner > h1,
-  .md-content > .md-content__inner > p,
+  /* Keep only the viewer itself; hide page title, introduction, and all
+     explanatory/help sections before and after the document. */
+  .md-content__inner > :not(#kjv-markdown-viewer),
   .kjv-viewer-toolbar,
   #kjv-viewer-status,
   #kjv-viewer-file-name {
