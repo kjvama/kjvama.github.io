@@ -56,8 +56,9 @@
       if (searchInput.value !== cleaned) searchInput.value = cleaned;
     });
     searchInput.addEventListener("input", () => {
-      // Do not skip IME input events: doing so lets Korean composition remain
-      // visible in the field until the IME commits the text.
+      // Let the IME finish composing. The final committed value is filtered
+      // by compositionend; ordinary English input is filtered immediately.
+      if (searchInputComposing) return;
       const cleaned = keepEnglishSearchCharacters(searchInput.value);
       if (searchInput.value !== cleaned) searchInput.value = cleaned;
     });
