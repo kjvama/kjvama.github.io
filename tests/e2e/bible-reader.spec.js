@@ -230,7 +230,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     await expect(button).toHaveCSS("cursor", "pointer");
     await page.locator("#kjv-tool-search-book").selectOption("1");
     await button.click();
-    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
+    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
   });
 
   test("Reader queues a chapter and opens that chapter in History Builder", async ({ page, context }) => {
@@ -247,7 +247,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     const builder = await popupPromise;
     await builder.waitForLoadState("domcontentloaded");
     await expect(builder).toHaveURL(/chapter-markdown-generator\/\?book=genesis&chapter=1&verse=1/);
-    await expect(builder.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
+    await expect(builder.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
   });
 
   test("History Builder downloads real Markdown that Markdown Viewer renders", async ({ page }) => {
@@ -275,7 +275,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     });
 
     await page.goto("/bible-reading/chapter-markdown-generator/?book=genesis&chapter=1&verse=1");
-    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis 1");
+    await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
     await page.locator("#kjv-tool-add-full").click();
 
     const downloadPromise = page.waitForEvent("download");
