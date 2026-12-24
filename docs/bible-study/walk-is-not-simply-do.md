@@ -127,15 +127,49 @@ Psalm 14:5 includes the expression:
 
 > for God is in the generation of the righteous.
 
+<details>
+  <summary>Read Psalm 14:5</summary>
+
+  <blockquote>
+    There were they in great fear: for God is in the generation of the righteous.
+  </blockquote>
+</details>
+
 The phrase `the generation of the righteous` invites us to consider the idea of a righteous community.
 
 Now consider the words of Jesus in John 10:9:
 
 > I am the door: by me if any man enter in, he shall be saved...
 
+<details>
+  <summary>Read John 10:9</summary>
+
+  <blockquote>
+    I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.
+  </blockquote>
+</details>
+
 Jesus identifies Himself as the door.
 
 Ephesians 2:12–18 further develops the relationship between Israel, the Gentiles, and Christ.
+
+<details>
+  <summary>Read Ephesians 2:12–18</summary>
+
+  > **12** That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:
+  
+  > **13** But now in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ.
+  
+  > **14** For he is our peace, who hath made both one, and hath broken down the middle wall of partition between us;
+  
+  > **15** Having abolished in his flesh the enmity, even the law of commandments contained in ordinances; for to make in himself of twain one new man, so making peace;
+  
+  > **16** And that he might reconcile both unto God in one body by the cross, having slain the enmity thereby:
+  
+  > **17** And came and preached peace to you which were afar off, and to them that were nigh.
+  
+  > **18** For through him we both have access by one Spirit unto the Father.
+</details>
 
 Ephesians 2:12 describes the former condition of the Gentiles, who were without Christ, aliens from the commonwealth of Israel, and strangers from the covenants of promise.
 
@@ -159,9 +193,33 @@ The New Testament sheds further light on the Old Testament, but this does not me
 
 In Luke 24:27, Jesus explained the things concerning Himself from Moses and all the prophets.
 
+<details>
+  <summary>Read Luke 24:27</summary>
+
+  <blockquote>
+    And beginning at Moses and all the prophets, he expounded unto them in all the scriptures the things concerning himself.
+  </blockquote>
+</details>
+
 Romans 15:4 teaches that the things written before were written for our learning.
 
+<details>
+  <summary>Read Romans 15:4</summary>
+
+  <blockquote>
+    For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
+  </blockquote>
+</details>
+
 Second Timothy 3:16–17 also explains that all Scripture is given by inspiration of God and is profitable for teaching, correction, and instruction in righteousness.
+
+<details>
+  <summary>Read Second Timothy 3:16–17</summary>
+
+  > **16** All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
+  
+  > **17** That the man of God may be perfect, throughly furnished unto all good works.
+</details>
 
 The New Testament does not make the Old Testament useless. Rather, it helps us understand the Scriptures in the light of Christ and God's unfolding redemptive purpose.
 
@@ -173,6 +231,14 @@ John 14:15 says:
 
 > If ye love me, keep my commandments.
 
+<details>
+  <summary>Read John 14:15</summary>
+
+  <blockquote>
+    If ye love me, keep my commandments.
+  </blockquote>
+</details>
+
 DO has not simply disappeared.
 
 What becomes clearer in the New Testament is the importance of living in Christ and abiding in His words.
@@ -180,6 +246,14 @@ What becomes clearer in the New Testament is the importance of living in Christ 
 John 15:5 says:
 
 > I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit...
+
+<details>
+  <summary>Read John 15:5</summary>
+
+  <blockquote>
+    I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.
+  </blockquote>
+</details>
 
 Here, abiding in Christ and bearing fruit are closely connected.
 
@@ -191,9 +265,35 @@ Why is redemption through Christ so important when considering the transition fr
 
 Romans 10:2–4 provides an important connection.
 
+<details>
+  <summary>Read Romans 10:2–4</summary>
+
+  > **2** For I bear them record that they have a zeal of God, but not according to knowledge.
+  
+  > **3** For they being ignorant of God’s righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.
+
+  > **4** For Christ is the end of the law for righteousness to every one that believeth.
+</details>
+
 Paul describes the Israelites as having a zeal of God, but not according to knowledge. They sought to establish their own righteousness rather than submitting themselves to the righteousness of God.
 
 Philippians 3:4–9 provides another example through Paul's own testimony.
+
+<details>
+  <summary>Read Philippians 3:4–9</summary>
+
+  > **4** Though I might also have confidence in the flesh. If any other man thinketh that he hath whereof he might trust in the flesh, I more:
+  
+  > **5** Circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, an Hebrew of the Hebrews; as touching the law, a Pharisee;
+
+  > **6** Concerning zeal, persecuting the church; touching the righteousness which is in the law, blameless.
+
+  > **7** But what things were gain to me, those I counted loss for Christ.
+
+  > **8** Yea doubtless, and I count all things but loss for the excellency of the knowledge of Christ Jesus my Lord: for whom I have suffered the loss of all things, and do count them but dung, that I may win Christ,
+
+  > **9** And be found in him, not having mine own righteousness, which is of the law, but that which is through the faith of Christ, the righteousness which is of God by faith:
+</details>
 
 Paul had an impressive religious background and many reasons to boast according to his former standing. Yet he came to regard those things as loss for the excellency of the knowledge of Christ.
 
@@ -202,6 +302,14 @@ This raises an important question:
 **Is religious zeal, impressive religious experience, or a record of good works enough?**
 
 Galatians 4:4–5 reminds us that those who were under the law also needed redemption through Christ.
+
+<details>
+  <summary>Read Galatians 4:4–5</summary>
+
+  > **4** But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,
+  
+  > **5** To redeem them that were under the law, that we might receive the adoption of sons.
+</details>
 
 Religious activity cannot replace the redemption accomplished by Christ.
 
@@ -217,6 +325,14 @@ John 15:7 is an important passage for understanding ABIDE:
 
 > If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
 
+<details>
+  <summary>Read John 15:7</summary>
+
+  <blockquote>
+    If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
+  </blockquote>
+</details>
+
 Notice the two expressions:
 
 - `ye abide in me`
@@ -230,15 +346,54 @@ Now consider 2 John 1:9:
 
 > Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
 
+<details>
+  <summary>Read 2 John 1:9</summary>
+
+  <blockquote>
+    Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
+  </blockquote>
+</details>
+
+
 This passage places great importance on abiding in the doctrine of Christ.
 
 Its context in 2 John 1:7–11 concerns deceivers who do not confess Jesus Christ as coming in the flesh.
+
+<details>
+  <summary>Read 2 John 1:7–11</summary>
+
+  > **7** For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.
+  
+  > **8** Look to yourselves, that we lose not those things which we have wrought, but that we receive a full reward.
+
+  > **9** Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
+
+  > **10** If there come any unto you, and bring not this doctrine, receive him not into your house, neither bid him God speed:
+
+  > **11** For he that biddeth him God speed is partaker of his evil deeds.
+</details>
 
 Therefore, this passage should be understood in its context rather than applied indiscriminately to every instance of spiritual immaturity or personal failure.
 
 Nevertheless, it provides a clear connection between abiding in Christ's doctrine and having the Father and the Son.
 
 John 15:7 and 2 John 1:9 together help us consider that ABIDE is not merely another religious activity.
+
+<details>
+  <summary>Read John 15:7</summary>
+
+  <blockquote>
+    If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
+  </blockquote>
+</details>
+
+<details>
+  <summary>Read 2 John 1:9</summary>
+
+  <blockquote>
+    Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
+  </blockquote>
+</details>
 
 We must consider not only what we do, but also in whom we abide and whose words remain in us.
 
@@ -248,9 +403,25 @@ In the Old Testament, God spoke through the prophets in different ways and at di
 
 Hebrews 1:1–2 explains that God spoke in time past through the prophets, but in these last days has spoken unto us by His Son.
 
+<details>
+  <summary>Read Hebrews 1:1–2</summary>
+
+  > **1** God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,
+  
+  > **2** Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
+</details>
+
 John 1:14 says:
 
 > And the Word was made flesh, and dwelt among us...
+
+<details>
+  <summary>Read John 1:14</summary>
+
+  <blockquote>
+    And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.
+  </blockquote>
+</details>
 
 The Word was made flesh.
 
@@ -282,6 +453,14 @@ Second Corinthians 5:7 says:
 
 > (For we walk by faith, not by sight:)
 
+<details>
+  <summary>Read Second Corinthians 5:7</summary>
+
+  <blockquote>
+    (For we walk by faith, not by sight:)
+  </blockquote>
+</details>
+
 This verse gives us another important perspective on WALK.
 
 Our walk through life is not to be governed merely by what we can see.
@@ -289,6 +468,14 @@ Our walk through life is not to be governed merely by what we can see.
 Now consider Hebrews 11:1:
 
 > Now faith is the substance of things hoped for, the evidence of things not seen.
+
+<details>
+  <summary>Read Hebrews 11:1</summary>
+
+  <blockquote>
+    Now faith is the substance of things hoped for, the evidence of things not seen.
+  </blockquote>
+</details>
 
 These two passages invite us to consider the relationship between faith and the unseen.
 
@@ -317,9 +504,25 @@ First John 5:1 says:
 
 > Whosoever believeth that Jesus is the Christ is born of God...
 
+<details>
+  <summary>Read First John 5:1</summary>
+
+  <blockquote>
+    Whosoever believeth that Jesus is the Christ is born of God: and every one that loveth him that begat loveth him also that is begotten of him.
+  </blockquote>
+</details>
+
 Verse 4 continues:
 
 > For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.
+
+<details>
+  <summary>Read First John 5:4</summary>
+
+  <blockquote>
+    For whatsoever is born of God overcometh the world: and this is the victory that overcometh the world, even our faith.
+  </blockquote>
+</details>
 
 The passage connects being born of God with overcoming the world, and identifies faith as the victory.
 
@@ -340,6 +543,16 @@ We should therefore consider what it means to belong to God and to abide in Chri
 The passages we have considered do not lead us to conclude that DO is unimportant.
 
 Ephesians 2:8–10 explains that salvation is by grace through faith, not of works. It also teaches that we are created in Christ Jesus unto good works.
+
+<details>
+  <summary>Read Ephesians 2:8–10</summary>
+
+  > **8** For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
+  
+  > **9** Not of works, lest any man should boast.
+
+  > **10** For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
+</details>
 
 Good works are not the price we pay for salvation. They are an important part of the life that follows God's grace.
 
