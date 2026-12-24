@@ -361,3 +361,7 @@ It is to understand who Jesus Christ is, what God has accomplished through Him, 
 **DO is important, but DO alone is not the whole of WALK.**
 
 To abide in Christ and in His words while living a life of faith and obedience: this is the meaning of WALK that we have been exploring.
+
+<hr style="border: 0; border-top: 1px solid var(--md-default-fg-color--lightest); margin: 2rem 0 1rem;">
+
+<p style="text-align: center; color: var(--md-default-fg-color--light); font-size: 0.9em; letter-spacing: 0.04em;">End of Study</p>
