@@ -38,7 +38,7 @@ Select a book and chapter to read the King James Version. The reader uses the or
   <h2 id="kjv-passage-heading"></h2>
   <div id="kjv-passage" aria-live="polite"></div>
   <h2 id="kjv-passage-heading-bottom" class="kjv-passage-heading-bottom"></h2>
-  <div class="kjv-chapter-navigation">
+  <div class="kjv-chapter-navigation kjv-chapter-navigation-bottom">
     <button id="kjv-previous" type="button" disabled>← Previous</button>
     <button id="kjv-next" type="button" disabled>Next →</button>
   </div>
