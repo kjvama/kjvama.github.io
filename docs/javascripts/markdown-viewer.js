@@ -57,7 +57,17 @@
   document.addEventListener("fullscreenchange",syncFullscreenButton);
   syncFullscreenButton();
   $("kjv-viewer-print").addEventListener("click",()=>window.print());
-  download.addEventListener("click",()=>{const blob=new Blob([markdown],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="kjv-markdown.md";a.click();URL.revokeObjectURL(url);});
+  download.addEventListener("click",()=>{
+    const now=new Date();
+    const stamp=now.getFullYear()+String(now.getMonth()+1).padStart(2,"0")+String(now.getDate()).padStart(2,"0")+"_"+String(now.getHours()).padStart(2,"0")+String(now.getMinutes()).padStart(2,"0");
+    const sourceName=fileName.textContent.trim();
+    const sourceBase=sourceName.replace(/\\.(md|markdown)$/i,"");
+    const downloadedBase=/_added_\\d{8}_\\d{4}$/i.test(sourceBase)
+      ?sourceBase.replace(/_added_\\d{8}_\\d{4}$/i,"_downloaded_"+stamp)
+      :sourceBase.replace(/_downloaded_\\d{8}_\\d{4}$/i,"")+"_downloaded_"+stamp;
+    const blob=new Blob([markdown],{type:"text/markdown;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download=downloadedBase+".md";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  });
   const stored=sessionStorage.getItem("kjvama-markdown-document");if(stored){sessionStorage.removeItem("kjvama-markdown-document");setDocument(stored,"Generated chapter document");}
   }
   if(typeof document$!=="undefined"&&document$&&typeof document$.subscribe==="function")document$.subscribe(initializeMarkdownViewer);else if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",initializeMarkdownViewer,{once:true});else initializeMarkdownViewer();
