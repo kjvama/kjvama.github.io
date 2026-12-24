@@ -598,3 +598,31 @@
     opacity: 1 !important;
   }
 }
+
+/* Closing-note paragraph marker uses the same verse-number/marker grid as Scripture. */
+.kjv-viewer-content p.kjv-closing-notes {
+  display: grid;
+  grid-template-columns: 1.55em .8em minmax(0, 1fr);
+  column-gap: .12em;
+  align-items: start;
+  margin: 1.65em 0 0;
+  padding: 0;
+  text-indent: 0;
+}
+.kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
+  grid-column: 1;
+  display: block;
+  width: auto;
+  margin: .28em 0 0;
+  color: var(--md-default-fg-color--light);
+  font-family: var(--md-text-font-family);
+  font-size: .9em;
+  font-weight: 700;
+  line-height: 1;
+  text-align: right;
+}
+.kjv-viewer-content p.kjv-closing-notes > .kjv-closing-notes-text {
+  grid-column: 3;
+  display: block;
+  min-width: 0;
+}
