@@ -671,3 +671,31 @@
   outline: 2px solid var(--md-accent-fg-color);
   outline-offset: 2px;
 }
+
+
+/* Mobile landscape: widen the Scripture page while preserving reader controls. */
+@media screen and (orientation: landscape) and (min-width: 480px) and (max-height: 600px) {
+  body:has(.kjv-markdown-viewer) .md-main__inner,
+  body:has(.kjv-markdown-viewer) .md-content__inner {
+    max-width: none;
+    width: 100%;
+  }
+  body:has(.kjv-markdown-viewer) .md-content__inner {
+    margin: 0;
+    padding-right: clamp(.65rem, 2vw, 1.25rem);
+    padding-left: clamp(.65rem, 2vw, 1.25rem);
+  }
+  .kjv-markdown-viewer {
+    width: 100%;
+    max-width: none;
+    margin-top: .65rem;
+    padding: .85rem;
+  }
+  .kjv-markdown-viewer .kjv-viewer-content {
+    width: 100%;
+    max-width: none;
+    margin: 1rem auto 1.5rem;
+    padding-right: clamp(.35rem, 1.5vw, 1rem);
+    padding-left: clamp(.35rem, 1.5vw, 1rem);
+  }
+}
