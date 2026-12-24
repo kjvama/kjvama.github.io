@@ -404,3 +404,88 @@
 .kjv-chapter-workspace #kjv-tool-chapter-heading .kjv-tool-chapter-label {
   color: var(--md-default-fg-color--light);
 }
+
+/* Markdown Viewer polish: keep the file picker compact and visually consistent. */
+.kjv-markdown-viewer .kjv-viewer-toolbar {
+  align-items: center;
+  gap: .55rem;
+}
+.kjv-markdown-viewer .kjv-viewer-open {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  gap: .65rem;
+  min-width: 0;
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  cursor: default;
+}
+.kjv-markdown-viewer .kjv-viewer-open button,
+.kjv-markdown-viewer .kjv-viewer-toolbar > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: .55rem .9rem;
+  border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
+  border-radius: .35rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: .9rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.kjv-markdown-viewer .kjv-viewer-open button:hover,
+.kjv-markdown-viewer .kjv-viewer-toolbar > button:hover:not(:disabled) {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--paper) 82%, var(--ink));
+}
+.kjv-markdown-viewer .kjv-viewer-toolbar button:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+.kjv-markdown-viewer .kjv-viewer-toolbar button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+.kjv-markdown-viewer #kjv-viewer-file-name {
+  display: inline-block;
+  max-width: min(18rem, 38vw);
+  overflow: hidden;
+  color: var(--ink);
+  font-size: .85rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kjv-markdown-viewer #kjv-viewer-status {
+  margin: 1rem 0 0;
+  color: var(--muted);
+}
+.kjv-markdown-viewer .kjv-viewer-content {
+  color: var(--ink);
+}
+.kjv-markdown-viewer .kjv-viewer-empty {
+  margin: 2rem 0;
+  padding: 3.5rem 1.25rem;
+  border: 1px dashed color-mix(in srgb, var(--ink) 28%, transparent);
+  border-radius: .45rem;
+  background: color-mix(in srgb, var(--paper) 94%, var(--ink));
+  color: var(--ink) !important;
+  font-family: var(--md-text-font-family);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+@media (max-width: 700px) {
+  .kjv-markdown-viewer .kjv-viewer-toolbar { align-items: stretch; }
+  .kjv-markdown-viewer .kjv-viewer-open { flex: 1 1 100%; }
+  .kjv-markdown-viewer #kjv-viewer-file-name { max-width: calc(100vw - 15rem); }
+  .kjv-markdown-viewer .kjv-viewer-toolbar > button { flex: 1 1 auto; }
+}
+
