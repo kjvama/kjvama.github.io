@@ -56,11 +56,13 @@
       const hadRejectedCharacters = original !== cleaned;
       if (hadRejectedCharacters) searchInput.value = cleaned;
 
-      // Keep the warning visible when rejected characters are entered,
-      // even if valid English text was already in the field. Hide it only
-      // after a subsequent valid English input event.
+      // Show a keyboard-language hint for Korean input and a character-rule
+      // hint for numbers or symbols. Korean takes priority if both are present.
       if (searchHint) {
         if (hadRejectedCharacters) {
+          searchHint.textContent = /[\\uAC00-\\uD7A3\\u1100-\\u11FF\\u3130-\\u318F]/.test(original)
+            ? "Switch your keyboard to ENG before typing."
+            : "Letters only. Numbers and symbols are ignored.";
           searchHint.hidden = false;
         } else if (!event.isComposing && /[A-Za-z]/.test(cleaned)) {
           searchHint.hidden = true;
