@@ -365,6 +365,15 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     expect(markerLayout.markerLeft).toBeGreaterThanOrEqual(markerLayout.numberRight);
     expect(markerLayout.textLeft).toBeGreaterThanOrEqual(markerLayout.markerRight);
 
+    const viewerFontSize = page.locator("#kjv-viewer-content");
+    const initialFontSize = await viewerFontSize.evaluate((element) => parseFloat(getComputedStyle(element).fontSize));
+    await page.locator("#kjv-viewer-font-up").click();
+    const largerFontSize = await viewerFontSize.evaluate((element) => parseFloat(getComputedStyle(element).fontSize));
+    expect(largerFontSize).toBeGreaterThan(initialFontSize);
+    await page.locator("#kjv-viewer-font-down").click();
+    const restoredFontSize = await viewerFontSize.evaluate((element) => parseFloat(getComputedStyle(element).fontSize));
+    expect(restoredFontSize).toBeCloseTo(initialFontSize, 1);
+
     await page.emulateMedia({ media: "print" });
     await expect(page.locator(".kjv-viewer-toolbar")).toBeHidden();
     await expect(page.locator("#kjv-viewer-status")).toBeHidden();
