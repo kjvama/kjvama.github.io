@@ -11,8 +11,8 @@ extra_css:
 
 extra_javascript:
   - javascripts/bible-reader.js
-  - javascripts/chapter-markdown-generator.js?v=20261224-19
-  - javascripts/markdown-viewer.js?v=20261224-20
+  - javascripts/chapter-markdown-generator.js?v=20261224-20
+  - javascripts/markdown-viewer.js?v=20261224-21
 
 theme:
   name: material
