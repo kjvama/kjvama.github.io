@@ -60,7 +60,7 @@
       // hint for numbers or symbols. Korean takes priority if both are present.
       if (searchHint) {
         if (hadRejectedCharacters) {
-          searchHint.textContent = /[\\uAC00-\\uD7A3\\u1100-\\u11FF\\u3130-\\u318F]/.test(original)
+          searchHint.textContent = /[\uAC00-\uD7A3\u1100-\u11FF\u3130-\u318F]/.test(original)
             ? "Switch your keyboard to ENG before typing."
             : "Letters only. Numbers and symbols are ignored.";
           searchHint.hidden = false;
