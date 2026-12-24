@@ -2,7 +2,7 @@
 
 > **DRAFT — WORK IN PROGRESS**
 >
-> This Bible study is published as a working draft. Scripture references, quotations, cross-references, and explanations will be reviewed and linked to the King James Bible before the final version is published.
+> This Bible study is published as a working draft for review. Scripture references, quotations, cross-references, and explanations will be checked against the King James Bible, and verse-level links will be added before the final version is published.
 
 **WALK is not simply DO. It is DO with ABIDE.**
 
