@@ -72,6 +72,14 @@ A similar expression appears in 1 John 5:19:
 
 > And we know that we are of God, and the whole world lieth in wickedness.
 
+<details>
+  <summary>Read 1 John 5:19</summary>
+
+  <blockquote>
+    And we know that we are of God, and the whole world lieth in wickedness.
+  </blockquote>
+</details>
+
 The expression `we are of God` is particularly meaningful.
 
 Our identity as Christians is not simply a collection of religious activities. It is also a matter of belonging to God.
