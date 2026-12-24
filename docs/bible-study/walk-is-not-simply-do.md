@@ -96,6 +96,16 @@ Galatians 4:4–5 explains why God sent His Son:
 >
 > To redeem them that were under the law, that we might receive the adoption of sons.
 
+<details>
+  <summary>Read Galatians 4:4–5</summary>
+
+  <blockquote>
+    But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,
+    
+    To redeem them that were under the law, that we might receive the adoption of sons.
+  </blockquote>
+</details>
+
 The passage presents an important sequence:
 
 1. God sent forth His Son.
