@@ -28,7 +28,7 @@
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
   </section>
 
-  <p class="kjv-reader-generator-link"><a id="kjv-open-generator" href="/bible-reading/chapter-markdown-generator/">Create a Markdown copy of this chapter</a></p>
+  <p class="kjv-reader-generator-link"><a id="kjv-open-generator" href="/bible-reading/bible-reading-history-builder/">Create a Markdown copy of this chapter</a></p>
 
   <div id="kjv-reader-controls" class="kjv-reader-controls">
     <div class="kjv-reader-field">
