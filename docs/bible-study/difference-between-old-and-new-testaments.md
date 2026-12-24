@@ -20,7 +20,7 @@ These are not isolated topics. Each question can lead to another passage, anothe
 
 ## First Study: WALK Is Not Simply DO
 
-[WALK Is Not Simply DO (Draft)](walk-is-not-simply-do.md)
+[WALK Is Not Simply DO](walk-is-not-simply-do.md)
 
 This first study considers the relationship between doing what is right and abiding in Christ. Its central thought is:
 
@@ -29,8 +29,6 @@ This first study considers the relationship between doing what is right and abid
 This is an explanatory way of describing Christian life, not a formula for earning salvation. Obedience matters, but obedience does not purchase redemption or make someone a child of God. Redemption and adoption are through Jesus Christ; the life that follows is a life of faith, obedience, and abiding in Him.
 
 The study also considers how the New Testament's emphasis on Christ should be understood without dismissing the Old Testament or imagining that faith and fellowship with God were absent from it.
-
-> **Draft notice:** The linked study is a working draft. Its Scripture quotations and references will be checked against the King James Bible, verse-level links will be added, and its explanations will receive further review before final publication.
 
 ## An Ongoing Study
 
