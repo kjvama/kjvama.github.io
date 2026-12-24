@@ -7,8 +7,8 @@
   function inline(s){return escape(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>").replace(/\*(.+?)\*/g,"<em>$1</em>").replace(/\`(.+?)\`/g,"<code>$1</code>");}
   function render(){
     const lines=markdown.replace(/\r/g,"").split("\n");
-    let html="",paragraphOpen=false,paragraphText=[];
-    const flushText=()=>{if(paragraphText.length){html+="<p>"+inline(paragraphText.join(" "))+"</p>";paragraphText=[];}};
+    let html="",paragraphOpen=false,paragraphText=[],hasVerseContent=false;
+    const flushText=()=>{if(paragraphText.length){html+=hasVerseContent?"<p class=\"kjv-closing-notes\">"+inline(paragraphText.join(" "))+"</p>":"<p>"+inline(paragraphText.join(" "))+"</p>";paragraphText=[];}};
     const closeVerseParagraph=()=>{if(paragraphOpen){html+="</p>";paragraphOpen=false;}};
     for(const line of lines){
       if(!line.trim()){flushText();closeVerseParagraph();continue;}
@@ -20,6 +20,7 @@
         flushText();
         if(item[1])closeVerseParagraph();
         if(!paragraphOpen){html+="<p class='kjv-paragraph'>";paragraphOpen=true;}
+        hasVerseContent=true;
         html+="<span class='kjv-verse'><span class='kjv-verse-number' aria-label='Verse "+Number(item[2])+"'>"+Number(item[2])+"</span><span class='kjv-pilcrow'"+(item[1]?" aria-label='Paragraph marker'":" aria-hidden='true'")+">"+(item[1]?"¶":"")+"</span><span class='kjv-verse-text'>"+inline(item[3])+"</span></span>";
         continue;
       }
