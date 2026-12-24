@@ -42,26 +42,28 @@
   const searchButton = root.querySelector("#kjv-search-button");
   const searchStatus = root.querySelector("#kjv-search-status");
   const searchResults = root.querySelector("#kjv-search-results");
-  let searchInputComposing = false;
+  const searchHint = root.querySelector("#kjv-search-hint");
   const keepEnglishSearchCharacters = (value) => value.replace(/[^A-Za-z\s]/g, "").replace(/\s+/g, " ");
   if (searchInput) {
     searchInput.lang = "en";
     searchInput.setAttribute("inputmode", "latin");
     searchInput.setAttribute("autocapitalize", "none");
     searchInput.setAttribute("spellcheck", "false");
-    searchInput.addEventListener("compositionstart", () => { searchInputComposing = true; });
-    searchInput.addEventListener("compositionend", () => {
-      searchInputComposing = false;
-      const cleaned = keepEnglishSearchCharacters(searchInput.value);
-      if (searchInput.value !== cleaned) searchInput.value = cleaned;
-    });
-    searchInput.addEventListener("input", () => {
-      // Let the IME finish composing. The final committed value is filtered
-      // by compositionend; ordinary English input is filtered immediately.
-      if (searchInputComposing) return;
-      const cleaned = keepEnglishSearchCharacters(searchInput.value);
-      if (searchInput.value !== cleaned) searchInput.value = cleaned;
-    });
+
+    const filterSearchInput = () => {
+      const original = searchInput.value;
+      const cleaned = keepEnglishSearchCharacters(original);
+      const hadRejectedCharacters = original !== cleaned;
+      if (original !== cleaned) searchInput.value = cleaned;
+
+      // Base the hint on the actual accepted input, not the keyboard mode.
+      if (searchHint) searchHint.hidden = !hadRejectedCharacters || /[A-Za-z]/.test(cleaned);
+    };
+
+    // Filter every input event, including IME composition updates, so
+    // non-English characters never remain visible in the search field.
+    searchInput.addEventListener("input", filterSearchInput);
+    searchInput.addEventListener("compositionend", filterSearchInput);
   }
   const cache = new Map();
   let groups = [];
