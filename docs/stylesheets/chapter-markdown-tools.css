@@ -386,11 +386,6 @@
   text-indent: 0;
 }
 
-/* Closing notes follow the final verse and align with the verse text column. */
-.kjv-viewer-content p.kjv-closing-notes {
-  margin: 1.65em 0 0 2.59em;
-  text-indent: 0;
-}
 .kjv-viewer-content .kjv-verse {
   position: relative;
   display: grid;
@@ -599,81 +594,27 @@
   }
 }
 
-/* Closing-note paragraph marker uses the same verse-number/marker grid as Scripture. */
+/* Closing notes: marker aligns with the verse-number column; text aligns
+   with the verse text column. Absolute positioning keeps the marker out of
+   the text flow and avoids grid/flex track collapse. */
 .kjv-viewer-content p.kjv-closing-notes {
-  display: grid;
-  grid-template-columns: 1.55em .8em minmax(0, 1fr);
-  column-gap: .12em;
-  align-items: start;
-  margin: 1.65em 0 0;
-  padding: 0;
-  text-indent: 0;
-}
-.kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
-  grid-column: 1;
-  display: block;
-  width: auto;
-  margin: .28em 0 0;
-  color: var(--md-default-fg-color--light);
-  font-family: var(--md-text-font-family);
-  font-size: .9em;
-  font-weight: 700;
-  line-height: 1;
-  text-align: right;
-}
-.kjv-viewer-content p.kjv-closing-notes > .kjv-closing-notes-text {
-  grid-column: 3;
-  display: block;
-  min-width: 0;
-}
-
-/* Closing notes use a fixed marker gutter and a flexible text column.
-   Flex avoids the narrow/stacked text column seen in the previous grid layout. */
-.kjv-viewer-content p.kjv-closing-notes {
-  display: flex !important;
-  align-items: flex-start;
-  gap: .12em;
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  margin: 1.65em 0 0 !important;
-}
-.kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
-  flex: 0 0 1.55em;
-  width: 1.55em;
-  margin: .28em 0 0;
-  font-family: var(--md-text-font-family);
-  font-size: .9em;
-  font-weight: 700;
-  line-height: 1;
-  text-align: right;
-}
-.kjv-viewer-content p.kjv-closing-notes > .kjv-closing-notes-text {
-  display: block;
-  flex: 1 1 auto;
-  min-width: 0;
-  overflow-wrap: normal;
-  word-break: normal;
-}
-
-/* Final Closing notes alignment: marker occupies the verse-number column;
-   its glyph matches the paragraph mark used beside verse 5 exactly. */
-.kjv-viewer-content p.kjv-closing-notes {
-  display: grid !important;
-  grid-template-columns: 1.55em .8em minmax(0, 1fr) !important;
-  column-gap: .12em !important;
-  align-items: start !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 1.65em 0 0 !important;
-  padding: 0 !important;
-}
-.kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
-  grid-column: 1 !important;
+  position: relative !important;
   display: block !important;
-  position: static !important;
+  box-sizing: border-box !important;
   width: auto !important;
-  margin: .28em 0 0 !important;
+  max-width: none !important;
+  margin: 1.65em 0 0 !important;
+  padding: 0 0 0 calc(1.55em + .8em + .12em) !important;
+  text-indent: 0 !important;
+}
+.kjv-viewer-content p.kjv-closing-notes > .kjv-pilcrow {
+  position: absolute !important;
+  left: 0 !important;
+  top: .28em !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  width: 1.55em !important;
+  margin: 0 !important;
   padding: 0 !important;
   color: var(--md-default-fg-color--light) !important;
   font-family: Georgia, 'Times New Roman', serif !important;
@@ -683,10 +624,11 @@
   text-align: right !important;
 }
 .kjv-viewer-content p.kjv-closing-notes > .kjv-closing-notes-text {
-  grid-column: 3 !important;
   display: block !important;
-  min-width: 0 !important;
   width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
   font: inherit !important;
   overflow-wrap: normal !important;
   word-break: normal !important;
