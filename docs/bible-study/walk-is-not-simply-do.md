@@ -112,10 +112,6 @@ So walking as children of light is not merely claiming to belong to the light. I
 
 Notice the sequence in Paul's teaching: believers are now light in the Lord; therefore, they are to walk as children of light, with conduct that bears the fruit described in these verses.
 
-Notice the order of Paul's words. He first reminds believers that they are now light in the Lord. Then he tells them to walk as children of light.
-
-He does not tell them to walk in order to become light. Their walk is to reflect the identity they have already received in the Lord. Belonging comes before the manner of life that should follow from it.
-
 This leads to another question:
 
 **What does it mean to belong to God?**
