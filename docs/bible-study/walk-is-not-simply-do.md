@@ -80,6 +80,20 @@ The expression `we are of God` is particularly meaningful.
 
 Our identity as Christians is not simply a collection of religious activities. It is also a matter of belonging to God.
 
+Ephesians 5:8 makes this relationship between identity and conduct especially clear:
+
+> For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:
+
+<details markdown="1">
+  <summary>Read Ephesians 5:8</summary>
+
+  > For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:
+</details>
+
+Notice the order of Paul's words. He first reminds believers that they are now light in the Lord. Then he tells them to walk as children of light.
+
+He does not tell them to walk in order to become light. Their walk is to reflect the identity they have already received in the Lord. Belonging comes before the manner of life that should follow from it.
+
 This leads to another question:
 
 **What does it mean to belong to God?**
