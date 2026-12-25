@@ -90,6 +90,28 @@ Ephesians 5:8 makes this relationship between identity and conduct especially cl
   > For ye were sometimes darkness, but now are ye light in the Lord: walk as children of light:
 </details>
 
+Verses 9–11 then help answer a practical question: **What does it actually mean to walk as children of light?**
+
+<details markdown="1">
+  <summary>Read Ephesians 5:9–11</summary>
+
+  > **9** (For the fruit of the Spirit is in all goodness and righteousness and truth;)
+  >
+  > **10** Proving what is acceptable unto the Lord.
+  >
+  > **11** And have no fellowship with the unfruitful works of darkness, but rather reprove them.
+</details>
+
+Paul does not leave the instruction to walk as children of light as a vague idea. He describes the fruit associated with this walk:
+
+- **Goodness, righteousness, and truth** are to be evident in the lives of God's children.
+- **Proving what is acceptable unto the Lord** means discerning and examining what pleases the Lord, rather than simply following personal preference.
+- **Having no fellowship with the unfruitful works of darkness** means refusing to participate in them; verse 11 also calls believers to reprove those works.
+
+So walking as children of light is not merely claiming to belong to the light. It is living in a way that reflects that identity, discerning what pleases the Lord, and separating from the works of darkness.
+
+Notice the sequence in Paul's teaching: believers are now light in the Lord; therefore, they are to walk as children of light, with conduct that bears the fruit described in these verses.
+
 Notice the order of Paul's words. He first reminds believers that they are now light in the Lord. Then he tells them to walk as children of light.
 
 He does not tell them to walk in order to become light. Their walk is to reflect the identity they have already received in the Lord. Belonging comes before the manner of life that should follow from it.
