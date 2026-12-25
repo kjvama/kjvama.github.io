@@ -177,7 +177,7 @@ Jesus identifies Himself as the door.
 
 Ephesians 2:12–18 further develops the relationship between Israel, the Gentiles, and Christ.
 
-<details markdown="1">
+<details markdown="1" open>
   <summary>Read Ephesians 2:12–18</summary>
 
   > **12** That at that time ye were without Christ, being aliens from the commonwealth of Israel, and strangers from the covenants of promise, having no hope, and without God in the world:
