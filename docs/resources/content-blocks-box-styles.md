@@ -8,24 +8,24 @@ Use each box for its intended purpose. Do not choose a style only for decoration
 
 Use this box for optional supporting information that readers may open when they need it. It starts closed and can be opened and closed.
 
-??? info "For developers and IT"
+??? info "Additional details"
 
-    The Technical Manual explains how to install, configure, and extend this feature.
+    This section contains extra information that may be useful when reviewing the topic.
 
-    - Admin (module reference)
-    - Admin Dashboard (module reference)
-    - Contents (module reference)
+    - First item
+    - Second item
+    - Third item
 
 **Markdown**
 
 ```markdown
-??? info "For developers and IT"
+??? info "Additional details"
 
-    The Technical Manual explains how to install, configure, and extend this feature.
+    This section contains extra information that may be useful when reviewing the topic.
 
-    - Admin (module reference)
-    - Admin Dashboard (module reference)
-    - Contents (module reference)
+    - First item
+    - Second item
+    - Third item
 ```
 
 To show the box open initially while still allowing readers to close it, add `+` after the three question marks:
@@ -40,41 +40,41 @@ To show the box open initially while still allowing readers to close it, add `+`
 
 Use a warning box for required actions, important restrictions, or conditions that must be addressed. It is always visible.
 
-!!! warning "Required by your site"
+!!! warning "Important notice"
 
-    If the site requires two-factor authentication, you must enable a method before proceeding.
+    Please review this information before continuing.
 
 **Markdown**
 
 ```markdown
-!!! warning "Required by your site"
+!!! warning "Important notice"
 
-    If the site requires two-factor authentication, you must enable a method before proceeding.
+    Please review this information before continuing.
 ```
 
 ## 3. Information Box
 
 Use an information box for technical guidance, implementation notes, or supporting references. It is always visible.
 
-!!! info "For developers and IT"
+!!! info "Additional details"
 
-    The Technical Manual explains how to install, configure, and extend what this page describes:
+    The following items provide additional information about this topic:
 
-    - Admin (module reference)
-    - Admin Dashboard (module reference)
-    - Contents (module reference)
+    - First item
+    - Second item
+    - Third item
     - Orchard Core Theming explained (module reference)
 
 **Markdown**
 
 ```markdown
-!!! info "For developers and IT"
+!!! info "Additional details"
 
-    The Technical Manual explains how to install, configure, and extend what this page describes:
+    The following items provide additional information about this topic:
 
-    - Admin (module reference)
-    - Admin Dashboard (module reference)
-    - Contents (module reference)
+    - First item
+    - Second item
+    - Third item
     - Orchard Core Theming explained (module reference)
 ```
 
@@ -82,16 +82,16 @@ Use an information box for technical guidance, implementation notes, or supporti
 
 Use a note box for helpful context, role-dependent behavior, or reminders that readers should notice without treating them as warnings. It is always visible.
 
-!!! tip "Your screens may look different"
+!!! tip "Helpful note"
 
-    You see only the menus, buttons, and lists that your role allows, and only for the features that are turned on. If something on this page is missing for you, see Roles and permissions.
+    You can refer to this note whenever you need a brief reminder or an additional explanation.
 
 **Markdown**
 
 ```markdown
-!!! tip "Your screens may look different"
+!!! tip "Helpful note"
 
-    You see only the menus, buttons, and lists that your role allows, and only for the features that are turned on. If something on this page is missing for you, see Roles and permissions.
+    You can refer to this note whenever you need a brief reminder or an additional explanation.
 ```
 
 ## Scripture & Audio: A Pinned Note-Style Variant
