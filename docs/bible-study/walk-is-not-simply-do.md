@@ -28,6 +28,14 @@ The central theme of this study is the relationship between DO, ABIDE, and WALK.
 
 ## 1. WALK Is More Than DO
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 1: WALK Is More Than DO">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/01-walk-is-more-than-do.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 DO is important. Scripture repeatedly teaches believers to obey God, do good works, and live according to His commandments.
 
 However, doing religious activities alone does not fully describe the Christian walk.
@@ -121,7 +129,7 @@ This leads to another question:
 Galatians 4:4–5 explains why God sent His Son:
 
 > But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,
->
+
 > To redeem them that were under the law, that we might receive the adoption of sons.
 
 <details markdown="1">
@@ -238,7 +246,7 @@ Second Timothy 3:16–17 also explains that all Scripture is given by inspiratio
   <summary>Read Second Timothy 3:16–17</summary>
 
   > **16** All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness:
-  
+
   > **17** That the man of God may be perfect, throughly furnished unto all good works.
 </details>
 
@@ -286,7 +294,7 @@ Romans 10:2–4 provides an important connection.
   <summary>Read Romans 10:2–4</summary>
 
   > **2** For I bear them record that they have a zeal of God, but not according to knowledge.
-  
+
   > **3** For they being ignorant of God's righteousness, and going about to establish their own righteousness, have not submitted themselves unto the righteousness of God.
 
   > **4** For Christ is the end of the law for righteousness to every one that believeth.
@@ -300,7 +308,7 @@ Philippians 3:4–9 provides another example through Paul's own testimony.
   <summary>Read Philippians 3:4–9</summary>
 
   > **4** Though I might also have confidence in the flesh. If any other man thinketh that he hath whereof he might trust in the flesh, I more:
-  
+
   > **5** Circumcised the eighth day, of the stock of Israel, of the tribe of Benjamin, an Hebrew of the Hebrews; as touching the law, a Pharisee;
 
   > **6** Concerning zeal, persecuting the church; touching the righteousness which is in the law, blameless.
@@ -324,7 +332,7 @@ Galatians 4:4–5 reminds us that those who were under the law also needed redem
   <summary>Read Galatians 4:4–5</summary>
 
   > **4** But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,
-  
+
   > **5** To redeem them that were under the law, that we might receive the adoption of sons.
 </details>
 
@@ -376,7 +384,7 @@ Its context in Second John 1:7–11 concerns deceivers who do not confess Jesus 
   <summary>Read Second John 1:7–11</summary>
 
   > **7** For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.
-  
+
   > **8** Look to yourselves, that we lose not those things which we have wrought, but that we receive a full reward.
 
   > **9** Whosoever transgresseth, and abideth not in the doctrine of Christ, hath not God. He that abideth in the doctrine of Christ, he hath both the Father and the Son.
@@ -416,7 +424,7 @@ Hebrews 1:1–2 explains that God spoke in time past through the prophets, but i
   <summary>Read Hebrews 1:1–2</summary>
 
   > **1** God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,
-  
+
   > **2** Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;
 </details>
 
@@ -531,7 +539,7 @@ When we continue through verses 19–20, the theme of belonging becomes clear ag
   <summary>Read First John 5:19–20</summary>
 
   > **19** And we know that we are of God, and the whole world lieth in wickedness.
-  
+
   > **20** And we know that the Son of God is come, and hath given us an understanding, that we may know him that is true, and we are in him that is true, even in his Son Jesus Christ. This is the true God, and eternal life.
 </details>
 
@@ -555,7 +563,7 @@ Ephesians 2:8–10 explains that salvation is by grace through faith, not of wor
   <summary>Read Ephesians 2:8–10</summary>
 
   > **8** For by grace are ye saved through faith; and that not of yourselves: it is the gift of God:
-  
+
   > **9** Not of works, lest any man should boast.
 
   > **10** For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.
