@@ -10,6 +10,7 @@ extra_css:
   - stylesheets/chapter-audio-reading.css?v=20261227-01
   - stylesheets/chapter-markdown-tools.css?v=20261224-33
   - stylesheets/content-boxes.css?v=20261227-01
+  - stylesheets/scripture-audio-library.css?v=20261227-01
 
 extra_javascript:
   - javascripts/bible-reader.js
@@ -18,6 +19,7 @@ extra_javascript:
   - javascripts/markdown-viewer.js?v=20261224-29
   - javascripts/mobile-navigation.js?v=20261225-04
   - javascripts/content-boxes.js?v=20261227-01
+  - javascripts/scripture-audio-library.js?v=20261227-01
 
 theme:
   name: material
