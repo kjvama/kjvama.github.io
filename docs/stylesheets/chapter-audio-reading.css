@@ -32,14 +32,33 @@
  body:has(#kjv-chapter-audio) .md-content__inner { margin:0; padding-right:1rem; padding-left:1rem; }
 }
 
-/* Add scroll room after the footer without extending the footer background. */
-body:has(#kjv-chapter-audio)::after {
-  content: "";
-  display: block;
-  height: 2rem;
+/* Keep the complete MkDocs footer visible above the fixed audio player. */
+body:has(#kjv-chapter-audio) .md-footer-meta__inner {
+  padding-bottom: 6rem;
 }
 @media (max-width: 760px) {
-  body:has(#kjv-chapter-audio)::after {
-    height: 2rem;
+  body:has(#kjv-chapter-audio) .md-footer-meta__inner {
+    padding-bottom: 6rem;
   }
+}
+
+/* Explicitly separate each verse number from its Scripture text. */
+#kjv-chapter-audio #kjv-chapter-audio-passage .chapter-audio-verse {
+  display: flex !important;
+  align-items: baseline !important;
+  width: 100% !important;
+}
+#kjv-chapter-audio #kjv-chapter-audio-passage .chapter-audio-verse-number {
+  display: block !important;
+  flex: 0 0 1.5em !important;
+  min-width: 1.5em !important;
+  margin: 0 1.1em 0 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+  white-space: nowrap !important;
+}
+#kjv-chapter-audio #kjv-chapter-audio-passage .chapter-audio-verse-text {
+  display: block !important;
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
 }
