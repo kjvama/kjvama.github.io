@@ -173,7 +173,7 @@ The `data-pinned="true"` attribute identifies a Scripture Block that must remain
 | Note | Helpful context and reminders | No |
 | Pinned Scripture variant | A complete KJV passage with matching audio | No |
 
-The Scripture Block is not a fifth color style. It is a pinned, audio-capable variation of the Note box.
+The Scripture Block is not a separate color style. It is a pinned, audio-capable variation of the Note box.
 
 ## Authoring Rules
 
