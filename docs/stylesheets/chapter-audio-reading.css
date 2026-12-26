@@ -9,7 +9,7 @@
 #kjv-chapter-audio .chapter-audio-nav { display:flex; gap:.4rem; }
 #kjv-chapter-audio .chapter-audio-nav button { cursor:pointer; white-space:nowrap; }
 #kjv-chapter-audio .chapter-audio-nav button:disabled { opacity:.4; cursor:not-allowed; }
-#chapter-audio-heading { margin:2rem 0 1.2rem; text-align:center; font-family:Georgia,serif; font-weight:400; }
+#chapter-audio-heading { margin:2rem 0 1.2rem; text-align:center; font-family:Arial,Helvetica,sans-serif; font-size:2rem; font-weight:400; font-variant-numeric:lining-nums; font-feature-settings:"lnum" 1; line-height:1.25; }
 #chapter-audio-passage {
   --chapter-audio-reader-font-size: 1.45rem;
   max-width: 52rem;
