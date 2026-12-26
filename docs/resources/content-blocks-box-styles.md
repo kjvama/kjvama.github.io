@@ -100,7 +100,7 @@ Use an Example Box to show a practical illustration, sample output, or a step-by
 
 !!! example "See it in practice"
 
-    [Build a blog](#) walks through this step by step.
+    [Build a blog](https://example.com/build-a-blog) walks through this step by step.
 
 **Markdown**
 
