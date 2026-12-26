@@ -16,6 +16,7 @@
   const player = $("#kjv-chapter-audio-player");
   const audio = $("#chapter-audio-element");
   const audioStatus = $("#chapter-audio-status-text");
+  const bottomHeading = $("#chapter-audio-bottom-heading");
   const previous = $("#chapter-audio-previous");
   const next = $("#chapter-audio-next");
   let currentBook = null;
@@ -93,7 +94,7 @@
     if (chapterNumber === book.chapters.length && book.closingNote) {
       const note = document.createElement("p");
       note.className = "chapter-audio-closing-note";
-      const noteMatch = book.closingNote.match(/^\\s*(¶)?\\s*(.*)$/s);
+      const noteMatch = book.closingNote.match(/^\s*(¶)?\s*(.*)$/s);
       const marker = document.createElement("span");
       marker.className = "chapter-audio-closing-note-marker";
       if (noteMatch && noteMatch[1]) {
@@ -110,6 +111,7 @@
     }
 
     heading.textContent = book.bookName + " " + chapterNumber;
+    if (bottomHeading) bottomHeading.textContent = heading.textContent;
     bookSelect.value = String(book.bookNo);
     chapterSelect.replaceChildren();
     book.chapters.forEach(item => chapterSelect.add(new Option("Chapter " + item.chapterNo, String(item.chapterNo))));
