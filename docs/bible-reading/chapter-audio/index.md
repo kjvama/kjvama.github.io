@@ -17,10 +17,18 @@ Read a complete chapter from the King James Bible while listening to its audio r
       <button id="chapter-audio-next" type="button" disabled>Next →</button>
     </div>
   </div>
+  <section class="chapter-audio-library" aria-labelledby="chapter-audio-library-heading">
+    <h2 id="chapter-audio-library-heading">Available Audio Recordings</h2>
+    <nav id="chapter-audio-library" aria-label="Available chapter recordings">
+      <a href="?book=genesis&amp;chapter=1" data-book="1" data-chapter="1">Genesis 1</a>
+      <a href="?book=malachi&amp;chapter=4" data-book="39" data-chapter="4">Malachi 4</a>
+      <a href="?book=ephesians&amp;chapter=2" data-book="49" data-chapter="2">Ephesians 2</a>
+    </nav>
+  </section>
   <p id="chapter-audio-status" role="status" aria-live="polite">Loading Scripture…</p>
-  <h2 id="chapter-audio-heading">Ephesians 2</h2>
+  <h2 id="chapter-audio-heading">Genesis 1</h2>
   <div id="chapter-audio-passage" aria-live="polite"></div>
-  <h2 id="chapter-audio-bottom-heading">Ephesians 2</h2>
+  <h2 id="chapter-audio-bottom-heading">Genesis 1</h2>
   <div id="kjv-chapter-audio-player" data-audio-state="loading">
     <div class="chapter-audio-player-label">
       <strong>Chapter Audio</strong>
