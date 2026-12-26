@@ -7,7 +7,7 @@
       button.addEventListener("click", async () => {
         const targetId = button.dataset.copyTarget;
         const code = targetId && document.querySelector("#" + CSS.escape(targetId));
-        const status = button.parentElement.querySelector(".scripture-audio-copy-status");
+        const status = document.querySelector(".scripture-audio-copy-status");
         if (!code) {
           if (status) status.textContent = "The Scripture block could not be found.";
           return;
