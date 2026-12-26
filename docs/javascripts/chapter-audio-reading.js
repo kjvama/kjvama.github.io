@@ -60,21 +60,21 @@
     chapter.verses.forEach(verse => {
       if (!paragraph || verse.paragraphStart) {
         paragraph = document.createElement("p");
-        paragraph.className = "chapter-audio-paragraph";
+        paragraph.className = "kjv-paragraph";
         passage.append(paragraph);
       }
 
       const verseLine = document.createElement("span");
-      verseLine.className = "chapter-audio-verse";
+      verseLine.className = "kjv-verse";
 
       const number = document.createElement("span");
-      number.className = "chapter-audio-verse-number";
+      number.className = "kjv-verse-number";
       number.textContent = String(verse.verseNo);
       number.setAttribute("aria-label", "Verse " + verse.verseNo);
       verseLine.append(number);
 
       const marker = document.createElement("span");
-      marker.className = "chapter-audio-pilcrow";
+      marker.className = "kjv-pilcrow";
       if (verse.isItPilcrow) {
         marker.setAttribute("aria-label", "Paragraph marker");
         marker.textContent = "¶";
@@ -84,7 +84,7 @@
       verseLine.append(marker);
 
       const verseText = document.createElement("span");
-      verseText.className = "chapter-audio-verse-text";
+      verseText.className = "kjv-verse-text";
       appendVerseText(verseText, verse.textContent);
       verseLine.append(verseText);
       paragraph.append(verseLine);
