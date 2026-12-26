@@ -1,5 +1,6 @@
 (() => {
   "use strict";
+  function initializeChapterAudioPage() {
   const root = document.getElementById("kjv-chapter-audio");
   if (!root || root.dataset.initialized === "true") return;
   root.dataset.initialized = "true";
@@ -12,7 +13,7 @@
   const passage = $("#chapter-audio-passage");
   const heading = $("#chapter-audio-heading");
   const status = $("#chapter-audio-status");
-  const player = $("#chapter-audio-player");
+  const player = $("#kjv-chapter-audio-player");
   const audio = $("#chapter-audio-element");
   const audioStatus = $("#chapter-audio-status-text");
   const previous = $("#chapter-audio-previous");
@@ -167,4 +168,13 @@
   const initialSlug = (initialUrl.searchParams.get("book") || "ephesians").toLowerCase();
   const initialIndex = books.indexOf(initialSlug);
   showChapter(initialIndex < 0 ? 49 : initialIndex + 1, Number(initialUrl.searchParams.get("chapter")) || 2, false);
+  }
+
+  if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
+    document$.subscribe(initializeChapterAudioPage);
+  } else if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initializeChapterAudioPage, { once: true });
+  } else {
+    initializeChapterAudioPage();
+  }
 })();
