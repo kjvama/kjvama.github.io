@@ -20,11 +20,6 @@
   const previous = $("#chapter-audio-previous");
   const next = $("#chapter-audio-next");
   const audioLibrary = $("#chapter-audio-library");
-  const availableRecordings = [
-    { slug: "genesis", bookNo: 1, chapter: 1, label: "Genesis 1" },
-    { slug: "malachi", bookNo: 39, chapter: 4, label: "Malachi 4" },
-    { slug: "ephesians", bookNo: 49, chapter: 2, label: "Ephesians 2" }
-  ];
   let currentBook = null;
   let currentChapter = 1;
   let requestVersion = 0;
@@ -116,7 +111,7 @@
       passage.append(note);
     }
 
-    heading.textContent = book.bookName + " " + chapterNumber;
+    heading.textContent = book.bookName + " ch." + chapterNumber;
     if (bottomHeading) bottomHeading.textContent = heading.textContent;
     bookSelect.value = String(book.bookNo);
     chapterSelect.replaceChildren();
@@ -139,8 +134,15 @@
     if (!audioLibrary) return;
     audioLibrary.querySelectorAll("a[data-book][data-chapter]").forEach(link => {
       const selected = Number(link.dataset.book) === bookNumber && Number(link.dataset.chapter) === chapterNumber;
-      if (selected) link.setAttribute("aria-current", "page");
-      else link.removeAttribute("aria-current");
+      if (selected) {
+        link.setAttribute("aria-current", "page");
+        link.setAttribute("aria-disabled", "true");
+        link.setAttribute("tabindex", "-1");
+      } else {
+        link.removeAttribute("aria-current");
+        link.removeAttribute("aria-disabled");
+        link.removeAttribute("tabindex");
+      }
     });
   }
 
@@ -156,7 +158,7 @@
   }
 
   audio.addEventListener("loadedmetadata", () => {
-    audioStatus.textContent = currentBook ? currentBook.bookName + " Chapter " + currentChapter : "Audio ready";
+    audioStatus.textContent = currentBook ? currentBook.bookName + " ch." + currentChapter : "Audio ready";
     player.dataset.audioState = "ready";
   });
   audio.addEventListener("error", () => {
@@ -202,6 +204,7 @@
     audioLibrary.querySelectorAll("a[data-book][data-chapter]").forEach(link => {
       link.addEventListener("click", event => {
         event.preventDefault();
+        if (link.getAttribute("aria-disabled") === "true") return;
         showChapter(Number(link.dataset.book), Number(link.dataset.chapter), true);
       });
     });
