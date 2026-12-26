@@ -19,6 +19,12 @@
   const bottomHeading = $("#chapter-audio-bottom-heading");
   const previous = $("#chapter-audio-previous");
   const next = $("#chapter-audio-next");
+  const audioLibrary = $("#chapter-audio-library");
+  const availableRecordings = [
+    { slug: "genesis", bookNo: 1, chapter: 1, label: "Genesis 1" },
+    { slug: "malachi", bookNo: 39, chapter: 4, label: "Malachi 4" },
+    { slug: "ephesians", bookNo: 49, chapter: 2, label: "Ephesians 2" }
+  ];
   let currentBook = null;
   let currentChapter = 1;
   let requestVersion = 0;
@@ -126,6 +132,16 @@
     url.searchParams.set("book", books[book.bookNo - 1]);
     url.searchParams.set("chapter", String(chapterNumber));
     history.replaceState({ book: book.bookNo, chapter: chapterNumber }, "", url);
+    updateLibrarySelection(book.bookNo, chapterNumber);
+  }
+
+  function updateLibrarySelection(bookNumber, chapterNumber) {
+    if (!audioLibrary) return;
+    audioLibrary.querySelectorAll("a[data-book][data-chapter]").forEach(link => {
+      const selected = Number(link.dataset.book) === bookNumber && Number(link.dataset.chapter) === chapterNumber;
+      if (selected) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
   }
 
   function updateAudio(book, chapterNumber) {
@@ -182,6 +198,14 @@
   }
 
   books.forEach((slug, index) => bookSelect.add(new Option(displayName(slug), String(index + 1))));
+  if (audioLibrary) {
+    audioLibrary.querySelectorAll("a[data-book][data-chapter]").forEach(link => {
+      link.addEventListener("click", event => {
+        event.preventDefault();
+        showChapter(Number(link.dataset.book), Number(link.dataset.chapter), true);
+      });
+    });
+  }
   bookSelect.addEventListener("change", () => showChapter(Number(bookSelect.value), 1));
   chapterSelect.addEventListener("change", () => {
     if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value), false);
@@ -190,15 +214,15 @@
   next.addEventListener("click", () => moveChapter(1));
   window.addEventListener("popstate", () => {
     const url = new URL(window.location.href);
-    const slug = (url.searchParams.get("book") || "ephesians").toLowerCase();
+    const slug = (url.searchParams.get("book") || "genesis").toLowerCase();
     const index = books.indexOf(slug);
-    showChapter(index < 0 ? 49 : index + 1, Number(url.searchParams.get("chapter")) || 2, false);
+    showChapter(index < 0 ? 1 : index + 1, Number(url.searchParams.get("chapter")) || 1, false);
   });
 
   const initialUrl = new URL(window.location.href);
-  const initialSlug = (initialUrl.searchParams.get("book") || "ephesians").toLowerCase();
+  const initialSlug = (initialUrl.searchParams.get("book") || "genesis").toLowerCase();
   const initialIndex = books.indexOf(initialSlug);
-  showChapter(initialIndex < 0 ? 49 : initialIndex + 1, Number(initialUrl.searchParams.get("chapter")) || 2, false);
+  showChapter(initialIndex < 0 ? 1 : initialIndex + 1, Number(initialUrl.searchParams.get("chapter")) || 1, false);
   }
 
   if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
