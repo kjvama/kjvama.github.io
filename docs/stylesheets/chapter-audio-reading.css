@@ -19,8 +19,8 @@
   line-height: 1.9;
 }
 #chapter-audio-passage .kjv-paragraph { margin: 0 0 1.15rem; text-indent: 0; }
-#chapter-audio-passage .kjv-verse { position: relative; display: grid; grid-template-columns: 1em 1.8em minmax(0, 1fr); column-gap: .22em; align-items: start; text-indent: 0; }
-#chapter-audio-passage .kjv-verse-number { display: block; position: static; width: auto; margin: .28em 0 0; color: var(--md-default-fg-color--light); font-family: var(--md-text-font-family); font-size: .9em; font-weight: 700; line-height: 1; text-align: right; }
+#chapter-audio-passage .kjv-verse { position: relative; display: grid; grid-template-columns: 1.8em 1em minmax(0, 1fr); column-gap: .22em; align-items: start; text-indent: 0; }
+#chapter-audio-passage .kjv-verse-number { display: block; position: static; width: auto; min-width: 1.8em; margin: .28em 0 0; white-space: nowrap; color: var(--md-default-fg-color--light); font-family: var(--md-text-font-family); font-size: .9em; font-weight: 700; line-height: 1; text-align: right; }
 #chapter-audio-passage .kjv-verse-text { display: block; min-width: 0; }
 #chapter-audio-passage .kjv-pilcrow { display: block; position: static; width: 1em; margin: .28em 0 0; color: var(--md-default-fg-color--light); font-size: .8em; line-height: 1; text-align: center; }
 #kjv-chapter-audio-status { margin:1rem 0; padding:.65rem .8rem; border-left:3px solid var(--md-primary-fg-color); background:var(--md-code-bg-color); }
