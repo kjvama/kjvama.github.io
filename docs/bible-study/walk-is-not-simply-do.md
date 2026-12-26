@@ -56,6 +56,14 @@ DO is not being rejected. Rather, we are examining why DO alone does not fully d
 
 ## 2. Belonging Comes Before Activity
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 2: Belonging Comes Before Activity">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/02-belonging-comes-before-activity.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 Scripture frequently uses expressions that describe belonging to a particular person or group.
 
 Hebrews 10:39 says:
