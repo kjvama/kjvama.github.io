@@ -44,7 +44,7 @@
     while ((match = pattern.exec(value)) !== null) {
       if (match.index > offset) container.append(document.createTextNode(value.slice(offset, match.index)));
       const supplemental = document.createElement("em");
-      supplemental.className = "chapter-audio-supplemental";
+      supplemental.className = "kjv-supplemental-text";
       supplemental.textContent = match[1];
       container.append(supplemental);
       offset = pattern.lastIndex;
