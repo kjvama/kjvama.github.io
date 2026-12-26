@@ -203,6 +203,13 @@ Ephesians 2:12–18 further develops the relationship between Israel, the Gentil
       <p><sup>17</sup> And came and preached peace to you which were afar off, and to them that were nigh.</p>
       <p><sup>18</sup> For through him we both have access by one Spirit unto the Father.</p>
     </div>
+    <div class="scripture-block__audio">
+      <p class="scripture-block__audio-label">Listen to this passage</p>
+      <audio controls preload="metadata" style="width: 100%; max-width: 32rem;">
+        <source src="/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+    </div>
   </div>
 </details>
 
