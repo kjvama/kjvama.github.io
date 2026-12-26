@@ -20,6 +20,7 @@ Read a complete chapter from the King James Bible while listening to its audio r
   <p id="chapter-audio-status" role="status" aria-live="polite">Loading Scripture…</p>
   <h2 id="chapter-audio-heading">Ephesians 2</h2>
   <div id="chapter-audio-passage" aria-live="polite"></div>
+  <h2 id="chapter-audio-bottom-heading">Ephesians 2</h2>
   <div id="kjv-chapter-audio-player" data-audio-state="loading">
     <div class="chapter-audio-player-label">
       <strong>Chapter Audio</strong>
