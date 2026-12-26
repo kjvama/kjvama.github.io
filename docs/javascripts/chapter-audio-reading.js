@@ -126,7 +126,7 @@
       if (version !== requestVersion) return;
       const validChapter = Math.min(Math.max(1, chapterNumber), book.chapters.length);
       render(book, validChapter);
-      if (scroll) heading.scrollIntoView({ behavior: "smooth", block: "start" });
+      if (scroll) window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (error) {
       if (version !== requestVersion) return;
       status.hidden = false;
