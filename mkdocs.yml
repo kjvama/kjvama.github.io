@@ -63,6 +63,7 @@ nav:
       - About KJVAMA: resources/about.md
       - Content Blocks & Box Styles: resources/content-blocks-box-styles.md
       - Scripture Audio Library: resources/scripture-audio-library.md
+      - Bible Chapter Audio: resources/bible-chapter-audio.md
 
 markdown_extensions:
   - pymdownx.emoji:
