@@ -31,3 +31,16 @@
  body:has(#kjv-chapter-audio) .md-main__inner, body:has(#kjv-chapter-audio) .md-content__inner { max-width:none; width:100%; }
  body:has(#kjv-chapter-audio) .md-content__inner { margin:0; padding-right:1rem; padding-left:1rem; }
 }
+
+/* Keep the MkDocs page navigation reachable above the fixed chapter audio player. */
+body:has(#kjv-chapter-audio) .md-footer {
+  padding-bottom: 7rem;
+}
+body:has(#kjv-chapter-audio) .md-footer__inner {
+  margin-bottom: 0;
+}
+@media (max-width: 760px) {
+  body:has(#kjv-chapter-audio) .md-footer {
+    padding-bottom: 8rem;
+  }
+}
