@@ -67,9 +67,30 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 }
 
 
-/* Available chapter recordings */
+/* Available chapter recordings: simple text links, not button-like controls. */
 #kjv-chapter-audio .chapter-audio-library { margin: 1rem 0 1.5rem; }
 #chapter-audio-library-heading { margin: 0 0 .55rem; font-size: .95rem; font-weight: 700; }
-#chapter-audio-library { display: flex; flex-direction: column; align-items: flex-start; gap: .25rem; }
-#chapter-audio-library a { display: inline-block; padding: .35rem .7rem; border: 1px solid var(--md-default-fg-color--lightest); border-radius: .2rem; color: var(--md-default-fg-color); text-decoration: none; }
-#chapter-audio-library a:hover:not([aria-disabled="true"]) { border-color: var(--md-primary-fg-color); background: var(--md-code-bg-color); }\n#chapter-audio-library a[aria-disabled="true"] { opacity: .55; cursor: not-allowed; border-style: dashed; text-decoration: none; }
+#chapter-audio-library { display: flex; flex-direction: column; align-items: flex-start; gap: .2rem; }
+#chapter-audio-library a {
+  display: inline;
+  padding: .12rem 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--md-primary-fg-color);
+  text-decoration: none;
+  cursor: pointer;
+}
+#chapter-audio-library a:hover:not([aria-disabled="true"]) {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+#chapter-audio-library a[aria-disabled="true"],
+#chapter-audio-library a[aria-disabled="true"]:hover {
+  color: var(--md-default-fg-color);
+  opacity: .72;
+  background: transparent;
+  text-decoration: none;
+  cursor: not-allowed !important;
+}
