@@ -44,7 +44,7 @@
     let match;
     while ((match = pattern.exec(value)) !== null) {
       if (match.index > offset) container.append(document.createTextNode(value.slice(offset, match.index)));
-      const supplemental = document.createElement("em");
+      const supplemental = document.createElement("span");
       supplemental.className = "kjv-supplemental-text";
       supplemental.textContent = match[1];
       container.append(supplemental);
