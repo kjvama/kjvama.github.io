@@ -120,9 +120,9 @@ Verses 9–11 then help answer a practical question: **What does it actually mea
 
 Paul does not leave the instruction to walk as children of light as a vague idea. He describes the fruit associated with this walk:
 
-- **Goodness, righteousness, and truth** are to be evident in the lives of God's children.
-- **Proving what is acceptable unto the Lord** means discerning and examining what pleases the Lord, rather than simply following personal preference.
-- **Having no fellowship with the unfruitful works of darkness** means refusing to participate in them; verse 11 also calls believers to reprove those works.
+- **Goodness, righteousness, and truth** should be evident in the lives of God's children.
+- **Proving what is acceptable unto the Lord** means to discern and examine what pleases the Lord, rather than simply follow personal preference.
+- **Having no fellowship with the unfruitful works of darkness** means to refuse to participate in them; verse 11 also calls believers to reprove those works.
 
 So walking as children of light is not merely claiming to belong to the light. It is living in a way that reflects that identity, discerning what pleases the Lord, and separating from the works of darkness.
 
