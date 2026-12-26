@@ -9,8 +9,8 @@
 #kjv-chapter-audio .chapter-audio-nav button:disabled { opacity:.4; cursor:not-allowed; }
 #kjv-chapter-audio-heading { margin:1.8rem 0 1.2rem; text-align:center; font:400 2rem/1.25 Arial,Helvetica,sans-serif; }
 #kjv-chapter-audio-passage { max-width:var(--chapter-audio-max); margin:0 auto; font-family:'IM Fell English',Georgia,'Times New Roman',serif; font-size:1.4rem; line-height:1.9; word-spacing:.08em; }
-#kjv-chapter-audio-passage .chapter-audio-paragraph { margin:0 0 1.15rem; }
-#kjv-chapter-audio-passage .chapter-audio-verse { display:grid !important; grid-template-columns:1.8em minmax(0,1fr); align-items:baseline; width:100%; column-gap:1em; padding:.25em 0; }
+#kjv-chapter-audio-passage .chapter-audio-paragraph { display:block; margin:0 0 1.15rem; }
+#kjv-chapter-audio-passage .chapter-audio-verse { display:grid !important; grid-template-columns:1.8em minmax(0,1fr); align-items:baseline; width:100%; column-gap:1.25em; padding:.25em 0; }
 #kjv-chapter-audio-passage .chapter-audio-verse-number { display:block; color:var(--md-default-fg-color--light); font:700 .85em/1.9 var(--md-text-font-family); text-align:right; }
 #kjv-chapter-audio-passage .chapter-audio-verse-text { display:block; min-width:0; }
 #kjv-chapter-audio-passage .chapter-audio-supplemental { font-style:italic; }
@@ -32,15 +32,14 @@
  body:has(#kjv-chapter-audio) .md-content__inner { margin:0; padding-right:1rem; padding-left:1rem; }
 }
 
-/* Keep the MkDocs page navigation reachable above the fixed chapter audio player. */
-body:has(#kjv-chapter-audio) .md-footer {
-  padding-bottom: 7rem;
-}
-body:has(#kjv-chapter-audio) .md-footer__inner {
-  margin-bottom: 0;
+/* Add scroll room after the footer without extending the footer background. */
+body:has(#kjv-chapter-audio)::after {
+  content: "";
+  display: block;
+  height: 6.5rem;
 }
 @media (max-width: 760px) {
-  body:has(#kjv-chapter-audio) .md-footer {
-    padding-bottom: 8rem;
+  body:has(#kjv-chapter-audio)::after {
+    height: 7rem;
   }
 }

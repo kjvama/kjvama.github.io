@@ -59,11 +59,11 @@
     let paragraph = null;
     chapter.verses.forEach(verse => {
       if (!paragraph || verse.paragraphStart) {
-        paragraph = document.createElement("p");
+        paragraph = document.createElement("div");
         paragraph.className = "chapter-audio-paragraph";
         passage.append(paragraph);
       }
-      const line = document.createElement("span");
+      const line = document.createElement("div");
       line.className = "chapter-audio-verse";
       const number = document.createElement("span");
       number.className = "chapter-audio-verse-number";
