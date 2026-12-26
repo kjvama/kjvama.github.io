@@ -62,13 +62,13 @@ Use a tip admonition for helpful notes, role-dependent behavior, or contextual i
     You see only the menus, buttons, and lists that your role allows, and only for features that are turned on.
 ```
 
-## 5. Scripture & Audio Block
+## Scripture & Audio: A Pinned Note-Style Variant
 
-Use a Scripture Block when a complete KJV passage should remain visible as one continuous passage and should also be available as audio.
+A Scripture Block is not a fifth visual box style. It reuses the teal Note appearance and adds pinned behavior and an optional audio player. Use it when a complete KJV passage should remain visible as one continuous passage and should also be available as audio.
 
 A Scripture Block:
 
-- Uses the dedicated teal Scripture style.
+- Uses the teal Note-style appearance.
 - Remains expanded and cannot be collapsed.
 - Keeps the complete passage together in one block.
 - May include an MP3 player for the same passage.
@@ -77,7 +77,7 @@ A Scripture Block:
 ### Example
 
 ```html
-<details class="scripture-block" open data-pinned="true">
+<details class="admonition tip scripture-block" open data-pinned="true">
   <summary>KJV Scripture · Ephesians 2:12–18</summary>
   <div class="scripture-block__content">
     <div class="scripture-block__verses">
@@ -109,13 +109,13 @@ The `data-pinned="true"` attribute marks the block as permanently expanded. The 
 | Warning | Required actions and important restrictions | No |
 | Information | Technical or explanatory guidance | No |
 | Note | Helpful context and reminders | No |
-| Scripture & Audio | A complete KJV passage with its matching audio | No |
+| Note-style Scripture variant | A complete KJV passage with its matching audio | No |
 
 ## Authoring Rules
 
 1. Use the default collapsible box for optional details.
 2. Use warning, info, and tip admonitions according to their meaning, not merely their color.
-3. Use a Scripture Block only for a complete passage intended to be read and heard together.
+3. Use the Note-style Scripture variant only for a complete passage intended to be read and heard together.
 4. Keep a passage continuous inside one Scripture Block.
 5. Do not add a second Scripture Block for a verse already included in the complete passage unless a separate passage is genuinely needed.
 6. Keep ordinary inline Scripture quotations in the explanatory text when they serve the discussion.
