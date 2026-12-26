@@ -171,6 +171,7 @@ The `data-pinned="true"` attribute identifies a Scripture Block that must remain
 | Warning | Required actions and important restrictions | No |
 | Information | Technical or explanatory guidance | No |
 | Note | Helpful context and reminders | No |
+| Example | Practical examples and demonstrations | No |
 | Pinned Scripture variant | A complete KJV passage with matching audio | No |
 
 The Scripture Block is not a separate color style. It is a pinned, audio-capable variation of the Note box.
@@ -179,8 +180,9 @@ The Scripture Block is not a separate color style. It is a pinned, audio-capable
 
 1. Use the default collapsible box for optional details.
 2. Use Warning, Information, and Note boxes according to their meaning, not merely their color.
-3. Use the pinned Scripture variation only for a complete passage intended to be read and heard together.
-4. Keep every verse of one passage continuous inside one Scripture Block.
+3. Use an Example Box for practical demonstrations, sample output, or guided application.
+4. Use the pinned Scripture variation only for a complete passage intended to be read and heard together.
+5. Keep every verse of one passage continuous inside one Scripture Block.
 6. Do not add a separate Scripture Block for a verse already included in the complete passage unless a genuinely separate passage is needed.
 7. Keep shorter Scripture quotations in the surrounding explanatory text when they serve the discussion.
 8. Do not place unrelated notices or technical instructions inside a Scripture Block.
