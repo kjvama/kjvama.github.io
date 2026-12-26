@@ -59,27 +59,56 @@
     let paragraph = null;
     chapter.verses.forEach(verse => {
       if (!paragraph || verse.paragraphStart) {
-        paragraph = document.createElement("div");
+        paragraph = document.createElement("p");
         paragraph.className = "chapter-audio-paragraph";
         passage.append(paragraph);
       }
-      const line = document.createElement("div");
-      line.className = "chapter-audio-verse";
+
+      const verseLine = document.createElement("span");
+      verseLine.className = "chapter-audio-verse";
+
       const number = document.createElement("span");
       number.className = "chapter-audio-verse-number";
       number.textContent = String(verse.verseNo);
-      const text = document.createElement("span");
-      text.className = "chapter-audio-verse-text";
-      appendVerseText(text, verse.textContent);
-      line.append(number, text);
-      paragraph.append(line);
+      number.setAttribute("aria-label", "Verse " + verse.verseNo);
+      verseLine.append(number);
+
+      const marker = document.createElement("span");
+      marker.className = "chapter-audio-pilcrow";
+      if (verse.isItPilcrow) {
+        marker.setAttribute("aria-label", "Paragraph marker");
+        marker.textContent = "¶";
+      } else {
+        marker.setAttribute("aria-hidden", "true");
+      }
+      verseLine.append(marker);
+
+      const verseText = document.createElement("span");
+      verseText.className = "chapter-audio-verse-text";
+      appendVerseText(verseText, verse.textContent);
+      verseLine.append(verseText);
+      paragraph.append(verseLine);
     });
+
     if (chapterNumber === book.chapters.length && book.closingNote) {
       const note = document.createElement("p");
       note.className = "chapter-audio-closing-note";
-      note.textContent = book.closingNote;
+      const noteMatch = book.closingNote.match(/^\\s*(¶)?\\s*(.*)$/s);
+      const marker = document.createElement("span");
+      marker.className = "chapter-audio-closing-note-marker";
+      if (noteMatch && noteMatch[1]) {
+        marker.textContent = "¶";
+        marker.setAttribute("aria-label", "Paragraph marker");
+      } else {
+        marker.setAttribute("aria-hidden", "true");
+      }
+      const noteText = document.createElement("span");
+      noteText.className = "chapter-audio-closing-note-text";
+      noteText.textContent = noteMatch ? noteMatch[2] : book.closingNote;
+      note.append(marker, noteText);
       passage.append(note);
     }
+
     heading.textContent = book.bookName + " " + chapterNumber;
     bookSelect.value = String(book.bookNo);
     chapterSelect.replaceChildren();
