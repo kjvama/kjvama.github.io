@@ -1,0 +1,108 @@
+/* KJVAMA content box system
+   Existing Material admonitions remain unchanged. Scripture blocks use a dedicated style. */
+
+.md-typeset details.scripture-block {
+  margin: 1.25rem 0;
+  border: 1px solid #20a99a;
+  border-radius: .35rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 7%);
+  overflow: hidden;
+}
+
+.md-typeset details.scripture-block > summary {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 2.7rem;
+  padding: .65rem 1rem;
+  background: #ddf5ef;
+  color: #145f56;
+  font-weight: 700;
+  cursor: default;
+  list-style: none;
+}
+
+.md-typeset details.scripture-block > summary::-webkit-details-marker {
+  display: none;
+}
+
+.md-typeset details.scripture-block > summary::marker {
+  content: "";
+}
+
+.md-typeset details.scripture-block > summary::before {
+  content: "▣";
+  color: #087f70;
+  font-size: 1rem;
+}
+
+.md-typeset details.scripture-block > .scripture-block__content {
+  padding: .85rem 1rem 1rem;
+}
+
+.md-typeset details.scripture-block .scripture-block__verses {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.md-typeset details.scripture-block .scripture-block__verses p {
+  margin: 0 0 .8rem;
+}
+
+.md-typeset details.scripture-block .scripture-block__verses p:last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset details.scripture-block .scripture-block__audio {
+  margin-top: 1rem;
+  padding-top: .85rem;
+  border-top: 1px solid #b9ded5;
+}
+
+.md-typeset details.scripture-block .scripture-block__audio-label {
+  margin: 0 0 .4rem;
+  color: var(--md-default-fg-color);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.md-typeset details.scripture-block audio {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block {
+  border-color: #398f84;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block > summary {
+  background: #173c38;
+  color: #d7f3ed;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block > summary::before {
+  color: #72cabb;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block .scripture-block__audio {
+  border-top-color: #315d56;
+}
+
+/* Keep Scripture Blocks permanently expanded. The JavaScript companion also
+   prevents pointer and keyboard activation of their summary elements. */
+.md-typeset details.scripture-block:not([open]) > .scripture-block__content {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .md-typeset details.scripture-block > summary {
+    padding: .6rem .75rem;
+  }
+
+  .md-typeset details.scripture-block > .scripture-block__content {
+    padding: .75rem;
+  }
+}
