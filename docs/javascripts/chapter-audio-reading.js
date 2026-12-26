@@ -138,10 +138,12 @@
         link.setAttribute("aria-current", "page");
         link.setAttribute("aria-disabled", "true");
         link.setAttribute("tabindex", "-1");
+        link.setAttribute("title", "Currently selected chapter");
       } else {
         link.removeAttribute("aria-current");
         link.removeAttribute("aria-disabled");
         link.removeAttribute("tabindex");
+        link.removeAttribute("title");
       }
     });
   }
