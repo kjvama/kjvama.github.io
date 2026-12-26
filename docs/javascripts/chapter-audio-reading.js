@@ -1,0 +1,170 @@
+(() => {
+  "use strict";
+  const root = document.getElementById("kjv-chapter-audio");
+  if (!root || root.dataset.initialized === "true") return;
+  root.dataset.initialized = "true";
+
+  const books = ["genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth","1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther","job","psalms","proverbs","ecclesiastes","song-of-solomon","isaiah","jeremiah","lamentations","ezekiel","daniel","hosea","joel","amos","obadiah","jonah","micah","nahum","habakkuk","zephaniah","haggai","zechariah","malachi","matthew","mark","luke","john","acts","romans","1-corinthians","2-corinthians","galatians","ephesians","philippians","colossians","1-thessalonians","2-thessalonians","1-timothy","2-timothy","titus","philemon","hebrews","james","1-peter","2-peter","1-john","2-john","3-john","jude","revelation"];
+  const cache = new Map();
+  const $ = (selector) => root.querySelector(selector);
+  const bookSelect = $("#chapter-audio-book");
+  const chapterSelect = $("#chapter-audio-chapter");
+  const passage = $("#chapter-audio-passage");
+  const heading = $("#chapter-audio-heading");
+  const status = $("#chapter-audio-status");
+  const player = $("#chapter-audio-player");
+  const audio = $("#chapter-audio-element");
+  const audioStatus = $("#chapter-audio-status-text");
+  const previous = $("#chapter-audio-previous");
+  const next = $("#chapter-audio-next");
+  let currentBook = null;
+  let currentChapter = 1;
+  let requestVersion = 0;
+
+  const displayName = (slug) => slug.replace(/(^|-)([a-z0-9])/g, (_, dash, letter) => (dash ? " " : "") + letter.toUpperCase());
+  const fileName = (number) => String(number).padStart(2, "0") + "-" + books[number - 1] + ".json";
+  const audioUrl = (slug, chapter) => "/resources/audio/chapters/" + slug + "/" + String(chapter).padStart(2, "0") + ".mp3";
+
+  async function loadBook(number) {
+    if (!cache.has(number)) {
+      const response = await fetch("/data/bible-json/" + fileName(number), { cache: "force-cache" });
+      if (!response.ok) throw new Error("Unable to load the Bible data (" + response.status + ").");
+      const data = await response.json();
+      if (!Array.isArray(data.chapters)) throw new Error("The Bible data file has an unexpected format.");
+      cache.set(number, data);
+    }
+    return cache.get(number);
+  }
+
+  function appendVerseText(container, value) {
+    const pattern = /\[([^\]]+)\]/g;
+    let offset = 0;
+    let match;
+    while ((match = pattern.exec(value)) !== null) {
+      if (match.index > offset) container.append(document.createTextNode(value.slice(offset, match.index)));
+      const supplemental = document.createElement("em");
+      supplemental.className = "chapter-audio-supplemental";
+      supplemental.textContent = match[1];
+      container.append(supplemental);
+      offset = pattern.lastIndex;
+    }
+    if (offset < value.length) container.append(document.createTextNode(value.slice(offset)));
+  }
+
+  function render(book, chapterNumber) {
+    const chapter = book.chapters.find(item => item.chapterNo === chapterNumber);
+    if (!chapter) throw new Error("Chapter " + chapterNumber + " is not available.");
+    passage.replaceChildren();
+    let paragraph = null;
+    chapter.verses.forEach(verse => {
+      if (!paragraph || verse.paragraphStart) {
+        paragraph = document.createElement("p");
+        paragraph.className = "chapter-audio-paragraph";
+        passage.append(paragraph);
+      }
+      const line = document.createElement("span");
+      line.className = "chapter-audio-verse";
+      const number = document.createElement("span");
+      number.className = "chapter-audio-verse-number";
+      number.textContent = String(verse.verseNo);
+      const text = document.createElement("span");
+      text.className = "chapter-audio-verse-text";
+      appendVerseText(text, verse.textContent);
+      line.append(number, text);
+      paragraph.append(line);
+    });
+    if (chapterNumber === book.chapters.length && book.closingNote) {
+      const note = document.createElement("p");
+      note.className = "chapter-audio-closing-note";
+      note.textContent = book.closingNote;
+      passage.append(note);
+    }
+    heading.textContent = book.bookName + " " + chapterNumber;
+    bookSelect.value = String(book.bookNo);
+    chapterSelect.replaceChildren();
+    book.chapters.forEach(item => chapterSelect.add(new Option("Chapter " + item.chapterNo, String(item.chapterNo))));
+    chapterSelect.value = String(chapterNumber);
+    currentBook = book;
+    currentChapter = chapterNumber;
+    previous.disabled = book.bookNo === 1 && chapterNumber === 1;
+    next.disabled = book.bookNo === 66 && chapterNumber === book.chapters.length;
+    status.hidden = true;
+    updateAudio(book, chapterNumber);
+    const url = new URL(window.location.href);
+    url.searchParams.set("book", books[book.bookNo - 1]);
+    url.searchParams.set("chapter", String(chapterNumber));
+    history.replaceState({ book: book.bookNo, chapter: chapterNumber }, "", url);
+  }
+
+  function updateAudio(book, chapterNumber) {
+    const source = audioUrl(books[book.bookNo - 1], chapterNumber);
+    audio.pause();
+    audio.removeAttribute("src");
+    audio.load();
+    audio.src = source;
+    audio.load();
+    audioStatus.textContent = "Loading audio…";
+    player.dataset.audioState = "loading";
+  }
+
+  audio.addEventListener("loadedmetadata", () => {
+    audioStatus.textContent = currentBook ? currentBook.bookName + " Chapter " + currentChapter : "Audio ready";
+    player.dataset.audioState = "ready";
+  });
+  audio.addEventListener("error", () => {
+    audioStatus.textContent = "Audio recording is not available for this chapter yet.";
+    player.dataset.audioState = "unavailable";
+  });
+
+  async function showChapter(bookNumber, chapterNumber, scroll = true) {
+    const version = ++requestVersion;
+    status.hidden = false;
+    status.textContent = "Loading Scripture…";
+    try {
+      const book = await loadBook(bookNumber);
+      if (version !== requestVersion) return;
+      const validChapter = Math.min(Math.max(1, chapterNumber), book.chapters.length);
+      render(book, validChapter);
+      if (scroll) heading.scrollIntoView({ behavior: "smooth", block: "start" });
+    } catch (error) {
+      if (version !== requestVersion) return;
+      status.hidden = false;
+      status.textContent = "The chapter could not be loaded. " + error.message;
+    }
+  }
+
+  async function moveChapter(direction) {
+    if (!currentBook) return;
+    let bookNumber = currentBook.bookNo;
+    let chapterNumber = currentChapter + direction;
+    if (chapterNumber < 1 && bookNumber > 1) {
+      bookNumber -= 1;
+      const prior = await loadBook(bookNumber);
+      chapterNumber = prior.chapters.length;
+    } else if (chapterNumber > currentBook.chapters.length && bookNumber < 66) {
+      bookNumber += 1;
+      chapterNumber = 1;
+    }
+    if (bookNumber < 1 || bookNumber > 66) return;
+    await showChapter(bookNumber, chapterNumber);
+  }
+
+  books.forEach((slug, index) => bookSelect.add(new Option(displayName(slug), String(index + 1))));
+  bookSelect.addEventListener("change", () => showChapter(Number(bookSelect.value), 1));
+  chapterSelect.addEventListener("change", () => {
+    if (currentBook) showChapter(currentBook.bookNo, Number(chapterSelect.value), false);
+  });
+  previous.addEventListener("click", () => moveChapter(-1));
+  next.addEventListener("click", () => moveChapter(1));
+  window.addEventListener("popstate", () => {
+    const url = new URL(window.location.href);
+    const slug = (url.searchParams.get("book") || "ephesians").toLowerCase();
+    const index = books.indexOf(slug);
+    showChapter(index < 0 ? 49 : index + 1, Number(url.searchParams.get("chapter")) || 2, false);
+  });
+
+  const initialUrl = new URL(window.location.href);
+  const initialSlug = (initialUrl.searchParams.get("book") || "ephesians").toLowerCase();
+  const initialIndex = books.indexOf(initialSlug);
+  showChapter(initialIndex < 0 ? 49 : initialIndex + 1, Number(initialUrl.searchParams.get("chapter")) || 2, false);
+})();

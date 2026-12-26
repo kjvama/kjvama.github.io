@@ -1,0 +1,33 @@
+/* Chapter Audio Reading */
+#kjv-chapter-audio { --chapter-audio-max: 52rem; padding-bottom: 7.5rem; }
+#kjv-chapter-audio .chapter-audio-controls { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto auto; gap:.75rem; align-items:end; padding:1rem; border:1px solid var(--md-default-fg-color--lightest); border-radius:.4rem; background:var(--md-code-bg-color); }
+#kjv-chapter-audio .chapter-audio-field { display:flex; min-width:0; flex-direction:column; gap:.3rem; }
+#kjv-chapter-audio .chapter-audio-field label { font-size:.78rem; font-weight:700; }
+#kjv-chapter-audio select, #kjv-chapter-audio .chapter-audio-nav button { min-height:2.5rem; width:100%; padding:.35rem .55rem; border:1px solid var(--md-default-fg-color--lightest); border-radius:.2rem; background:var(--md-default-bg-color); color:var(--md-default-fg-color); }
+#kjv-chapter-audio .chapter-audio-nav { display:flex; gap:.4rem; }
+#kjv-chapter-audio .chapter-audio-nav button { cursor:pointer; white-space:nowrap; }
+#kjv-chapter-audio .chapter-audio-nav button:disabled { opacity:.4; cursor:not-allowed; }
+#kjv-chapter-audio-heading { margin:1.8rem 0 1.2rem; text-align:center; font:400 2rem/1.25 Arial,Helvetica,sans-serif; }
+#kjv-chapter-audio-passage { max-width:var(--chapter-audio-max); margin:0 auto; font-family:'IM Fell English',Georgia,'Times New Roman',serif; font-size:1.4rem; line-height:1.9; word-spacing:.08em; }
+#kjv-chapter-audio-passage .chapter-audio-paragraph { margin:0 0 1.15rem; }
+#kjv-chapter-audio-passage .chapter-audio-verse { display:grid; grid-template-columns:1.8em minmax(0,1fr); gap:.25em; padding:.25em 0; }
+#kjv-chapter-audio-passage .chapter-audio-verse-number { color:var(--md-default-fg-color--light); font:700 .85em/1.9 var(--md-text-font-family); text-align:right; }
+#kjv-chapter-audio-passage .chapter-audio-verse-text { min-width:0; }
+#kjv-chapter-audio-passage .chapter-audio-supplemental { font-style:italic; }
+#kjv-chapter-audio-passage .chapter-audio-closing-note { display:flex; gap:.7em; margin-top:1rem; font-size:.9em; }
+#kjv-chapter-audio-status { margin:1rem 0; padding:.65rem .8rem; border-left:3px solid var(--md-primary-fg-color); background:var(--md-code-bg-color); }
+#kjv-chapter-audio-status[hidden] { display:none; }
+#kjv-chapter-audio-player { position:fixed; z-index:20; right:0; bottom:0; left:0; display:flex; flex-direction:column; gap:.35rem; padding:.65rem max(1rem,calc((100vw - var(--md-content-width, 61rem))/2)); border-top:1px solid var(--md-default-fg-color--lightest); background:var(--md-default-bg-color); box-shadow:0 -3px 14px #0002; }
+#kjv-chapter-audio-player .chapter-audio-player-label { display:flex; justify-content:space-between; gap:1rem; font-size:.75rem; color:var(--md-default-fg-color--light); }
+#kjv-chapter-audio-element { display:block; width:100%; max-width:100%; height:2.5rem; }
+@media(max-width:700px) {
+ #kjv-chapter-audio .chapter-audio-controls { grid-template-columns:1fr 1fr; gap:.6rem; padding:.75rem; }
+ #kjv-chapter-audio .chapter-audio-nav { grid-column:1/-1; }
+ #kjv-chapter-audio .chapter-audio-nav button { flex:1; }
+ #kjv-chapter-audio-passage { font-size:1.25rem; }
+ #kjv-chapter-audio-player { padding:.55rem .75rem; }
+}
+@media screen and (orientation:landscape) and (min-width:480px) and (max-height:600px) {
+ body:has(#kjv-chapter-audio) .md-main__inner, body:has(#kjv-chapter-audio) .md-content__inner { max-width:none; width:100%; }
+ body:has(#kjv-chapter-audio) .md-content__inner { margin:0; padding-right:1rem; padding-left:1rem; }
+}
