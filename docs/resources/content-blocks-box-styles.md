@@ -63,7 +63,7 @@ Use an information box for technical guidance, implementation notes, or supporti
     - First item
     - Second item
     - Third item
-    - Orchard Core Theming explained (module reference)
+    - A short implementation example
 
 **Markdown**
 
@@ -75,7 +75,7 @@ Use an information box for technical guidance, implementation notes, or supporti
     - First item
     - Second item
     - Third item
-    - Orchard Core Theming explained (module reference)
+    - A short implementation example
 ```
 
 ## 4. Note Box
@@ -93,6 +93,24 @@ Use a note box for helpful context, role-dependent behavior, or reminders that r
 
     You can refer to this note whenever you need a brief reminder or an additional explanation.
 ```
+
+## 5. Example Box
+
+Use an Example Box to show a practical illustration, sample output, or a step-by-step demonstration that helps readers apply the information. It uses the purple style and remains visible.
+
+!!! example "See it in practice"
+
+    [Build a blog](#) walks through this step by step.
+
+**Markdown**
+
+```markdown
+!!! example "See it in practice"
+
+    [Build a blog](https://example.com/build-a-blog) walks through this step by step.
+```
+
+Replace the sample link with the relevant page or resource. Keep the title action-oriented and the body concise.
 
 ## Scripture & Audio: A Pinned Note-Style Variant
 
@@ -163,6 +181,6 @@ The Scripture Block is not a fifth color style. It is a pinned, audio-capable va
 2. Use Warning, Information, and Note boxes according to their meaning, not merely their color.
 3. Use the pinned Scripture variation only for a complete passage intended to be read and heard together.
 4. Keep every verse of one passage continuous inside one Scripture Block.
-5. Do not add a separate Scripture Block for a verse already included in the complete passage unless a genuinely separate passage is needed.
-6. Keep shorter Scripture quotations in the surrounding explanatory text when they serve the discussion.
-7. Do not place unrelated notices or technical instructions inside a Scripture Block.
+6. Do not add a separate Scripture Block for a verse already included in the complete passage unless a genuinely separate passage is needed.
+7. Keep shorter Scripture quotations in the surrounding explanatory text when they serve the discussion.
+8. Do not place unrelated notices or technical instructions inside a Scripture Block.
