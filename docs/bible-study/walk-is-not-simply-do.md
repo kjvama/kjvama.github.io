@@ -313,6 +313,14 @@ DO and ABIDE should not be treated as opposing ideas. Rather, the Christian life
 
 ## 6. Religious Zeal Cannot Replace Redemption
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 6: Religious Zeal Cannot Replace Redemption">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/06-religious-zeal-and-redemption.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 Why is redemption through Christ so important when considering the transition from the Old Testament to the New Testament?
 
 Romans 10:2–4 provides an important connection.
