@@ -217,4 +217,5 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 #chapter-audio-bottom-heading .kjv-heading-abbreviation {
   color: var(--md-default-fg-color--light);
   opacity: .65;
+  margin-inline: .12em;
 }
