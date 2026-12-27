@@ -459,6 +459,14 @@ We must consider not only what we do, but also in whom we abide and whose words 
 
 ## 8. The Word Made Flesh
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 8: The Word Made Flesh">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/08-the-word-made-flesh.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 In the Old Testament, God spoke through the prophets in different ways and at different times.
 
 Hebrews 1:1–2 explains that God spoke in time past through the prophets, but in these last days has spoken unto us by His Son.
