@@ -393,8 +393,8 @@
   column-gap: .12em;
   align-items: start;
   box-sizing: border-box;
-  padding-top: .35em;
-  padding-bottom: .35em;
+  padding-top: .25em;
+  padding-bottom: .25em;
   text-indent: 0;
 }
 .kjv-viewer-content .kjv-verse-number {
