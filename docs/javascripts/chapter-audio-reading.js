@@ -132,6 +132,9 @@
 
   function updateLibrarySelection(bookNumber, chapterNumber) {
     if (!audioLibrary) return;
+    audioLibrary.querySelectorAll("tbody tr[data-book-row]").forEach(row => {
+      row.classList.toggle("is-selected-book", Number(row.dataset.bookRow) === bookNumber);
+    });
     audioLibrary.querySelectorAll("a[data-book][data-chapter]").forEach(link => {
       const selected = Number(link.dataset.book) === bookNumber && Number(link.dataset.chapter) === chapterNumber;
       if (selected) {
