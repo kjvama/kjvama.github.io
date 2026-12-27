@@ -111,8 +111,18 @@
       passage.append(note);
     }
 
-    heading.textContent = book.bookName + " ch." + chapterNumber;
-     if (bottomHeading) bottomHeading.textContent = heading.textContent;
+    const renderChapterHeading = (element) => {
+      element.replaceChildren(
+        document.createTextNode(book.bookName + " "),
+        Object.assign(document.createElement("span"), {
+          className: "kjv-heading-abbreviation",
+          textContent: "ch."
+        }),
+        document.createTextNode(String(chapterNumber))
+      );
+    };
+    renderChapterHeading(heading);
+    if (bottomHeading) renderChapterHeading(bottomHeading);
     bookSelect.value = String(book.bookNo);
     chapterSelect.replaceChildren();
     book.chapters.forEach(item => chapterSelect.add(new Option("Chapter " + item.chapterNo, String(item.chapterNo))));
