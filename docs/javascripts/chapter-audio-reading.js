@@ -216,23 +216,26 @@
   async function moveChapter(direction) {
     const bookNumber = requestedBookNumber ?? currentBook?.bookNo;
     if (!bookNumber) return;
+    const version = requestVersion;
     let targetBook = bookNumber;
     let targetChapter = requestedChapterNumber + direction;
-    const version = requestVersion;
-    if (targetChapter < 1 && targetBook > 1) {
-      targetBook -= 1;
-      try {
+    try {
+      const book = await loadBook(targetBook);
+      if (version !== requestVersion) return;
+      if (targetChapter < 1 && targetBook > 1) {
+        targetBook -= 1;
         const prior = await loadBook(targetBook);
         if (version !== requestVersion) return;
         targetChapter = prior.chapters.length;
-      } catch (error) {
-        status.hidden = false;
-        status.textContent = "The chapter could not be loaded. " + error.message;
-        return;
+      } else if (targetChapter > book.chapters.length && targetBook < 66) {
+        targetBook += 1;
+        targetChapter = 1;
       }
-    } else if (targetChapter > (currentBook?.bookNo === targetBook ? currentBook.chapters.length : 0) && targetBook < 66) {
-      targetBook += 1;
-      targetChapter = 1;
+    } catch (error) {
+      if (version !== requestVersion) return;
+      status.hidden = false;
+      status.textContent = "The chapter could not be loaded. " + error.message;
+      return;
     }
     if (targetBook < 1 || targetBook > 66) return;
     await showChapter(targetBook, targetChapter);
