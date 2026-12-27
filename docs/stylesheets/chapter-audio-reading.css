@@ -127,8 +127,12 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   text-transform: uppercase;
 }
 #chapter-audio-library thead th:first-child,
-#chapter-audio-library tbody th[scope="row"] { width: 30%; }
-#chapter-audio-library thead th:last-child { width: 70%; }
+#chapter-audio-library tbody th[scope="row"] {
+  width: 10.5rem;
+  min-width: 10.5rem;
+  white-space: nowrap;
+}
+#chapter-audio-library thead th:last-child { width: auto; }
 #chapter-audio-library tbody tr {
   color: var(--md-default-fg-color--light);
   transition: background-color .15s ease, color .15s ease;
@@ -184,8 +188,12 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   #chapter-audio-library th,
   #chapter-audio-library td { padding: .55rem .4rem; }
   #chapter-audio-library thead th:first-child,
-  #chapter-audio-library tbody th[scope="row"] { width: 34%; }
-  #chapter-audio-library thead th:last-child { width: 66%; }
+  #chapter-audio-library tbody th[scope="row"] {
+    width: 10.5rem;
+    min-width: 10.5rem;
+    white-space: nowrap;
+  }
+  #chapter-audio-library thead th:last-child { width: auto; }
   #chapter-audio-library td { grid-template-columns: repeat(5, 2.7rem); gap: .25rem; }
   #chapter-audio-library a { width: 2.7rem; min-width: 2.7rem; padding-inline: .15rem; }
 }
