@@ -211,3 +211,10 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   #chapter-audio-library .chapter-audio-chapters { grid-template-columns: repeat(5, 2.7rem); gap: .25rem; }
   #chapter-audio-library a { width: 2.7rem; min-width: 2.7rem; padding-inline: .15rem; }
 }
+
+/* Keep only the chapter abbreviation subtle; preserve the heading's original spacing. */
+#chapter-audio-heading .kjv-heading-abbreviation,
+#chapter-audio-bottom-heading .kjv-heading-abbreviation {
+  color: var(--md-default-fg-color--light);
+  opacity: .65;
+}
