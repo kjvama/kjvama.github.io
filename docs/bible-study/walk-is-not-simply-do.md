@@ -623,6 +623,15 @@ We should therefore consider what it means to belong to God and to abide in Chri
 
 ## 11. DO and ABIDE Together in WALK
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 11: DO and ABIDE Together in WALK">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/11-do-and-abide-together.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+
 The passages we have considered do not lead us to conclude that DO is unimportant.
 
 Ephesians 2:8–10 explains that salvation is by grace through faith, not of works. It also teaches that we are created in Christ Jesus unto good works.
