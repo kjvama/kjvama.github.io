@@ -154,6 +154,11 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 }
 #chapter-audio-library tbody tr.is-selected-book {
   color: var(--md-default-fg-color);
+}
+/* Paint the selected row on its cells so its left and right edges
+   follow the same table-cell boundaries as the header. */
+#chapter-audio-library tbody tr.is-selected-book > th,
+#chapter-audio-library tbody tr.is-selected-book > td {
   background: var(--md-code-bg-color);
 }
 #chapter-audio-library tbody th[scope="row"] { font-weight: 500; overflow-wrap: anywhere; }
