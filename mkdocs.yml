@@ -6,14 +6,14 @@ copyright: "&copy; 2026 KJVAMA. All rights reserved."
 
 extra_css:
   - stylesheets/kjvama.css?v=20261225-05
-  - stylesheets/bible-reader.css?v=20261227-11
+  - stylesheets/bible-reader.css?v=20261227-12
   - stylesheets/chapter-audio-reading.css?v=20261227-44
   - stylesheets/chapter-markdown-tools.css?v=20261227-02
   - stylesheets/content-boxes.css?v=20261227-01
   - stylesheets/scripture-audio-library.css?v=20261227-01
 
 extra_javascript:
-  - javascripts/bible-reader.js?v=20261227-03
+  - javascripts/bible-reader.js?v=20261227-04
   - javascripts/chapter-audio-reading.js?v=20261227-15
   - javascripts/chapter-markdown-generator.js?v=20261224-20
   - javascripts/markdown-viewer.js?v=20261224-29
