@@ -24,6 +24,18 @@ The goal is not simply to accumulate biblical knowledge or engage in theological
 
 The central theme of this study is the relationship between DO, ABIDE, and WALK.
 
+
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to the introduction</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to the introduction: WALK Is Not Simply DO">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/00-introduction.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+  <p style="margin: 0.45rem 0 0; font-size: 0.85em;">
+    <a href="/resources/audio-scripts/bible-study/walk-is-not-simply-do/00-introduction.md">Read the introduction audio script</a>
+  </p>
+</div>
+
 ## 1. WALK Is More Than DO
 
 <div style="margin: 1rem 0 1.5rem;">
