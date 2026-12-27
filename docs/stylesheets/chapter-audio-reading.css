@@ -103,7 +103,7 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   max-width: 100%;
   margin: 0 !important;
   table-layout: fixed;
-  border-collapse: separate;
+  border-collapse: collapse;
   border-spacing: 0;
   font-size: .9rem;
 }
@@ -111,7 +111,8 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 #chapter-audio-library td {
   box-sizing: border-box;
   padding: .65rem .8rem;
-  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  border: 0 !important;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest) !important;
   text-align: left;
   vertical-align: middle;
 }
