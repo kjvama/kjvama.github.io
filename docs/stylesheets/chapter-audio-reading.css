@@ -80,7 +80,7 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   width: 100%;
   max-width: 100%;
   min-width: 0;
-  height: 16.25rem;
+  height: 22.5rem;
   overflow-y: scroll;
   overflow-x: hidden;
   overscroll-behavior: contain;
