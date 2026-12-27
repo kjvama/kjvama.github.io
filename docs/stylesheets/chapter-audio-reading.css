@@ -104,9 +104,12 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   font-size: .9rem;
   border: 1px solid var(--md-default-fg-color--lightest);
 }
-#chapter-audio-library thead,
+/* Keep both row groups in the table's shared column layout. */
+#chapter-audio-library thead {
+  display: table-header-group;
+}
 #chapter-audio-library tbody {
-  width: 100%;
+  display: table-row-group;
 }
 #chapter-audio-library thead th {
   border-top: 0 !important;
