@@ -99,7 +99,7 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 }
 #chapter-audio-library tbody th[scope="row"] { width: 34%; font-weight: 500; }
 #chapter-audio-library tbody tr.is-selected-book th[scope="row"] { font-weight: 700; }
-#chapter-audio-library td { display: flex; flex-wrap: wrap; gap: .4rem; }
+#chapter-audio-library td { white-space: normal; }
 #chapter-audio-library a {
   display: inline-flex;
   min-width: 2rem;
@@ -115,6 +115,7 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   font-weight: 500;
   line-height: 1.2;
   text-decoration: none;
+  margin: .12rem .35rem .12rem 0;
   cursor: pointer;
 }
 #chapter-audio-library a:hover:not([aria-disabled="true"]) {
