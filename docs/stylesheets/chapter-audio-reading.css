@@ -87,13 +87,8 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   border: 0;
   border-radius: 0;
   background: transparent;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-#kjv-chapter-audio .chapter-audio-library-scroll::-webkit-scrollbar {
-  display: none;
-  width: 0;
-  height: 0;
+  scrollbar-width: auto;
+  -ms-overflow-style: auto;
 }
 #chapter-audio-library {
   display: table !important;
