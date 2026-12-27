@@ -206,6 +206,13 @@
 
   books.forEach((slug, index) => bookSelect.add(new Option(displayName(slug), String(index + 1))));
   if (audioLibrary) {
+    audioLibrary.querySelectorAll("tbody td").forEach(cell => {
+      if (cell.querySelector(":scope > .chapter-audio-chapters")) return;
+      const chapters = document.createElement("div");
+      chapters.className = "chapter-audio-chapters";
+      while (cell.firstChild) chapters.append(cell.firstChild);
+      cell.append(chapters);
+    });
     audioLibrary.querySelectorAll("a[data-book][data-chapter]").forEach(link => {
       link.addEventListener("click", event => {
         event.preventDefault();
