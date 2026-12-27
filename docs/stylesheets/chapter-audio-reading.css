@@ -67,12 +67,21 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 }
 
 
-/* Available chapter recordings: compact Book / Chapters table with tag-like chapter links. */
+/* Available chapter recordings: scrollable Book / Chapters table with clear selection states. */
 #kjv-chapter-audio .chapter-audio-library { margin: 1rem 0 1.5rem; }
 #chapter-audio-library-heading { margin: 0 0 .55rem; font-size: .95rem; font-weight: 700; }
+#kjv-chapter-audio .chapter-audio-library-scroll {
+  width: 100%;
+  max-height: 16.25rem;
+  overflow-y: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .35rem;
+  scrollbar-gutter: stable;
+}
 #chapter-audio-library {
   width: 100%;
-  border-collapse: collapse;
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: .9rem;
 }
 #chapter-audio-library th,
@@ -83,7 +92,11 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   vertical-align: middle;
 }
 #chapter-audio-library thead th {
-  color: var(--md-default-fg-color--light);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--md-default-fg-color);
+  color: var(--md-default-bg-color);
   font-size: .75rem;
   font-weight: 700;
   letter-spacing: .035em;
@@ -124,9 +137,9 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 }
 #chapter-audio-library a[aria-disabled="true"],
 #chapter-audio-library a[aria-disabled="true"]:hover {
-  border-color: var(--md-primary-fg-color);
-  background: var(--md-primary-fg-color);
-  color: var(--md-primary-bg-color);
+  border-color: var(--md-default-fg-color);
+  background: var(--md-default-fg-color);
+  color: var(--md-default-bg-color);
   font-weight: 700;
   cursor: not-allowed !important;
 }
