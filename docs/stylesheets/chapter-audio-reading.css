@@ -140,10 +140,11 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   letter-spacing: .035em;
   text-transform: uppercase;
 }
-#chapter-audio-library thead th:first-child,
+/* One shared column definition keeps header and body boundaries identical. */
+#chapter-audio-library col.chapter-audio-book-column {
+  width: 15rem;
+}
 #chapter-audio-library tbody th[scope="row"] {
-  width: 10.5rem;
-  min-width: 10.5rem;
   white-space: nowrap;
 }
 #chapter-audio-library thead th:last-child { width: auto; }
@@ -203,10 +204,10 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 @media (max-width: 600px) {
   #chapter-audio-library th,
   #chapter-audio-library td { padding: .55rem .4rem; }
-  #chapter-audio-library thead th:first-child,
-  #chapter-audio-library tbody th[scope="row"] {
+  #chapter-audio-library col.chapter-audio-book-column {
     width: 10.5rem;
-    min-width: 10.5rem;
+  }
+  #chapter-audio-library tbody th[scope="row"] {
     white-space: nowrap;
   }
   #chapter-audio-library thead th:last-child { width: auto; }
