@@ -136,17 +136,20 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   z-index: 2;
   background: var(--md-default-fg-color);
   color: var(--md-default-bg-color);
-  border-top: 1px solid var(--md-default-fg-color) !important;
   font-size: .75rem;
   font-weight: 700;
   letter-spacing: .035em;
   text-transform: uppercase;
 }
+/* Overlay only the outer table-border segments beside the dark header.
+   The table's body-side outer border remains the original light gray. */
 #chapter-audio-library thead th:first-child {
-  border-left: 1px solid var(--md-default-fg-color) !important;
+  box-shadow: -1px 0 0 var(--md-default-fg-color),
+              0 -1px 0 var(--md-default-fg-color);
 }
 #chapter-audio-library thead th:last-child {
-  border-right: 1px solid var(--md-default-fg-color) !important;
+  box-shadow: 1px 0 0 var(--md-default-fg-color),
+              0 -1px 0 var(--md-default-fg-color);
 }
 /* One shared column definition keeps header and body boundaries identical. */
 #chapter-audio-library col.chapter-audio-book-column {
