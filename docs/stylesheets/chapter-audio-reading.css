@@ -130,20 +130,23 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   text-align: left;
   vertical-align: middle;
 }
-#chapter-audio-library thead {
-  outline: 1px solid var(--md-default-fg-color);
-  outline-offset: -1px;
-}
 #chapter-audio-library thead th {
   position: sticky;
   top: 0;
   z-index: 2;
   background: var(--md-default-fg-color);
   color: var(--md-default-bg-color);
+  border-top: 1px solid var(--md-default-fg-color) !important;
   font-size: .75rem;
   font-weight: 700;
   letter-spacing: .035em;
   text-transform: uppercase;
+}
+#chapter-audio-library thead th:first-child {
+  border-left: 1px solid var(--md-default-fg-color) !important;
+}
+#chapter-audio-library thead th:last-child {
+  border-right: 1px solid var(--md-default-fg-color) !important;
 }
 /* One shared column definition keeps header and body boundaries identical. */
 #chapter-audio-library col.chapter-audio-book-column {
