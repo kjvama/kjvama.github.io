@@ -19,7 +19,8 @@ Read a complete chapter from the King James Bible while listening to its audio r
   </div>
   <section class="chapter-audio-library" aria-labelledby="chapter-audio-library-heading">
     <h2 id="chapter-audio-library-heading">Available Audio Recordings</h2>
-    <table id="chapter-audio-library" aria-label="Available chapter recordings">
+    <div class="chapter-audio-library-scroll" role="region" aria-label="Available audio recordings" tabindex="0">
+      <table id="chapter-audio-library" aria-label="Available chapter recordings">
       <thead>
         <tr><th scope="col">Book</th><th scope="col">Chapters</th></tr>
       </thead>
@@ -37,7 +38,8 @@ Read a complete chapter from the King James Bible while listening to its audio r
           <td><a href="?book=ephesians&amp;chapter=2" data-book="49" data-chapter="2" aria-label="Ephesians chapter 2">2</a></td>
         </tr>
       </tbody>
-    </table>
+      </table>
+    </div>
   </section>
   <p id="chapter-audio-status" role="status" aria-live="polite">Loading Scripture…</p>
   <h2 id="chapter-audio-heading">Genesis ch.1</h2>
