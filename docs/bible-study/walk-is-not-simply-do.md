@@ -570,6 +570,15 @@ Our walk is therefore shaped not merely by what is visible, but by what we belie
 
 ## 10. Overcoming the World Through Faith
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 10: Overcoming the World Through Faith">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/10-overcoming-the-world-through-faith.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+
 First John 5:1 says:
 
 > Whosoever believeth that Jesus is the Christ is born of God...
