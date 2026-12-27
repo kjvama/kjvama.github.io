@@ -662,6 +662,14 @@ This is not a formula for earning salvation. It is an explanatory framework for 
 
 ## 12. A Final Question: What Are We Living For?
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 12: A Final Question: What Are We Living For">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/12-what-are-we-living-for.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 We should ask ourselves:
 
 What am I doing?
@@ -687,6 +695,16 @@ A large number of religious activities does not, by itself, establish that someo
 Our purpose is not simply to evaluate people's activities.
 
 It is to understand who Jesus Christ is, what God has accomplished through Him, and what it means to belong to Him.
+
+## 13. Conclusion
+
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 13: Conclusion">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/13-conclusion.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
 
 **DO is important, but DO alone is not the whole of WALK.**
 
