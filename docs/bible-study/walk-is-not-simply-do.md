@@ -241,14 +241,6 @@ The point is not to exclude Israel, but to recognize that Jesus Christ is centra
 
 ## 5. The Old Testament Is Not to Be Discarded
 
-<div style="margin: 1rem 0 1.5rem;">
-  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
-  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 5: The Old Testament Is Not to Be Discarded">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/05-the-old-testament.mp3" type="audio/mpeg">
-    Your browser does not support the audio element.
-  </audio>
-</div>
-
 The New Testament sheds further light on the Old Testament, but this does not mean that the Old Testament should be abandoned.
 
 In Luke 24:27, Jesus explained the things concerning Himself from Moses and all the prophets.
@@ -267,7 +259,7 @@ Romans 15:4 teaches that the things written before were written for our learning
   > For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 </details>
 
-Second Timothy chapter three, verses sixteen through seventeen also explains that all Scripture is given by inspiration of God and is profitable for doctrine, reproof, correction, and instruction in righteousness.
+Second Timothy 3:16-17 also explains that all Scripture is given by inspiration of God and is profitable for doctrine, reproof, correction, and instruction in righteousness.
 
 <details markdown="1">
   <summary>Read Second Timothy 3:16–17</summary>
