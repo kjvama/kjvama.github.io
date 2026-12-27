@@ -196,7 +196,6 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
   background: var(--md-default-fg-color);
   color: var(--md-default-bg-color);
   font-weight: 700;
-  cursor: not-allowed !important;
 }
 @media (max-width: 600px) {
   #chapter-audio-library th,
