@@ -21,6 +21,7 @@ Read a complete chapter from the King James Bible while listening to its audio r
     <h2 id="chapter-audio-library-heading">Available Audio Recordings</h2>
     <div class="chapter-audio-library-scroll" role="region" aria-label="Available audio recordings" tabindex="0">
       <table id="chapter-audio-library" aria-label="Available chapter recordings">
+      <colgroup><col class="chapter-audio-book-column"><col></colgroup>
       <thead>
         <tr><th scope="col">Book</th><th scope="col">Chapters</th></tr>
       </thead>
