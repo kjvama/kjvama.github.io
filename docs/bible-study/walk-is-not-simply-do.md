@@ -241,6 +241,14 @@ The point is not to exclude Israel, but to recognize that Jesus Christ is centra
 
 ## 5. The Old Testament Is Not to Be Discarded
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 5: The Old Testament Is Not to Be Discarded">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/05-the-old-testament.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 The New Testament sheds further light on the Old Testament, but this does not mean that the Old Testament should be abandoned.
 
 In Luke 24:27, Jesus explained the things concerning Himself from Moses and all the prophets.
