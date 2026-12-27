@@ -423,12 +423,11 @@
   padding-bottom: .25em;
 }
 
-/* The selected verse gets additional inner breathing room and outer separation. */
+/* Keep the selected verse's box metrics identical to unselected verses. */
 #kjv-passage .kjv-verse.kjv-verse-highlight {
-  /* Slightly widen the visible border-to-neighbor gap. */
-  margin-top: .8em;
-  margin-bottom: .8em;
-  padding: .35em 0;
+  margin-top: 0;
+  margin-bottom: 0;
+  padding: .25em 0;
 }
 
 /* Keep the Search-page shortcut directly below the Reading search panel. */
