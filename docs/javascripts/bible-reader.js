@@ -540,7 +540,7 @@
     let paragraph = null;
 
     chapter.verses.forEach((verse) => {
-      if (!paragraph || verse.paragraphStart) {
+      if (!paragraph) {
         paragraph = document.createElement("p");
         paragraph.className = "kjv-paragraph";
         passage.append(paragraph);
