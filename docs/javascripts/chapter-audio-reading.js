@@ -7,6 +7,7 @@
 
   const books = ["genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth","1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther","job","psalms","proverbs","ecclesiastes","song-of-solomon","isaiah","jeremiah","lamentations","ezekiel","daniel","hosea","joel","amos","obadiah","jonah","micah","nahum","habakkuk","zephaniah","haggai","zechariah","malachi","matthew","mark","luke","john","acts","romans","1-corinthians","2-corinthians","galatians","ephesians","philippians","colossians","1-thessalonians","2-thessalonians","1-timothy","2-timothy","titus","philemon","hebrews","james","1-peter","2-peter","1-john","2-john","3-john","jude","revelation"];
   const cache = new Map();
+  const pendingLoads = new Map();
   const $ = (selector) => root.querySelector(selector);
   const bookSelect = $("#chapter-audio-book");
   const chapterSelect = $("#chapter-audio-chapter");
@@ -22,6 +23,8 @@
   const audioLibrary = $("#chapter-audio-library");
   let currentBook = null;
   let currentChapter = 1;
+  let requestedBookNumber = null;
+  let requestedChapterNumber = 1;
   let requestVersion = 0;
 
   const displayName = (slug) => slug.replace(/(^|-)([a-z0-9])/g, (_, dash, letter) => (dash ? " " : "") + letter.toUpperCase());
@@ -29,14 +32,20 @@
   const audioUrl = (slug, chapter) => "/resources/audio/chapters/" + slug + "/" + String(chapter).padStart(2, "0") + ".mp3";
 
   async function loadBook(number) {
-    if (!cache.has(number)) {
-      const response = await fetch("/data/bible-json/" + fileName(number), { cache: "force-cache" });
-      if (!response.ok) throw new Error("Unable to load the Bible data (" + response.status + ").");
-      const data = await response.json();
-      if (!Array.isArray(data.chapters)) throw new Error("The Bible data file has an unexpected format.");
-      cache.set(number, data);
+    if (cache.has(number)) return cache.get(number);
+    if (!pendingLoads.has(number)) {
+      const request = (async () => {
+        const response = await fetch("/data/bible-json/" + fileName(number), { cache: "force-cache" });
+        if (!response.ok) throw new Error("Unable to load the Bible data (" + response.status + ").");
+        const data = await response.json();
+        if (!Array.isArray(data.chapters)) throw new Error("The Bible data file has an unexpected format.");
+        cache.set(number, data);
+        return data;
+      })();
+      pendingLoads.set(number, request);
+      request.finally(() => pendingLoads.delete(number)).catch(() => {});
     }
-    return cache.get(number);
+    return pendingLoads.get(number);
   }
 
   function appendVerseText(container, value) {
@@ -133,10 +142,6 @@
     next.disabled = book.bookNo === 66 && chapterNumber === book.chapters.length;
     status.hidden = true;
     updateAudio(book, chapterNumber);
-    const url = new URL(window.location.href);
-    url.searchParams.set("book", books[book.bookNo - 1]);
-    url.searchParams.set("chapter", String(chapterNumber));
-    history.replaceState({ book: book.bookNo, chapter: chapterNumber }, "", url);
     updateLibrarySelection(book.bookNo, chapterNumber);
   }
 
@@ -181,14 +186,24 @@
     player.dataset.audioState = "unavailable";
   });
 
-  async function showChapter(bookNumber, chapterNumber, scroll = true) {
+  async function showChapter(bookNumber, chapterNumber, scroll = true, historyMode = "push") {
     const version = ++requestVersion;
+    requestedBookNumber = bookNumber;
+    requestedChapterNumber = chapterNumber;
+    if (historyMode !== "none") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("book", books[bookNumber - 1]);
+      url.searchParams.set("chapter", String(chapterNumber));
+      history[historyMode === "replace" ? "replaceState" : "pushState"]({ book: bookNumber, chapter: chapterNumber }, "", url);
+    }
     status.hidden = false;
     status.textContent = "Loading Scripture…";
     try {
       const book = await loadBook(bookNumber);
       if (version !== requestVersion) return;
       const validChapter = Math.min(Math.max(1, chapterNumber), book.chapters.length);
+      requestedBookNumber = bookNumber;
+      requestedChapterNumber = validChapter;
       render(book, validChapter);
       if (scroll) window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (error) {
@@ -199,19 +214,28 @@
   }
 
   async function moveChapter(direction) {
-    if (!currentBook) return;
-    let bookNumber = currentBook.bookNo;
-    let chapterNumber = currentChapter + direction;
-    if (chapterNumber < 1 && bookNumber > 1) {
-      bookNumber -= 1;
-      const prior = await loadBook(bookNumber);
-      chapterNumber = prior.chapters.length;
-    } else if (chapterNumber > currentBook.chapters.length && bookNumber < 66) {
-      bookNumber += 1;
-      chapterNumber = 1;
+    const bookNumber = requestedBookNumber ?? currentBook?.bookNo;
+    if (!bookNumber) return;
+    let targetBook = bookNumber;
+    let targetChapter = requestedChapterNumber + direction;
+    const version = requestVersion;
+    if (targetChapter < 1 && targetBook > 1) {
+      targetBook -= 1;
+      try {
+        const prior = await loadBook(targetBook);
+        if (version !== requestVersion) return;
+        targetChapter = prior.chapters.length;
+      } catch (error) {
+        status.hidden = false;
+        status.textContent = "The chapter could not be loaded. " + error.message;
+        return;
+      }
+    } else if (targetChapter > (currentBook?.bookNo === targetBook ? currentBook.chapters.length : 0) && targetBook < 66) {
+      targetBook += 1;
+      targetChapter = 1;
     }
-    if (bookNumber < 1 || bookNumber > 66) return;
-    await showChapter(bookNumber, chapterNumber);
+    if (targetBook < 1 || targetBook > 66) return;
+    await showChapter(targetBook, targetChapter);
   }
 
   books.forEach((slug, index) => bookSelect.add(new Option(displayName(slug), String(index + 1))));
@@ -241,13 +265,13 @@
     const url = new URL(window.location.href);
     const slug = (url.searchParams.get("book") || "genesis").toLowerCase();
     const index = books.indexOf(slug);
-    showChapter(index < 0 ? 1 : index + 1, Number(url.searchParams.get("chapter")) || 1, false);
+    showChapter(index < 0 ? 1 : index + 1, Number(url.searchParams.get("chapter")) || 1, false, "none");
   });
 
   const initialUrl = new URL(window.location.href);
   const initialSlug = (initialUrl.searchParams.get("book") || "genesis").toLowerCase();
   const initialIndex = books.indexOf(initialSlug);
-  showChapter(initialIndex < 0 ? 1 : initialIndex + 1, Number(initialUrl.searchParams.get("chapter")) || 1, false);
+  showChapter(initialIndex < 0 ? 1 : initialIndex + 1, Number(initialUrl.searchParams.get("chapter")) || 1, false, "replace");
   }
 
   if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
