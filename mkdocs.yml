@@ -13,8 +13,8 @@ extra_css:
   - stylesheets/scripture-audio-library.css?v=20261227-01
 
 extra_javascript:
-  - javascripts/bible-reader.js
-  - javascripts/chapter-audio-reading.js?v=20261227-11
+  - javascripts/bible-reader.js?v=20261227-01
+  - javascripts/chapter-audio-reading.js?v=20261227-12
   - javascripts/chapter-markdown-generator.js?v=20261224-20
   - javascripts/markdown-viewer.js?v=20261224-29
   - javascripts/mobile-navigation.js?v=20261225-04
