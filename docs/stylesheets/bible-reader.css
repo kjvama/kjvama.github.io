@@ -604,3 +604,12 @@
     margin-bottom: .55rem;
   }
 }
+
+
+/* Match the subtle chapter abbreviation used by Chapter Audio Reading. */
+#kjv-passage-heading .kjv-heading-abbreviation,
+#kjv-passage-heading-bottom .kjv-heading-abbreviation {
+  color: var(--md-default-fg-color--light);
+  opacity: .65;
+  margin-inline: .12em;
+}
