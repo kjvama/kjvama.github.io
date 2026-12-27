@@ -19,11 +19,25 @@ Read a complete chapter from the King James Bible while listening to its audio r
   </div>
   <section class="chapter-audio-library" aria-labelledby="chapter-audio-library-heading">
     <h2 id="chapter-audio-library-heading">Available Audio Recordings</h2>
-    <nav id="chapter-audio-library" aria-label="Available chapter recordings">
-      <a href="?book=genesis&amp;chapter=1" data-book="1" data-chapter="1">Genesis ch.1</a>
-      <a href="?book=malachi&amp;chapter=4" data-book="39" data-chapter="4">Malachi ch.4</a>
-      <a href="?book=ephesians&amp;chapter=2" data-book="49" data-chapter="2">Ephesians ch.2</a>
-    </nav>
+    <table id="chapter-audio-library" aria-label="Available chapter recordings">
+      <thead>
+        <tr><th scope="col">Book</th><th scope="col">Chapters</th></tr>
+      </thead>
+      <tbody>
+        <tr data-book-row="1">
+          <th scope="row">Genesis</th>
+          <td><a href="?book=genesis&amp;chapter=1" data-book="1" data-chapter="1" aria-label="Genesis chapter 1">1</a></td>
+        </tr>
+        <tr data-book-row="39">
+          <th scope="row">Malachi</th>
+          <td><a href="?book=malachi&amp;chapter=4" data-book="39" data-chapter="4" aria-label="Malachi chapter 4">4</a></td>
+        </tr>
+        <tr data-book-row="49">
+          <th scope="row">Ephesians</th>
+          <td><a href="?book=ephesians&amp;chapter=2" data-book="49" data-chapter="2" aria-label="Ephesians chapter 2">2</a></td>
+        </tr>
+      </tbody>
+    </table>
   </section>
   <p id="chapter-audio-status" role="status" aria-live="polite">Loading Scripture…</p>
   <h2 id="chapter-audio-heading">Genesis ch.1</h2>
