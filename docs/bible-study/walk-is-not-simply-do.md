@@ -381,6 +381,14 @@ Our religious efforts cannot purchase salvation. Our Christian walk should be un
 
 ## 7. Abiding in Christ
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 7: Abiding in Christ">
+    <source src="/resources/audio/bible-study/walk-is-not-simply-do/07-abiding-in-christ.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 John 15:7 is an important passage for understanding ABIDE:
 
 > If ye abide in me, and my words abide in you, ye shall ask what ye will, and it shall be done unto you.
