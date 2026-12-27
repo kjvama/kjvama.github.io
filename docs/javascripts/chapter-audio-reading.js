@@ -111,15 +111,8 @@
       passage.append(note);
     }
 
-    const renderChapterHeading = (element) => {
-       element.replaceChildren(
-         document.createTextNode(book.bookName + " "),
-         Object.assign(document.createElement("span"), { className: "kjv-heading-abbreviation", textContent: "ch." }),
-         document.createTextNode(" " + chapterNumber)
-       );
-     };
-     renderChapterHeading(heading);
-     if (bottomHeading) renderChapterHeading(bottomHeading);
+    heading.textContent = book.bookName + " ch." + chapterNumber;
+     if (bottomHeading) bottomHeading.textContent = heading.textContent;
     bookSelect.value = String(book.bookNo);
     chapterSelect.replaceChildren();
     book.chapters.forEach(item => chapterSelect.add(new Option("Chapter " + item.chapterNo, String(item.chapterNo))));
