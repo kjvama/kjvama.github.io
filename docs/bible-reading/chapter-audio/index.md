@@ -37,6 +37,10 @@ Read a complete chapter from the King James Bible while listening to its audio r
           <th scope="row">Ephesians</th>
           <td><a href="?book=ephesians&amp;chapter=2" data-book="49" data-chapter="2" aria-label="Ephesians chapter 2">2</a></td>
         </tr>
+        <tr data-book-row="43">
+          <th scope="row">John</th>
+          <td><a href="?book=john&amp;chapter=1" data-book="43" data-chapter="1" aria-label="John chapter 1">1</a></td>
+        </tr>
       </tbody>
       </table>
     </div>
