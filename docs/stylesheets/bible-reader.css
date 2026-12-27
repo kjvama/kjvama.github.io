@@ -419,8 +419,8 @@
    Only vertical padding changes; text wrapping and word spacing remain untouched. */
 #kjv-passage .kjv-verse {
   box-sizing: border-box;
-  padding-top: .6em;
-  padding-bottom: .6em;
+  padding-top: .25em;
+  padding-bottom: .25em;
 }
 
 /* The selected verse gets additional inner breathing room and outer separation. */
