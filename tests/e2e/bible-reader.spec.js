@@ -83,7 +83,7 @@ test.describe("KJVAMA Bible Reader", () => {
 
   test("loads the requested chapter and highlights the requested verse", async ({ page }) => {
     await page.goto(`${readingPath}?book=matthew&chapter=8&verse=13`);
-    await expect(page.locator("#kjv-passage-heading")).toHaveText("Matthew 8");
+    await expect(page.locator("#kjv-passage-heading")).toHaveText("Matthew ch.8");
     await expect(page.locator("#kjv-passage .kjv-verse")).not.toHaveCount(0);
 
     const selectedVerse = page.locator("#kjv-passage .kjv-verse-highlight");
@@ -235,7 +235,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
 
   test("Reader queues a chapter and opens that chapter in History Builder", async ({ page, context }) => {
     await page.goto(`${readingPath}?book=genesis&chapter=1&verse=1`);
-    await expect(page.locator("#kjv-passage-heading")).toHaveText("Genesis 1");
+    await expect(page.locator("#kjv-passage-heading")).toHaveText("Genesis ch.1");
     await page.locator("#kjv-history-builder-add").click();
 
     const queuedChapter = page.locator("#kjv-history-builder-list button");
