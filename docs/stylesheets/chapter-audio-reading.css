@@ -67,24 +67,41 @@ body:has(#kjv-chapter-audio) .md-footer-meta__inner {
 }
 
 
-/* Available chapter recordings: vertically scrollable Book / Chapters table. */
-#kjv-chapter-audio .chapter-audio-library { margin: 1rem 0 1.5rem; min-width: 0; }
+/* Available chapter recordings: full-width, discreet vertical scrolling table. */
+#kjv-chapter-audio .chapter-audio-library {
+  width: 100%;
+  min-width: 0;
+  margin: 1rem 0 1.5rem;
+}
 #chapter-audio-library-heading { margin: 0 0 .55rem; font-size: .95rem; font-weight: 700; }
 #kjv-chapter-audio .chapter-audio-library-scroll {
   box-sizing: border-box;
+  display: block;
   width: 100%;
   max-width: 100%;
   min-width: 0;
   height: 16.25rem;
   overflow-y: auto;
   overflow-x: hidden;
-  overscroll-behavior-y: contain;
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: .35rem;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+#kjv-chapter-audio .chapter-audio-library-scroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 #chapter-audio-library {
-  width: 100%;
+  display: table !important;
+  box-sizing: border-box;
+  width: 100% !important;
+  min-width: 100%;
   max-width: 100%;
+  margin: 0 !important;
   table-layout: fixed;
   border-collapse: separate;
   border-spacing: 0;
