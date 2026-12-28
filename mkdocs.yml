@@ -9,7 +9,7 @@ extra_css:
   - stylesheets/bible-reader.css?v=20261227-12
   - stylesheets/chapter-audio-reading.css?v=20261228-05
   - stylesheets/chapter-markdown-tools.css?v=20261227-02
-  - stylesheets/content-boxes.css?v=20261227-01
+  - stylesheets/content-boxes.css?v=20261229-01
   - stylesheets/scripture-audio-library.css?v=20261227-01
 
 extra_javascript:
@@ -18,7 +18,7 @@ extra_javascript:
   - javascripts/chapter-markdown-generator.js?v=20261224-20
   - javascripts/markdown-viewer.js?v=20261224-29
   - javascripts/mobile-navigation.js?v=20261225-04
-  - javascripts/content-boxes.js?v=20261227-01
+  - javascripts/content-boxes.js?v=20261229-01
   - javascripts/scripture-audio-library.js?v=20261227-01
 
 theme:
