@@ -191,6 +191,12 @@ Ephesians 2:12–18은 이스라엘과 이방인, 그리고 그리스도 사이�
       <p><sup>17</sup> And came and preached peace to you which were afar off, and to them that were nigh.</p>
       <p><sup>18</sup> For through him we both have access by one Spirit unto the Father.</p>
     </div>
+    <div class="scripture-block__audio">
+      <p class="scripture-block__audio-label">Listen to this passage</p>
+      <audio controls preload="metadata" style="width: 100%; max-width: 32rem;">
+        <source src="/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
+      </audio>
+    </div>
   </div>
 </details>
 
