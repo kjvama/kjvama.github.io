@@ -101,7 +101,11 @@
   }
 
   document.addEventListener("click", (event) => {
-    if (event.target.closest(".scripture-block__reader-link")) event.stopPropagation();
+    const link = event.target.closest(".scripture-block__reader-link");
+    if (!link) return;
+    event.preventDefault();
+    event.stopPropagation();
+    window.location.assign(link.href);
   }, true);
 
 })();
