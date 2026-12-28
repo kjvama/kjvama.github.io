@@ -4,6 +4,8 @@ This library provides reusable Scripture audio blocks for KJVAMA articles and st
 
 Each block includes its Scripture reference, audio player, and site-relative MP3 path. Keep the original audio file in the repository so copied blocks continue to work.
 
+The Scripture reference in the block heading is also used by KJVAMA's automatic Bible Reader link. Keep the heading in the `KJV Scripture · Book Chapter:Verse` format (for example, `KJV Scripture · Ephesians 2:12–18`). KJVAMA adds the Bible Reader icon automatically; do not add a separate link or button to the copied HTML. The icon opens the English KJV Bible Reader at the first verse in the reference range. Its tooltip reads: `Open this passage in the Bible Reader.`
+
 ## Ephesians 2:12–18
 
 <details class="admonition tip scripture-block" open data-pinned="true">
