@@ -1,8 +1,8 @@
 # WALK는 단순히 DO가 아니다
 
 <div style="display: flex; justify-content: flex-end; gap: 0.4rem; margin: 0.25rem 0 1.25rem;" aria-label="Language selection">
-  <a href="../walk-is-not-simply-do.md" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 999px; color: var(--md-default-fg-color); font-size: 0.8rem; text-decoration: none;">EN</a>
-  <span aria-current="page" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-primary-fg-color); border-radius: 999px; background: var(--md-primary-fg-color); color: white; font-size: 0.8rem; font-weight: 600;">한국어</span>
+  <a href="/bible-study/walk-is-not-simply-do/" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 999px; color: var(--md-default-fg-color); font-size: 0.8rem; text-decoration: none;">English</a>
+  <span aria-current="page" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-primary-fg-color); border-radius: 999px; background: var(--md-primary-fg-color); color: white; font-size: 0.8rem; font-weight: 600;">Korean</span>
 </div>
 
 <div style="border: 1px solid var(--md-default-fg-color--lightest); border-radius: 0.5rem; padding: 1rem; margin: 1rem 0;" markdown="1">
