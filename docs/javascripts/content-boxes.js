@@ -4,6 +4,7 @@
   // A pinned Scripture Block is always expanded. Capture the summary activation
   // before the browser's native <details> toggle behavior runs.
   document.addEventListener("click", (event) => {
+    if (event.target.closest(".scripture-block__reader-link")) return;
     const summary = event.target.closest("summary");
     const details = summary && summary.parentElement;
 
