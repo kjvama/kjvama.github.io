@@ -1,13 +1,13 @@
-WALK Is Not Simply DO
+# WALK Is Not Simply DO
 
-The key scriptures for this study are John chapter fifteen, verses one through seven; Second John, chapter one, verse nine; and Second Corinthians, chapter five, verse seven.
+이 공부의 핵심 성경 구절은 요한복음 15장 1절부터 7절까지, 요한이서 1장 9절, 그리고 고린도후서 5장 7절입니다.
 
-The subject of this study is the relationship between DO, ABIDE, and WALK.
+이 공부의 주제는 **DO, ABIDE, WALK의 관계**입니다.
 
-WALK is not simply DO. It is DO with ABIDE.
+**WALK는 단순히 DO를 하는 것이 아닙니다. ABIDE와 함께하는 DO입니다.**
 
-The purpose of this study is to explore how different passages of Scripture can be connected through meditation, careful reading, and practical application.
+이 공부의 목적은 묵상과 주의 깊은 성경 읽기, 그리고 실제적인 적용을 통해 서로 다른 성경 구절들이 어떻게 연결될 수 있는지 살펴보는 것입니다.
 
-The goal is not simply to accumulate biblical knowledge or engage in theological debate. It is to develop the ability to read Scripture, recognize meaningful connections, discern their significance, and apply what we learn to our Christian walk.
+목표는 단순히 성경 지식을 쌓거나 신학적인 논쟁을 하는 데 있지 않습니다. 성경을 읽고, 그 안에서 의미 있는 연결점을 발견하며, 그 의미를 분별하고, 배운 내용을 그리스도인의 삶에 적용하는 능력을 기르는 것입니다.
 
-The central theme of this study is the relationship between DO, ABIDE, and WALK.
+이 공부의 중심 주제는 **DO, ABIDE, WALK의 관계**입니다.
