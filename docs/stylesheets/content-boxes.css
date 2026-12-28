@@ -123,7 +123,26 @@
 }
 
 
-/* Bible Reader shortcut: sits between the reference title and disclosure chevron. */
+/* Bible Reader shortcut.
+   Standard collapsible references use absolute positioning so the icon sits
+   immediately before Material's disclosure chevron. Pinned Scripture Blocks
+   keep their existing flex layout and place the icon at the far right. */
+.md-typeset details:not(.scripture-block) > summary {
+  position: relative;
+  padding-right: 4.5rem;
+}
+
+.md-typeset details:not(.scripture-block) > summary .scripture-block__reader-link {
+  position: absolute;
+  top: 50%;
+  right: 2.15rem;
+  transform: translateY(-50%);
+}
+
+.md-typeset details.scripture-block > summary .scripture-block__reader-link {
+  margin-left: auto;
+}
+
 .md-typeset details > summary .scripture-block__reader-link {
   display: inline-flex;
   align-items: center;
@@ -131,7 +150,6 @@
   flex: 0 0 1.9rem;
   width: 1.9rem;
   height: 1.9rem;
-  margin-left: auto;
   padding: .25rem;
   border-radius: 50%;
   color: #2878e8;
