@@ -121,3 +121,49 @@
     padding: .75rem;
   }
 }
+
+
+/* Bible Reader shortcut: sits between the reference title and disclosure chevron. */
+.md-typeset details > summary .scripture-block__reader-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 1.9rem;
+  width: 1.9rem;
+  height: 1.9rem;
+  margin-left: auto;
+  padding: .25rem;
+  border-radius: 50%;
+  color: #2878e8;
+  text-decoration: none;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.md-typeset details > summary .scripture-block__reader-link:hover,
+.md-typeset details > summary .scripture-block__reader-link:focus-visible {
+  background: rgb(40 120 232 / 12%);
+  color: #1762c4;
+  outline: none;
+}
+
+.md-typeset details > summary .scripture-block__reader-link svg {
+  display: block;
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details > summary .scripture-block__reader-link {
+  color: #83b5ff;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details > summary .scripture-block__reader-link:hover,
+[data-md-color-scheme="slate"] .md-typeset details > summary .scripture-block__reader-link:focus-visible {
+  background: rgb(131 181 255 / 14%);
+  color: #b4d2ff;
+}
