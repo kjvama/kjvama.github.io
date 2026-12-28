@@ -38,7 +38,7 @@ The Scripture reference in the block heading is also used by KJVAMA's automatic 
 
 Copy the complete HTML below and paste it into the Markdown source of another KJVAMA page. The copied block includes the full passage and its audio player.
 
- ```html {#ephesians-2-12-18-block}
+```{.html #ephesians-2-12-18-block}
 <details class="admonition tip scripture-block" open data-pinned="true">
   <summary>KJV Scripture · Ephesians 2:12–18</summary>
   <div class="scripture-block__content">
