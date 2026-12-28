@@ -1,8 +1,8 @@
 # WALK Is Not Simply DO
 
 <div style="display: flex; justify-content: flex-end; gap: 0.4rem; margin: 0.25rem 0 1.25rem;" aria-label="Language selection">
-  <span aria-current="page" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-primary-fg-color); border-radius: 999px; background: var(--md-primary-fg-color); color: white; font-size: 0.8rem; font-weight: 600;">EN</span>
-  <a href="ko/walk-is-not-simply-do.md" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 999px; color: var(--md-default-fg-color); font-size: 0.8rem; text-decoration: none;">한국어</a>
+  <span aria-current="page" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-primary-fg-color); border-radius: 999px; background: var(--md-primary-fg-color); color: white; font-size: 0.8rem; font-weight: 600;">English</span>
+  <a href="/bible-study/ko/walk-is-not-simply-do/" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 999px; color: var(--md-default-fg-color); font-size: 0.8rem; text-decoration: none;">Korean</a>
 </div>
 
 <div style="margin: 1rem 0 1.5rem;">
