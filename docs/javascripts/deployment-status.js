@@ -6,6 +6,53 @@
   const SUCCESS_DISPLAY_MS = 5 * 60 * 1000;
   const POLL_INTERVAL_MS = 60 * 1000;
 
+  const style = document.createElement("style");
+  style.textContent = `
+    .kjvama-deployment-status {
+      position: sticky;
+      top: var(--md-header-height, 2.4rem);
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.45rem;
+      padding: 0.55rem 1rem;
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+    }
+    .kjvama-deployment-status[hidden] {
+      display: none;
+    }
+    .kjvama-deployment-status[data-state="deploying"] {
+      color: #664600;
+      background: #fff0c2;
+    }
+    .kjvama-deployment-status[data-state="success"] {
+      color: #14532d;
+      background: #dcfce7;
+    }
+    .kjvama-deployment-status[data-state="failure"] {
+      color: #7f1d1d;
+      background: #fee2e2;
+    }
+    [data-md-color-scheme="slate"] .kjvama-deployment-status[data-state="deploying"] {
+      color: #ffe6a3;
+      background: #594313;
+    }
+    [data-md-color-scheme="slate"] .kjvama-deployment-status[data-state="success"] {
+      color: #bbf7d0;
+      background: #123b27;
+    }
+    [data-md-color-scheme="slate"] .kjvama-deployment-status[data-state="failure"] {
+      color: #fecaca;
+      background: #4b1d1d;
+    }
+  `;
+  document.head.appendChild(style);
+
   let banner;
   let requestInProgress = false;
 
