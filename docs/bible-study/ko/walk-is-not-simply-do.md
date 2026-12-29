@@ -163,7 +163,7 @@ Psalm 14:5에는 다음과 같은 표현이 나온다.
   > There were they in great fear: for God is in the generation of the righteous.
 </details>
 
-**the generation of the righteous**, 즉 의로운 세대라는 표현은 의로운 공동체라는 개념을 생각하게 한다.
+**the generation of the righteous**, 즉 의로운 자의 세대라는 표현은 의로운 공동체라는 개념을 생각하게 한다.
 
 이제 John 10:9에서 예수님께서 하신 말씀을 살펴보자.
 
@@ -200,13 +200,13 @@ Ephesians 2:12–18은 이스라엘과 이방인, 그리고 그리스도 사이�
   </div>
 </details>
 
-Ephesians 2:12은 그리스도 밖에 있었고, 이스라엘 공동체에서 제외되었으며, 약속의 언약들에 대해서는 낯선 사람들이었던 이방인들의 이전 상태를 설명한다. 그들에게는 소망도 없었고 세상에서 하나님도 없었다.
+Ephesians 2:12은 그리스도 밖에 있었고, 이스라엘 연방 밖에 있던 외인들이며, 약속의 언약들에서 분리된 낯선 자들, 즉 이방인들의 이전 상태를 설명한다. 그들에게는 소망도 없었고 세상에서 하나님도 없었다.
 
 그러나 13절은 이렇게 말씀한다.
 
 > But now in Christ Jesus ye who sometimes were far off are made nigh by the blood of Christ.
 
-그리스도를 통해 한때 멀리 있던 사람들이 가까워졌다.
+그리스도를 통해 한때 멀리 떨어져 있던 사람들이 그리스도 예수님 안에서 그리스도의 피로 가까워졌다.
 
 이어지는 Ephesians 2:14–18은 그리스도께서 어떻게 유대인과 이방인 사이에 화평을 이루셨는지 설명한다. 그분은 두 부류를 한 몸으로 함께하시고, 양쪽 모두에게 아버지께 나아갈 길을 주셨다.
 
@@ -236,7 +236,7 @@ Romans 15:4은 이전에 기록된 것들이 우리의 배움을 위해 기록�
   > For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.
 </details>
 
-Second Timothy 3:16–17도 모든 성경이 하나님의 영감으로 주어졌으며 교리와 책망과 바로잡음과 의로 교육하기에 유익하다고 설명한다.
+Second Timothy 3:16–17도 모든 성경기록은 하나님의 영감에 의해 주어진 것으로 교리와 책망과 바로잡음과 의로 교육하기에 유익하다고 설명한다.
 
 <details markdown="1">
   <summary>Read Second Timothy 3:16–17</summary>
