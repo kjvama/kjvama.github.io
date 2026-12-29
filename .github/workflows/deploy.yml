@@ -30,7 +30,7 @@ jobs:
           python -m pip install -r requirements.txt
       - name: Update copyright year
         run: |
-          YEAR="$(date -u +%Y)"
+          YEAR="$(TZ=Asia/Seoul date +%Y)"
           sed -i -E "s/(&copy; )[0-9]{4}/\\1${YEAR}/" mkdocs.yml
       - name: Build MkDocs site
         run: python -m mkdocs build --strict
