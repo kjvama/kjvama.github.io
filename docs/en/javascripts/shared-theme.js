@@ -1,6 +1,5 @@
 (() => {
   "use strict";
-
   const themeKey = "solutionama-theme";
 
   function syncSharedTheme() {
@@ -36,8 +35,10 @@
   }
 
   function currentDocumentPath() {
-    let path = window.location.pathname.replace(/^\\/(en|ko)(?=\\/|$)/, "/");
-    path = path.replace(/index\\.html$/, "");
+    let path = window.location.pathname;
+    if (path === "/en" || path.startsWith("/en/")) path = path.slice(3) || "/";
+    else if (path === "/ko" || path.startsWith("/ko/")) path = path.slice(3) || "/";
+    if (path.endsWith("index.html")) path = path.slice(0, -"index.html".length);
     if (!path.startsWith("/")) path = "/" + path;
     if (!path.endsWith("/")) path += "/";
     return path;
@@ -45,9 +46,8 @@
 
   function renderLanguageSwitches() {
     addStyles();
-    const isKorean = /^\\/ko(?:\\/|$)/.test(window.location.pathname);
+    const isKorean = window.location.pathname === "/ko" || window.location.pathname.startsWith("/ko/");
     document.documentElement.lang = isKorean ? "ko" : "en";
-
     const header = document.querySelector(".md-header__inner");
     if (header) {
       let nav = header.querySelector(".site-header-language-switch");
@@ -84,7 +84,6 @@
     syncSharedTheme();
     renderLanguageSwitches();
   }
-
   if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
     document$.subscribe(update);
   } else if (document.readyState === "loading") {
