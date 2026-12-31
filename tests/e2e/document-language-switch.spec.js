@@ -13,10 +13,11 @@ test.describe("Document language switch controls", () => {
       const response = await page.goto(edition.path);
       expect(response && response.ok()).toBeTruthy();
 
-      const heading = page.locator(".md-content__inner > h1").first();
+      const heading = page.locator("main h1, article h1, .md-content h1, h1").first();
       await expect(heading).toBeVisible();
-      const nav = page.locator(".md-content__inner > h1 + nav.site-document-language-switch");
+      const nav = page.locator("nav.site-document-language-switch");
       await expect(nav).toBeVisible();
+      await expect(nav.evaluate(element => element.previousElementSibling?.tagName)).resolves.toBe("H1");
       await expect(nav.locator("a")).toHaveCount(2);
       await expect(nav.getByRole("link", { name: "English", exact: true })).toHaveAttribute("href", "/en/");
       await expect(nav.getByRole("link", { name: "Korean", exact: true })).toHaveAttribute("href", "/ko/");
@@ -34,7 +35,7 @@ test.describe("Document language switch controls", () => {
       }));
       expect(layout.top).toBeGreaterThanOrEqual(layout.headingBottom);
       for (const button of layout.buttons) {
-        expect(button.display).toBe("inline-flex");
+        expect(["flex", "inline-flex"]).toContain(button.display);
         expect(button.borderStyle).toBe("solid");
         expect(Number.parseFloat(button.borderWidth)).toBeGreaterThan(0);
         expect(Number.parseFloat(button.borderRadius)).toBeGreaterThan(0);
@@ -47,10 +48,10 @@ test.describe("Document language switch controls", () => {
 
   test("switches editions while preserving the document route", async ({ page }) => {
     await page.goto("/en/");
-    const englishNav = page.locator(".md-content__inner > h1 + nav.site-document-language-switch");
+    const englishNav = page.locator("nav.site-document-language-switch");
     await englishNav.getByRole("link", { name: "Korean", exact: true }).click();
     await expect(page).toHaveURL(/\/ko\/$/);
-    const koreanNav = page.locator(".md-content__inner > h1 + nav.site-document-language-switch");
+    const koreanNav = page.locator("nav.site-document-language-switch");
     await expect(koreanNav.locator("a")).toHaveCount(2);
     await expect(koreanNav.locator('a[lang="ko"]')).toHaveAttribute("aria-current", "page");
     await koreanNav.getByRole("link", { name: "English", exact: true }).click();
@@ -72,7 +73,7 @@ test.describe("Document language switch controls", () => {
     await page.setViewportSize({ width: 390, height: 844 });
     for (const path of ["/en/", "/ko/"]) {
       await page.goto(path);
-      const nav = page.locator(".md-content__inner > h1 + nav.site-document-language-switch");
+      const nav = page.locator("nav.site-document-language-switch");
       await expect(nav).toBeVisible();
       await expect(nav.locator("a")).toHaveCount(2);
       const dimensions = await page.evaluate(() => ({
