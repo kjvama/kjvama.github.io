@@ -22,7 +22,7 @@
   function updateBuilderLink(text,label){
     if(!builderLink)return;
     const reference=findChapterReference(text,label);
-    const url=new URL("/bible-reading/bible-reading-history-builder/",window.location.origin);
+    const url=new URL((window.location.pathname.startsWith("/ko/")?"/ko":"/en")+"/bible-reading/bible-reading-history-builder/",window.location.origin);
     if(reference&&Number.isInteger(reference.chapter)&&reference.chapter>0){
       url.searchParams.set("book",reference.book);
       url.searchParams.set("chapter",String(reference.chapter));
