@@ -10,6 +10,7 @@ test.describe("Document language switch controls", () => {
     test(`${edition.language} document shows two separate language buttons beneath its title`, async ({ page }) => {
       const pageErrors = [];
       page.on("pageerror", error => pageErrors.push(error.message));
+      await page.setViewportSize({ width: 1440, height: 1000 });
       const response = await page.goto(edition.path);
       expect(response && response.ok()).toBeTruthy();
 
@@ -43,6 +44,7 @@ test.describe("Document language switch controls", () => {
         expect(button.width).toBeGreaterThan(40);
       }
       expect(pageErrors).toEqual([]);
+      await page.screenshot({ path: `test-results/desktop-${edition.code}-language-switch.png`, fullPage: false });
     });
   }
 
