@@ -3,7 +3,7 @@
 const lang=()=>location.pathname.startsWith("/ko/")?"ko":"en";
 const rel=()=>location.pathname.replace(/^\/(en|ko)(?=\/)/,"")||"/";
 function header(){
- const h=document.querySelector(".md-header__inner"); if(!h)return;
+ const h=document.querySelector(".md-header__inner");if(!h)return;
  let n=h.querySelector(".site-language-switch");
  if(!n){n=document.createElement("nav");n.className="site-language-switch";n.setAttribute("aria-label","Language");n.style.cssText="display:flex;align-items:center;gap:.55rem;margin-left:auto;padding:0 .75rem;font-size:.78rem;white-space:nowrap";h.append(n);}
  const e=document.createElement("a"),s=document.createElement("span"),k=document.createElement("a");
@@ -12,8 +12,11 @@ function header(){
 }
 function documentSwitch(){
  const c=document.querySelector(".md-content__inner"),h=c&&c.querySelector(":scope > h1");if(!c||!h)return;
- let n=c.querySelector(":scope > .document-language-switch");
- if(!n){n=document.createElement("nav");n.className="document-language-switch";n.setAttribute("aria-label","Language selection");n.style.cssText="display:flex;align-items:center;gap:.55rem;margin:-.35rem 0 1.25rem;font-size:.78rem";h.insertAdjacentElement("afterend",n);}
+ let n=c.querySelector('[aria-label="Language selection"]');
+ if(!n){n=document.createElement("nav");n.setAttribute("aria-label","Language selection");}
+ n.classList.add("document-language-switch");
+ n.style.cssText="display:flex;align-items:center;gap:.55rem;margin:-.35rem 0 1.25rem;font-size:.78rem";
+ if(h.nextElementSibling!==n)h.insertAdjacentElement("afterend",n);
  const e=document.createElement("a"),s=document.createElement("span"),k=document.createElement("a");
  e.href="/en"+rel();e.lang="en";e.textContent="English";s.textContent="|";s.setAttribute("aria-hidden","true");k.href="/ko"+rel();k.lang="ko";k.textContent="Korean";
  (lang()==="en"?e:k).setAttribute("aria-current","page");n.replaceChildren(e,s,k);
