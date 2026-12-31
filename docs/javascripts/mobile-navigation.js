@@ -27,6 +27,19 @@
     else ko.setAttribute("aria-current", "page");
     nav.append(en, separator, ko);
     header.append(nav);
+    updateDocumentLanguageSwitches();
+  }
+
+  function updateDocumentLanguageSwitches() {
+    const currentPath = window.location.pathname;
+    const relativePath = currentPath.replace(/^\\/(en|ko)(?=\\/)/, "") || "/";
+    document.querySelectorAll('[aria-label="Language selection"]').forEach((group) => {
+      group.querySelectorAll("a").forEach((link) => {
+        const label = link.textContent.trim().toLowerCase();
+        if (label === "english") link.href = "/en" + relativePath;
+        if (label === "korean") link.href = "/ko" + relativePath;
+      });
+    });
   }
 
   function addMobileNavigation() {
@@ -94,7 +107,10 @@
   }
 
   if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
-    document$.subscribe(addLanguageSwitch);
+    document$.subscribe(() => {
+      addLanguageSwitch();
+      updateDocumentLanguageSwitches();
+    });
   }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", addMobileNavigation, { once: true });
