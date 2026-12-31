@@ -4,10 +4,10 @@
 
 <div id="kjv-reader" class="kjv-reader-shell">
   <section class="kjv-builder-filter" aria-label="성경 장 선택">
-    <select id="kjv-search-testament" aria-label="성경 구분"><option value="all">구약 및 신약</option><option value="ot">구약</option><option value="nt">신약</option></select>
+    <select id="kjv-search-testament" aria-label="성경 구분"><option value="all">Old & New Testament</option><option value="ot">Old Testament</option><option value="nt">New Testament</option></select>
     <div class="kjv-reader-book-field"><select id="kjv-search-book" aria-label="성경" aria-describedby="kjv-reader-book-hint"><option value="all">모든 성경</option></select><p id="kjv-reader-book-hint" class="kjv-reader-book-hint">&#42; 먼저 읽을 성경을 선택하세요.</p></div>
     <select id="kjv-search-chapter" aria-label="장"><option value="1">1장</option></select>
-    <button id="kjv-search-button" type="button">검색</button>
+    <button id="kjv-search-button" type="button">Search</button>
   </section>
   <div class="kjv-reader-font-toolbar" aria-label="본문 글자 크기"><button id="kjv-font-down" type="button" aria-label="글자 크기 줄이기">A−</button><span id="kjv-font-value">145%</span><button id="kjv-font-up" type="button" aria-label="글자 크기 키우기">A+</button></div>
   <div class="kjv-reader-internal-controls" hidden><select id="kjv-book" aria-label="현재 성경"></select><select id="kjv-chapter" aria-label="현재 장"></select><input id="kjv-search-input" type="search"><p id="kjv-search-status" role="status" aria-live="polite"></p><div id="kjv-search-results"></div></div>
