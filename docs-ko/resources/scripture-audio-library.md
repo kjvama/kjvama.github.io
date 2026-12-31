@@ -23,7 +23,7 @@
     <div class="scripture-block__audio">
       <p class="scripture-block__audio-label">이 본문 듣기</p>
       <audio controls preload="metadata" style="width: 100%; max-width: 32rem;">
-        <source src="/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
+        <source src="/en/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
       </audio>
     </div>
@@ -32,6 +32,6 @@
 
 **사용 위치:** [WALK는 단순히 DO가 아니다](../bible-study/walk-is-not-simply-do.md)
 
-**오디오 파일:** `resources/audio/scripture/ephesians-2-12-18.mp3`
+**오디오 파일:** `/en/resources/audio/scripture/ephesians-2-12-18.mp3`
 
 추가 성경 본문 녹음은 준비되는 대로 같은 재사용 형식으로 추가합니다.
