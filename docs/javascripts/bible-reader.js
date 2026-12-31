@@ -4,7 +4,7 @@
   // MkDocs Material keeps the page shell alive during instant navigation.
   // Initialize the reader whenever its page content is inserted.
   function initializeReaderPage() {
-  const DATA_ROOT = "/data/bible-json/";
+  const DATA_ROOT = "/en/data/bible-json/";
   const books = [
     "genesis","exodus","leviticus","numbers","deuteronomy","joshua","judges","ruth",
     "1-samuel","2-samuel","1-kings","2-kings","1-chronicles","2-chronicles","ezra","nehemiah","esther",
@@ -652,7 +652,7 @@
   }
 
   function openHistoryBuilder(bookNumber, chapterNumber) {
-    const builderUrl = new URL("/bible-reading/bible-reading-history-builder/", window.location.origin);
+    const builderUrl = new URL((window.location.pathname.startsWith("/ko/") ? "/ko" : "/en") + "/bible-reading/bible-reading-history-builder/", window.location.origin);
     builderUrl.searchParams.set("book", books[bookNumber - 1]);
     builderUrl.searchParams.set("chapter", String(chapterNumber));
     builderUrl.searchParams.set("verse", "1");
@@ -670,7 +670,7 @@
     try {
       const isBuilderPage =
         builderWindow.location.origin === window.location.origin &&
-        (builderWindow.location.pathname === "/bible-reading/bible-reading-history-builder/" || builderWindow.location.pathname === "/bible-reading/bible-reading-history-builder");
+        (builderWindow.location.pathname.endsWith("/bible-reading/bible-reading-history-builder/") || builderWindow.location.pathname.endsWith("/bible-reading/bible-reading-history-builder"));
       if (isBuilderPage) {
         builderWindow.postMessage({
           type: "kjvama-history-builder-select-chapter",
@@ -738,7 +738,7 @@
           const link = document.createElement("a");
           link.className = "kjv-book-button";
           const bookSlug = books[number - 1];
-          const destination = new URL("/bible-reading/reading-the-kjv/", window.location.origin);
+          const destination = new URL((window.location.pathname.startsWith("/ko/") ? "/ko" : "/en") + "/bible-reading/reading-the-kjv/", window.location.origin);
           destination.searchParams.set("book", bookSlug);
           destination.searchParams.set("chapter", "1");
           destination.searchParams.set("verse", "1");
@@ -1042,7 +1042,7 @@
       const targetUrl = new URL(link.href, window.location.href);
       const currentPath = window.location.pathname.replace(/index\.html$/, "");
       const targetPath = targetUrl.pathname.replace(/index\.html$/, "");
-      const readerPath = new URL("/bible-reading/reading-the-kjv/", window.location.origin).pathname;
+      const readerPath = new URL((window.location.pathname.startsWith("/ko/") ? "/ko" : "/en") + "/bible-reading/reading-the-kjv/", window.location.origin).pathname;
 
       if (currentPath !== readerPath || targetPath !== readerPath) return;
 
