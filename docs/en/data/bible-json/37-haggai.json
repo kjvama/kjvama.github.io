@@ -1,0 +1,287 @@
+{
+  "bookNo": 37,
+  "bookAbbreviation": "Hag",
+  "bookName": "Haggai",
+  "englishTitle": "HAGGAI.",
+  "closingNote": null,
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 15,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the LORD by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying,",
+          "searchText": "In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the LORD by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Thus speaketh the LORD of hosts, saying, This people say, The time is not come, the time that the LORD\u2019S house should be built.",
+          "searchText": "Thus speaketh the LORD of hosts, saying, This people say, The time is not come, the time that the LORD\u2019S house should be built.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Then came the word of the LORD by Haggai the prophet, saying,",
+          "searchText": "Then came the word of the LORD by Haggai the prophet, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "[Is it] time for you, O ye, to dwell in your cieled houses, and this house [lie] waste?",
+          "searchText": "Is it time for you, O ye, to dwell in your cieled houses, and this house lie waste?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Now therefore thus saith the LORD of hosts; Consider your ways.",
+          "searchText": "Now therefore thus saith the LORD of hosts; Consider your ways.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages [to put it] into a bag with holes.",
+          "searchText": "Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages to put it into a bag with holes.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Thus saith the LORD of hosts; Consider your ways.",
+          "searchText": "Thus saith the LORD of hosts; Consider your ways.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Go up to the mountain, and bring wood, and build the house; and I will take pleasure in it, and I will be glorified, saith the LORD.",
+          "searchText": "Go up to the mountain, and bring wood, and build the house; and I will take pleasure in it, and I will be glorified, saith the LORD.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Ye looked for much, and, lo, [it came] to little; and when ye brought [it] home, I did blow upon it. Why? saith the LORD of hosts. Because of mine house that [is] waste, and ye run every man unto his own house.",
+          "searchText": "Ye looked for much, and, lo, it came to little; and when ye brought it home, I did blow upon it. Why? saith the LORD of hosts. Because of mine house that is waste, and ye run every man unto his own house.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Therefore the heaven over you is stayed from dew, and the earth is stayed [from] her fruit.",
+          "searchText": "Therefore the heaven over you is stayed from dew, and the earth is stayed from her fruit.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the new wine, and upon the oil, and upon [that] which the ground bringeth forth, and upon men, and upon cattle, and upon all the labour of the hands.",
+          "searchText": "And I called for a drought upon the land, and upon the mountains, and upon the corn, and upon the new wine, and upon the oil, and upon that which the ground bringeth forth, and upon men, and upon cattle, and upon all the labour of the hands.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Then Zerubbabel the son of Shealtiel, and Joshua the son of Josedech, the high priest, with all the remnant of the people, obeyed the voice of the LORD their God, and the words of Haggai the prophet, as the LORD their God had sent him, and the people did fear before the LORD.",
+          "searchText": "Then Zerubbabel the son of Shealtiel, and Joshua the son of Josedech, the high priest, with all the remnant of the people, obeyed the voice of the LORD their God, and the words of Haggai the prophet, as the LORD their God had sent him, and the people did fear before the LORD.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Then spake Haggai the LORD\u2019S messenger in the LORD\u2019S message unto the people, saying, I [am] with you, saith the LORD.",
+          "searchText": "Then spake Haggai the LORD\u2019S messenger in the LORD\u2019S message unto the people, saying, I am with you, saith the LORD.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And the LORD stirred up the spirit of Zerubbabel the son of Shealtiel, governor of Judah, and the spirit of Joshua the son of Josedech, the high priest, and the spirit of all the remnant of the people; and they came and did work in the house of the LORD of hosts, their God,",
+          "searchText": "And the LORD stirred up the spirit of Zerubbabel the son of Shealtiel, governor of Judah, and the spirit of Joshua the son of Josedech, the high priest, and the spirit of all the remnant of the people; and they came and did work in the house of the LORD of hosts, their God,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "In the four and twentieth day of the sixth month, in the second year of Darius the king.",
+          "searchText": "In the four and twentieth day of the sixth month, in the second year of Darius the king.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 23,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "In the seventh [month], in the one and twentieth [day] of the month, came the word of the LORD by the prophet Haggai, saying,",
+          "searchText": "In the seventh month, in the one and twentieth day of the month, came the word of the LORD by the prophet Haggai, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Speak now to Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, and to the residue of the people, saying,",
+          "searchText": "Speak now to Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, and to the residue of the people, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Who [is] left among you that saw this house in her first glory? and how do ye see it now? [is it] not in your eyes in comparison of it as nothing?",
+          "searchText": "Who is left among you that saw this house in her first glory? and how do ye see it now? is it not in your eyes in comparison of it as nothing?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Yet now be strong, O Zerubbabel, saith the LORD; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the LORD, and work: for I [am] with you, saith the LORD of hosts:",
+          "searchText": "Yet now be strong, O Zerubbabel, saith the LORD; and be strong, O Joshua, son of Josedech, the high priest; and be strong, all ye people of the land, saith the LORD, and work: for I am with you, saith the LORD of hosts:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "[According to] the word that I covenanted with you when ye came out of Egypt, so my spirit remaineth among you: fear ye not.",
+          "searchText": "According to the word that I covenanted with you when ye came out of Egypt, so my spirit remaineth among you: fear ye not.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "For thus saith the LORD of hosts; Yet once, it [is] a little while, and I will shake the heavens, and the earth, and the sea, and the dry [land];",
+          "searchText": "For thus saith the LORD of hosts; Yet once, it is a little while, and I will shake the heavens, and the earth, and the sea, and the dry land;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And I will shake all nations, and the desire of all nations shall come: and I will fill this house with glory, saith the LORD of hosts.",
+          "searchText": "And I will shake all nations, and the desire of all nations shall come: and I will fill this house with glory, saith the LORD of hosts.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "The silver [is] mine, and the gold [is] mine, saith the LORD of hosts.",
+          "searchText": "The silver is mine, and the gold is mine, saith the LORD of hosts.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts.",
+          "searchText": "The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "In the four and twentieth [day] of the ninth [month], in the second year of Darius, came the word of the LORD by Haggai the prophet, saying,",
+          "searchText": "In the four and twentieth day of the ninth month, in the second year of Darius, came the word of the LORD by Haggai the prophet, saying,",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Thus saith the LORD of hosts; Ask now the priests [concerning] the law, saying,",
+          "searchText": "Thus saith the LORD of hosts; Ask now the priests concerning the law, saying,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "If one bear holy flesh in the skirt of his garment, and with his skirt do touch bread, or pottage, or wine, or oil, or any meat, shall it be holy? And the priests answered and said, No.",
+          "searchText": "If one bear holy flesh in the skirt of his garment, and with his skirt do touch bread, or pottage, or wine, or oil, or any meat, shall it be holy? And the priests answered and said, No.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Then said Haggai, If [one that is] unclean by a dead body touch any of these, shall it be unclean? And the priests answered and said, It shall be unclean.",
+          "searchText": "Then said Haggai, If one that is unclean by a dead body touch any of these, shall it be unclean? And the priests answered and said, It shall be unclean.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Then answered Haggai, and said, So [is] this people, and so [is] this nation before me, saith the LORD; and so [is] every work of their hands; and that which they offer there [is] unclean.",
+          "searchText": "Then answered Haggai, and said, So is this people, and so is this nation before me, saith the LORD; and so is every work of their hands; and that which they offer there is unclean.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "And now, I pray you, consider from this day and upward, from before a stone was laid upon a stone in the temple of the LORD:",
+          "searchText": "And now, I pray you, consider from this day and upward, from before a stone was laid upon a stone in the temple of the LORD:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Since those [days] were, when [one] came to an heap of twenty [measures], there were [but] ten: when [one] came to the pressfat for to draw out fifty [vessels] out of the press, there were [but] twenty.",
+          "searchText": "Since those days were, when one came to an heap of twenty measures, there were but ten: when one came to the pressfat for to draw out fifty vessels out of the press, there were but twenty.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "I smote you with blasting and with mildew and with hail in all the labours of your hands; yet ye [turned] not to me, saith the LORD.",
+          "searchText": "I smote you with blasting and with mildew and with hail in all the labours of your hands; yet ye turned not to me, saith the LORD.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Consider now from this day and upward, from the four and twentieth day of the ninth [month, even] from the day that the foundation of the LORD\u2019S temple was laid, consider [it].",
+          "searchText": "Consider now from this day and upward, from the four and twentieth day of the ninth month, even from the day that the foundation of the LORD\u2019S temple was laid, consider it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Is the seed yet in the barn? yea, as yet the vine, and the fig tree, and the pomegranate, and the olive tree, hath not brought forth: from this day will I bless [you].",
+          "searchText": "Is the seed yet in the barn? yea, as yet the vine, and the fig tree, and the pomegranate, and the olive tree, hath not brought forth: from this day will I bless you.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "And again the word of the LORD came unto Haggai in the four and twentieth [day] of the month, saying,",
+          "searchText": "And again the word of the LORD came unto Haggai in the four and twentieth day of the month, saying,",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Speak to Zerubbabel, governor of Judah, saying, I will shake the heavens and the earth;",
+          "searchText": "Speak to Zerubbabel, governor of Judah, saying, I will shake the heavens and the earth;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "And I will overthrow the throne of kingdoms, and I will destroy the strength of the kingdoms of the heathen; and I will overthrow the chariots, and those that ride in them; and the horses and their riders shall come down, every one by the sword of his brother.",
+          "searchText": "And I will overthrow the throne of kingdoms, and I will destroy the strength of the kingdoms of the heathen; and I will overthrow the chariots, and those that ride in them; and the horses and their riders shall come down, every one by the sword of his brother.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "In that day, saith the LORD of hosts, will I take thee, O Zerubbabel, my servant, the son of Shealtiel, saith the LORD, and will make thee as a signet: for I have chosen thee, saith the LORD of hosts.",
+          "searchText": "In that day, saith the LORD of hosts, will I take thee, O Zerubbabel, my servant, the son of Shealtiel, saith the LORD, and will make thee as a signet: for I have chosen thee, saith the LORD of hosts.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}

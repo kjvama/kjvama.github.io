@@ -1,0 +1,187 @@
+/* KJVAMA content box system
+   Existing Material admonitions remain unchanged. Scripture blocks use a dedicated style. */
+
+.md-typeset details.scripture-block {
+  margin: 1.25rem 0;
+  border: 1px solid #20a99a;
+  border-radius: .35rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 7%);
+  overflow: hidden;
+}
+
+.md-typeset details.scripture-block > summary {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 2.7rem;
+  padding: .65rem 1rem;
+  background: #ddf5ef;
+  color: #145f56;
+  font-weight: 700;
+  cursor: default;
+  list-style: none;
+}
+
+.md-typeset details.scripture-block > summary::-webkit-details-marker {
+  display: none;
+}
+
+.md-typeset details.scripture-block > summary::marker {
+  content: "";
+}
+
+.md-typeset details.scripture-block > summary::before {
+  content: "▣";
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 1.1rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  color: #087f70;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* This block is pinned, so do not show Material's collapsible chevron. */
+.md-typeset details.scripture-block > summary::after {
+  display: none;
+  content: none;
+}
+
+.md-typeset details.scripture-block > .scripture-block__content {
+  padding: .85rem 1rem 1rem;
+}
+
+.md-typeset details.scripture-block .scripture-block__verses {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.md-typeset details.scripture-block .scripture-block__verses p {
+  margin: 0 0 .8rem;
+}
+
+.md-typeset details.scripture-block .scripture-block__verses p:last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset details.scripture-block .scripture-block__audio {
+  margin-top: 1rem;
+  padding-top: .85rem;
+  border-top: 1px solid #b9ded5;
+}
+
+.md-typeset details.scripture-block .scripture-block__audio-label {
+  margin: 0 0 .4rem;
+  color: var(--md-default-fg-color);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.md-typeset details.scripture-block audio {
+  display: block;
+  width: 100%;
+  max-width: 32rem;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block {
+  border-color: #398f84;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block > summary {
+  background: #173c38;
+  color: #d7f3ed;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block > summary::before {
+  color: #72cabb;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details.scripture-block .scripture-block__audio {
+  border-top-color: #315d56;
+}
+
+/* Keep Scripture Blocks permanently expanded. The JavaScript companion also
+   prevents pointer and keyboard activation of their summary elements. */
+.md-typeset details.scripture-block:not([open]) > .scripture-block__content {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .md-typeset details.scripture-block > summary {
+    padding: .6rem .75rem;
+  }
+
+  .md-typeset details.scripture-block > .scripture-block__content {
+    padding: .75rem;
+  }
+}
+
+
+/* Bible Reader shortcut.
+   Standard collapsible references use absolute positioning so the icon sits
+   immediately before Material's disclosure chevron. Pinned Scripture Blocks
+   keep their existing flex layout and place the icon at the far right. */
+.md-typeset details:not(.scripture-block) > summary {
+  position: relative;
+  padding-right: 4.5rem;
+}
+
+.md-typeset details:not(.scripture-block) > summary .scripture-block__reader-link {
+  position: absolute;
+  top: 50%;
+  right: 2.15rem;
+  transform: translateY(-50%);
+}
+
+.md-typeset details.scripture-block > summary .scripture-block__reader-link {
+  margin-left: auto;
+}
+
+.md-typeset details > summary .scripture-block__reader-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 1.9rem;
+  width: 1.9rem;
+  height: 1.9rem;
+  padding: .25rem;
+  border-radius: 50%;
+  color: #2878e8;
+  text-decoration: none;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.md-typeset details > summary .scripture-block__reader-link:hover,
+.md-typeset details > summary .scripture-block__reader-link:focus-visible {
+  background: rgb(40 120 232 / 12%);
+  color: #1762c4;
+  outline: none;
+}
+
+.md-typeset details > summary .scripture-block__reader-link svg {
+  display: block;
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details > summary .scripture-block__reader-link {
+  color: #83b5ff;
+}
+
+[data-md-color-scheme="slate"] .md-typeset details > summary .scripture-block__reader-link:hover,
+[data-md-color-scheme="slate"] .md-typeset details > summary .scripture-block__reader-link:focus-visible {
+  background: rgb(131 181 255 / 14%);
+  color: #b4d2ff;
+}

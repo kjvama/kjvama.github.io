@@ -1,0 +1,2929 @@
+{
+  "bookNo": 16,
+  "bookAbbreviation": "Neh",
+  "bookName": "Nehemiah",
+  "englishTitle": "THE BOOK OF NEHEMIAH.",
+  "closingNote": null,
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 11,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "The words of Nehemiah the son of Hachaliah. And it came to pass in the month Chisleu, in the twentieth year, as I was in Shushan the palace,",
+          "searchText": "The words of Nehemiah the son of Hachaliah. And it came to pass in the month Chisleu, in the twentieth year, as I was in Shushan the palace,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "That Hanani, one of my brethren, came, he and [certain] men of Judah; and I asked them concerning the Jews that had escaped, which were left of the captivity, and concerning Jerusalem.",
+          "searchText": "That Hanani, one of my brethren, came, he and certain men of Judah; and I asked them concerning the Jews that had escaped, which were left of the captivity, and concerning Jerusalem.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "And they said unto me, The remnant that are left of the captivity there in the province [are] in great affliction and reproach: the wall of Jerusalem also [is] broken down, and the gates thereof are burned with fire.",
+          "searchText": "And they said unto me, The remnant that are left of the captivity there in the province are in great affliction and reproach: the wall of Jerusalem also is broken down, and the gates thereof are burned with fire.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And it came to pass, when I heard these words, that I sat down and wept, and mourned [certain] days, and fasted, and prayed before the God of heaven,",
+          "searchText": "And it came to pass, when I heard these words, that I sat down and wept, and mourned certain days, and fasted, and prayed before the God of heaven,",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And said, I beseech thee, O LORD God of heaven, the great and terrible God, that keepeth covenant and mercy for them that love him and observe his commandments:",
+          "searchText": "And said, I beseech thee, O LORD God of heaven, the great and terrible God, that keepeth covenant and mercy for them that love him and observe his commandments:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Let thine ear now be attentive, and thine eyes open, that thou mayest hear the prayer of thy servant, which I pray before thee now, day and night, for the children of Israel thy servants, and confess the sins of the children of Israel, which we have sinned against thee: both I and my father\u2019s house have sinned.",
+          "searchText": "Let thine ear now be attentive, and thine eyes open, that thou mayest hear the prayer of thy servant, which I pray before thee now, day and night, for the children of Israel thy servants, and confess the sins of the children of Israel, which we have sinned against thee: both I and my father\u2019s house have sinned.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "We have dealt very corruptly against thee, and have not kept the commandments, nor the statutes, nor the judgments, which thou commandedst thy servant Moses.",
+          "searchText": "We have dealt very corruptly against thee, and have not kept the commandments, nor the statutes, nor the judgments, which thou commandedst thy servant Moses.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Remember, I beseech thee, the word that thou commandedst thy servant Moses, saying, [If] ye transgress, I will scatter you abroad among the nations:",
+          "searchText": "Remember, I beseech thee, the word that thou commandedst thy servant Moses, saying, If ye transgress, I will scatter you abroad among the nations:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "But [if] ye turn unto me, and keep my commandments, and do them; though there were of you cast out unto the uttermost part of the heaven, [yet] will I gather them from thence, and will bring them unto the place that I have chosen to set my name there.",
+          "searchText": "But if ye turn unto me, and keep my commandments, and do them; though there were of you cast out unto the uttermost part of the heaven, yet will I gather them from thence, and will bring them unto the place that I have chosen to set my name there.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Now these [are] thy servants and thy people, whom thou hast redeemed by thy great power, and by thy strong hand.",
+          "searchText": "Now these are thy servants and thy people, whom thou hast redeemed by thy great power, and by thy strong hand.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "O Lord, I beseech thee, let now thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name: and prosper, I pray thee, thy servant this day, and grant him mercy in the sight of this man. For I was the king\u2019s cupbearer.",
+          "searchText": "O Lord, I beseech thee, let now thine ear be attentive to the prayer of thy servant, and to the prayer of thy servants, who desire to fear thy name: and prosper, I pray thee, thy servant this day, and grant him mercy in the sight of this man. For I was the king\u2019s cupbearer.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 20,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "And it came to pass in the month Nisan, in the twentieth year of Artaxerxes the king, [that] wine [was] before him: and I took up the wine, and gave [it] unto the king. Now I had not been [beforetime] sad in his presence.",
+          "searchText": "And it came to pass in the month Nisan, in the twentieth year of Artaxerxes the king, that wine was before him: and I took up the wine, and gave it unto the king. Now I had not been beforetime sad in his presence.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Wherefore the king said unto me, Why [is] thy countenance sad, seeing thou [art] not sick? this [is] nothing [else] but sorrow of heart. Then I was very sore afraid,",
+          "searchText": "Wherefore the king said unto me, Why is thy countenance sad, seeing thou art not sick? this is nothing else but sorrow of heart. Then I was very sore afraid,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "And said unto the king, Let the king live for ever: why should not my countenance be sad, when the city, the place of my fathers\u2019 sepulchres, [lieth] waste, and the gates thereof are consumed with fire?",
+          "searchText": "And said unto the king, Let the king live for ever: why should not my countenance be sad, when the city, the place of my fathers\u2019 sepulchres, lieth waste, and the gates thereof are consumed with fire?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Then the king said unto me, For what dost thou make request? So I prayed to the God of heaven.",
+          "searchText": "Then the king said unto me, For what dost thou make request? So I prayed to the God of heaven.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And I said unto the king, If it please the king, and if thy servant have found favour in thy sight, that thou wouldest send me unto Judah, unto the city of my fathers\u2019 sepulchres, that I may build it.",
+          "searchText": "And I said unto the king, If it please the king, and if thy servant have found favour in thy sight, that thou wouldest send me unto Judah, unto the city of my fathers\u2019 sepulchres, that I may build it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "And the king said unto me, (the queen also sitting by him,) For how long shall thy journey be? and when wilt thou return? So it pleased the king to send me; and I set him a time.",
+          "searchText": "And the king said unto me, (the queen also sitting by him,) For how long shall thy journey be? and when wilt thou return? So it pleased the king to send me; and I set him a time.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Moreover I said unto the king, If it please the king, let letters be given me to the governors beyond the river, that they may convey me over till I come into Judah;",
+          "searchText": "Moreover I said unto the king, If it please the king, let letters be given me to the governors beyond the river, that they may convey me over till I come into Judah;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And a letter unto Asaph the keeper of the king\u2019s forest, that he may give me timber to make beams for the gates of the palace which [appertained] to the house, and for the wall of the city, and for the house that I shall enter into. And the king granted me, according to the good hand of my God upon me.",
+          "searchText": "And a letter unto Asaph the keeper of the king\u2019s forest, that he may give me timber to make beams for the gates of the palace which appertained to the house, and for the wall of the city, and for the house that I shall enter into. And the king granted me, according to the good hand of my God upon me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Then I came to the governors beyond the river, and gave them the king\u2019s letters. Now the king had sent captains of the army and horsemen with me.",
+          "searchText": "Then I came to the governors beyond the river, and gave them the king\u2019s letters. Now the king had sent captains of the army and horsemen with me.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 10,
+          "textContent": "When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard [of it], it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.",
+          "searchText": "When Sanballat the Horonite, and Tobiah the servant, the Ammonite, heard of it, it grieved them exceedingly that there was come a man to seek the welfare of the children of Israel.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "So I came to Jerusalem, and was there three days.",
+          "searchText": "So I came to Jerusalem, and was there three days.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And I arose in the night, I and some few men with me; neither told I [any] man what my God had put in my heart to do at Jerusalem: neither [was there any] beast with me, save the beast that I rode upon.",
+          "searchText": "And I arose in the night, I and some few men with me; neither told I any man what my God had put in my heart to do at Jerusalem: neither was there any beast with me, save the beast that I rode upon.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "And I went out by night by the gate of the valley, even before the dragon well, and to the dung port, and viewed the walls of Jerusalem, which were broken down, and the gates thereof were consumed with fire.",
+          "searchText": "And I went out by night by the gate of the valley, even before the dragon well, and to the dung port, and viewed the walls of Jerusalem, which were broken down, and the gates thereof were consumed with fire.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Then I went on to the gate of the fountain, and to the king\u2019s pool: but [there was] no place for the beast [that was] under me to pass.",
+          "searchText": "Then I went on to the gate of the fountain, and to the king\u2019s pool: but there was no place for the beast that was under me to pass.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Then went I up in the night by the brook, and viewed the wall, and turned back, and entered by the gate of the valley, and [so] returned.",
+          "searchText": "Then went I up in the night by the brook, and viewed the wall, and turned back, and entered by the gate of the valley, and so returned.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "And the rulers knew not whither I went, or what I did; neither had I as yet told [it] to the Jews, nor to the priests, nor to the nobles, nor to the rulers, nor to the rest that did the work.",
+          "searchText": "And the rulers knew not whither I went, or what I did; neither had I as yet told it to the Jews, nor to the priests, nor to the nobles, nor to the rulers, nor to the rest that did the work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Then said I unto them, Ye see the distress that we [are] in, how Jerusalem [lieth] waste, and the gates thereof are burned with fire: come, and let us build up the wall of Jerusalem, that we be no more a reproach.",
+          "searchText": "Then said I unto them, Ye see the distress that we are in, how Jerusalem lieth waste, and the gates thereof are burned with fire: come, and let us build up the wall of Jerusalem, that we be no more a reproach.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Then I told them of the hand of my God which was good upon me; as also the king\u2019s words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for [this] good [work].",
+          "searchText": "Then I told them of the hand of my God which was good upon me; as also the king\u2019s words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for this good work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "But when Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian, heard [it], they laughed us to scorn, and despised us, and said, What [is] this thing that ye do? will ye rebel against the king?",
+          "searchText": "But when Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian, heard it, they laughed us to scorn, and despised us, and said, What is this thing that ye do? will ye rebel against the king?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "Then answered I them, and said unto them, The God of heaven, he will prosper us; therefore we his servants will arise and build: but ye have no portion, nor right, nor memorial, in Jerusalem.",
+          "searchText": "Then answered I them, and said unto them, The God of heaven, he will prosper us; therefore we his servants will arise and build: but ye have no portion, nor right, nor memorial, in Jerusalem.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 3,
+      "verseCount": 32,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Then Eliashib the high priest rose up with his brethren the priests, and they builded the sheep gate; they sanctified it, and set up the doors of it; even unto the tower of Meah they sanctified it, unto the tower of Hananeel.",
+          "searchText": "Then Eliashib the high priest rose up with his brethren the priests, and they builded the sheep gate; they sanctified it, and set up the doors of it; even unto the tower of Meah they sanctified it, unto the tower of Hananeel.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And next unto him builded the men of Jericho. And next to them builded Zaccur the son of Imri.",
+          "searchText": "And next unto him builded the men of Jericho. And next to them builded Zaccur the son of Imri.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "But the fish gate did the sons of Hassenaah build, who [also] laid the beams thereof, and set up the doors thereof, the locks thereof, and the bars thereof.",
+          "searchText": "But the fish gate did the sons of Hassenaah build, who also laid the beams thereof, and set up the doors thereof, the locks thereof, and the bars thereof.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And next unto them repaired Meremoth the son of Urijah, the son of Koz. And next unto them repaired Meshullam the son of Berechiah, the son of Meshezabeel. And next unto them repaired Zadok the son of Baana.",
+          "searchText": "And next unto them repaired Meremoth the son of Urijah, the son of Koz. And next unto them repaired Meshullam the son of Berechiah, the son of Meshezabeel. And next unto them repaired Zadok the son of Baana.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And next unto them the Tekoites repaired; but their nobles put not their necks to the work of their Lord.",
+          "searchText": "And next unto them the Tekoites repaired; but their nobles put not their necks to the work of their Lord.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Moreover the old gate repaired Jehoiada the son of Paseah, and Meshullam the son of Besodeiah; they laid the beams thereof, and set up the doors thereof, and the locks thereof, and the bars thereof.",
+          "searchText": "Moreover the old gate repaired Jehoiada the son of Paseah, and Meshullam the son of Besodeiah; they laid the beams thereof, and set up the doors thereof, and the locks thereof, and the bars thereof.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And next unto them repaired Melatiah the Gibeonite, and Jadon the Meronothite, the men of Gibeon, and of Mizpah, unto the throne of the governor on this side the river.",
+          "searchText": "And next unto them repaired Melatiah the Gibeonite, and Jadon the Meronothite, the men of Gibeon, and of Mizpah, unto the throne of the governor on this side the river.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Next unto him repaired Uzziel the son of Harhaiah, of the goldsmiths. Next unto him also repaired Hananiah the son of [one of] the apothecaries, and they fortified Jerusalem unto the broad wall.",
+          "searchText": "Next unto him repaired Uzziel the son of Harhaiah, of the goldsmiths. Next unto him also repaired Hananiah the son of one of the apothecaries, and they fortified Jerusalem unto the broad wall.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And next unto them repaired Rephaiah the son of Hur, the ruler of the half part of Jerusalem.",
+          "searchText": "And next unto them repaired Rephaiah the son of Hur, the ruler of the half part of Jerusalem.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And next unto them repaired Jedaiah the son of Harumaph, even over against his house. And next unto him repaired Hattush the son of Hashabniah.",
+          "searchText": "And next unto them repaired Jedaiah the son of Harumaph, even over against his house. And next unto him repaired Hattush the son of Hashabniah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Malchijah the son of Harim, and Hashub the son of Pahathmoab, repaired the other piece, and the tower of the furnaces.",
+          "searchText": "Malchijah the son of Harim, and Hashub the son of Pahathmoab, repaired the other piece, and the tower of the furnaces.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And next unto him repaired Shallum the son of Halohesh, the ruler of the half part of Jerusalem, he and his daughters.",
+          "searchText": "And next unto him repaired Shallum the son of Halohesh, the ruler of the half part of Jerusalem, he and his daughters.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "The valley gate repaired Hanun, and the inhabitants of Zanoah; they built it, and set up the doors thereof, the locks thereof, and the bars thereof, and a thousand cubits on the wall unto the dung gate.",
+          "searchText": "The valley gate repaired Hanun, and the inhabitants of Zanoah; they built it, and set up the doors thereof, the locks thereof, and the bars thereof, and a thousand cubits on the wall unto the dung gate.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "But the dung gate repaired Malchiah the son of Rechab, the ruler of part of Bethhaccerem; he built it, and set up the doors thereof, the locks thereof, and the bars thereof.",
+          "searchText": "But the dung gate repaired Malchiah the son of Rechab, the ruler of part of Bethhaccerem; he built it, and set up the doors thereof, the locks thereof, and the bars thereof.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "But the gate of the fountain repaired Shallun the son of Colhozeh, the ruler of part of Mizpah; he built it, and covered it, and set up the doors thereof, the locks thereof, and the bars thereof, and the wall of the pool of Siloah by the king\u2019s garden, and unto the stairs that go down from the city of David.",
+          "searchText": "But the gate of the fountain repaired Shallun the son of Colhozeh, the ruler of part of Mizpah; he built it, and covered it, and set up the doors thereof, the locks thereof, and the bars thereof, and the wall of the pool of Siloah by the king\u2019s garden, and unto the stairs that go down from the city of David.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "After him repaired Nehemiah the son of Azbuk, the ruler of the half part of Bethzur, unto [the place] over against the sepulchres of David, and to the pool that was made, and unto the house of the mighty.",
+          "searchText": "After him repaired Nehemiah the son of Azbuk, the ruler of the half part of Bethzur, unto the place over against the sepulchres of David, and to the pool that was made, and unto the house of the mighty.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "After him repaired the Levites, Rehum the son of Bani. Next unto him repaired Hashabiah, the ruler of the half part of Keilah, in his part.",
+          "searchText": "After him repaired the Levites, Rehum the son of Bani. Next unto him repaired Hashabiah, the ruler of the half part of Keilah, in his part.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "After him repaired their brethren, Bavai the son of Henadad, the ruler of the half part of Keilah.",
+          "searchText": "After him repaired their brethren, Bavai the son of Henadad, the ruler of the half part of Keilah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "And next to him repaired Ezer the son of Jeshua, the ruler of Mizpah, another piece over against the going up to the armoury at the turning [of the wall].",
+          "searchText": "And next to him repaired Ezer the son of Jeshua, the ruler of Mizpah, another piece over against the going up to the armoury at the turning of the wall.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "After him Baruch the son of Zabbai earnestly repaired the other piece, from the turning [of the wall] unto the door of the house of Eliashib the high priest.",
+          "searchText": "After him Baruch the son of Zabbai earnestly repaired the other piece, from the turning of the wall unto the door of the house of Eliashib the high priest.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "After him repaired Meremoth the son of Urijah the son of Koz another piece, from the door of the house of Eliashib even to the end of the house of Eliashib.",
+          "searchText": "After him repaired Meremoth the son of Urijah the son of Koz another piece, from the door of the house of Eliashib even to the end of the house of Eliashib.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "And after him repaired the priests, the men of the plain.",
+          "searchText": "And after him repaired the priests, the men of the plain.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "After him repaired Benjamin and Hashub over against their house. After him repaired Azariah the son of Maaseiah the son of Ananiah by his house.",
+          "searchText": "After him repaired Benjamin and Hashub over against their house. After him repaired Azariah the son of Maaseiah the son of Ananiah by his house.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "After him repaired Binnui the son of Henadad another piece, from the house of Azariah unto the turning [of the wall], even unto the corner.",
+          "searchText": "After him repaired Binnui the son of Henadad another piece, from the house of Azariah unto the turning of the wall, even unto the corner.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "Palal the son of Uzai, over against the turning [of the wall], and the tower which lieth out from the king\u2019s high house, that [was] by the court of the prison. After him Pedaiah the son of Parosh.",
+          "searchText": "Palal the son of Uzai, over against the turning of the wall, and the tower which lieth out from the king\u2019s high house, that was by the court of the prison. After him Pedaiah the son of Parosh.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "Moreover the Nethinims dwelt in Ophel, unto [the place] over against the water gate toward the east, and the tower that lieth out.",
+          "searchText": "Moreover the Nethinims dwelt in Ophel, unto the place over against the water gate toward the east, and the tower that lieth out.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "After them the Tekoites repaired another piece, over against the great tower that lieth out, even unto the wall of Ophel.",
+          "searchText": "After them the Tekoites repaired another piece, over against the great tower that lieth out, even unto the wall of Ophel.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 28,
+          "textContent": "From above the horse gate repaired the priests, every one over against his house.",
+          "searchText": "From above the horse gate repaired the priests, every one over against his house.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "After them repaired Zadok the son of Immer over against his house. After him repaired also Shemaiah the son of Shechaniah, the keeper of the east gate.",
+          "searchText": "After them repaired Zadok the son of Immer over against his house. After him repaired also Shemaiah the son of Shechaniah, the keeper of the east gate.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "After him repaired Hananiah the son of Shelemiah, and Hanun the sixth son of Zalaph, another piece. After him repaired Meshullam the son of Berechiah over against his chamber.",
+          "searchText": "After him repaired Hananiah the son of Shelemiah, and Hanun the sixth son of Zalaph, another piece. After him repaired Meshullam the son of Berechiah over against his chamber.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "After him repaired Malchiah the goldsmith\u2019s son unto the place of the Nethinims, and of the merchants, over against the gate Miphkad, and to the going up of the corner.",
+          "searchText": "After him repaired Malchiah the goldsmith\u2019s son unto the place of the Nethinims, and of the merchants, over against the gate Miphkad, and to the going up of the corner.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 32,
+          "textContent": "And between the going up of the corner unto the sheep gate repaired the goldsmiths and the merchants.",
+          "searchText": "And between the going up of the corner unto the sheep gate repaired the goldsmiths and the merchants.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 4,
+      "verseCount": 23,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "But it came to pass, that when Sanballat heard that we builded the wall, he was wroth, and took great indignation, and mocked the Jews.",
+          "searchText": "But it came to pass, that when Sanballat heard that we builded the wall, he was wroth, and took great indignation, and mocked the Jews.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And he spake before his brethren and the army of Samaria, and said, What do these feeble Jews? will they fortify themselves? will they sacrifice? will they make an end in a day? will they revive the stones out of the heaps of the rubbish which are burned?",
+          "searchText": "And he spake before his brethren and the army of Samaria, and said, What do these feeble Jews? will they fortify themselves? will they sacrifice? will they make an end in a day? will they revive the stones out of the heaps of the rubbish which are burned?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Now Tobiah the Ammonite [was] by him, and he said, Even that which they build, if a fox go up, he shall even break down their stone wall.",
+          "searchText": "Now Tobiah the Ammonite was by him, and he said, Even that which they build, if a fox go up, he shall even break down their stone wall.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Hear, O our God; for we are despised: and turn their reproach upon their own head, and give them for a prey in the land of captivity:",
+          "searchText": "Hear, O our God; for we are despised: and turn their reproach upon their own head, and give them for a prey in the land of captivity:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And cover not their iniquity, and let not their sin be blotted out from before thee: for they have provoked [thee] to anger before the builders.",
+          "searchText": "And cover not their iniquity, and let not their sin be blotted out from before thee: for they have provoked thee to anger before the builders.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.",
+          "searchText": "So built we the wall; and all the wall was joined together unto the half thereof: for the people had a mind to work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "But it came to pass, [that] when Sanballat, and Tobiah, and the Arabians, and the Ammonites, and the Ashdodites, heard that the walls of Jerusalem were made up, [and] that the breaches began to be stopped, then they were very wroth,",
+          "searchText": "But it came to pass, that when Sanballat, and Tobiah, and the Arabians, and the Ammonites, and the Ashdodites, heard that the walls of Jerusalem were made up, and that the breaches began to be stopped, then they were very wroth,",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And conspired all of them together to come [and] to fight against Jerusalem, and to hinder it.",
+          "searchText": "And conspired all of them together to come and to fight against Jerusalem, and to hinder it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them.",
+          "searchText": "Nevertheless we made our prayer unto our God, and set a watch against them day and night, because of them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And Judah said, The strength of the bearers of burdens is decayed, and [there is] much rubbish; so that we are not able to build the wall.",
+          "searchText": "And Judah said, The strength of the bearers of burdens is decayed, and there is much rubbish; so that we are not able to build the wall.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And our adversaries said, They shall not know, neither see, till we come in the midst among them, and slay them, and cause the work to cease.",
+          "searchText": "And our adversaries said, They shall not know, neither see, till we come in the midst among them, and slay them, and cause the work to cease.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And it came to pass, that when the Jews which dwelt by them came, they said unto us ten times, From all places whence ye shall return unto us [they will be upon you].",
+          "searchText": "And it came to pass, that when the Jews which dwelt by them came, they said unto us ten times, From all places whence ye shall return unto us they will be upon you.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Therefore set I in the lower places behind the wall, [and] on the higher places, I even set the people after their families with their swords, their spears, and their bows.",
+          "searchText": "Therefore set I in the lower places behind the wall, and on the higher places, I even set the people after their families with their swords, their spears, and their bows.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And I looked, and rose up, and said unto the nobles, and to the rulers, and to the rest of the people, Be not ye afraid of them: remember the Lord, [which is] great and terrible, and fight for your brethren, your sons, and your daughters, your wives, and your houses.",
+          "searchText": "And I looked, and rose up, and said unto the nobles, and to the rulers, and to the rest of the people, Be not ye afraid of them: remember the Lord, which is great and terrible, and fight for your brethren, your sons, and your daughters, your wives, and your houses.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "And it came to pass, when our enemies heard that it was known unto us, and God had brought their counsel to nought, that we returned all of us to the wall, every one unto his work.",
+          "searchText": "And it came to pass, when our enemies heard that it was known unto us, and God had brought their counsel to nought, that we returned all of us to the wall, every one unto his work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "And it came to pass from that time forth, [that] the half of my servants wrought in the work, and the other half of them held both the spears, the shields, and the bows, and the habergeons; and the rulers [were] behind all the house of Judah.",
+          "searchText": "And it came to pass from that time forth, that the half of my servants wrought in the work, and the other half of them held both the spears, the shields, and the bows, and the habergeons; and the rulers were behind all the house of Judah.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 17,
+          "textContent": "They which builded on the wall, and they that bare burdens, with those that laded, [every one] with one of his hands wrought in the work, and with the other [hand] held a weapon.",
+          "searchText": "They which builded on the wall, and they that bare burdens, with those that laded, every one with one of his hands wrought in the work, and with the other hand held a weapon.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "For the builders, every one had his sword girded by his side, and [so] builded. And he that sounded the trumpet [was] by me.",
+          "searchText": "For the builders, every one had his sword girded by his side, and so builded. And he that sounded the trumpet was by me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "And I said unto the nobles, and to the rulers, and to the rest of the people, The work [is] great and large, and we are separated upon the wall, one far from another.",
+          "searchText": "And I said unto the nobles, and to the rulers, and to the rest of the people, The work is great and large, and we are separated upon the wall, one far from another.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "In what place [therefore] ye hear the sound of the trumpet, resort ye thither unto us: our God shall fight for us.",
+          "searchText": "In what place therefore ye hear the sound of the trumpet, resort ye thither unto us: our God shall fight for us.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "So we laboured in the work: and half of them held the spears from the rising of the morning till the stars appeared.",
+          "searchText": "So we laboured in the work: and half of them held the spears from the rising of the morning till the stars appeared.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "Likewise at the same time said I unto the people, Let every one with his servant lodge within Jerusalem, that in the night they may be a guard to us, and labour on the day.",
+          "searchText": "Likewise at the same time said I unto the people, Let every one with his servant lodge within Jerusalem, that in the night they may be a guard to us, and labour on the day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "So neither I, nor my brethren, nor my servants, nor the men of the guard which followed me, none of us put off our clothes, [saving that] every one put them off for washing.",
+          "searchText": "So neither I, nor my brethren, nor my servants, nor the men of the guard which followed me, none of us put off our clothes, saving that every one put them off for washing.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 5,
+      "verseCount": 19,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "And there was a great cry of the people and of their wives against their brethren the Jews.",
+          "searchText": "And there was a great cry of the people and of their wives against their brethren the Jews.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "For there were that said, We, our sons, and our daughters, [are] many: therefore we take up corn [for them], that we may eat, and live.",
+          "searchText": "For there were that said, We, our sons, and our daughters, are many: therefore we take up corn for them, that we may eat, and live.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "[Some] also there were that said, We have mortgaged our lands, vineyards, and houses, that we might buy corn, because of the dearth.",
+          "searchText": "Some also there were that said, We have mortgaged our lands, vineyards, and houses, that we might buy corn, because of the dearth.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "There were also that said, We have borrowed money for the king\u2019s tribute, [and that upon] our lands and vineyards.",
+          "searchText": "There were also that said, We have borrowed money for the king\u2019s tribute, and that upon our lands and vineyards.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Yet now our flesh [is] as the flesh of our brethren, our children as their children: and, lo, we bring into bondage our sons and our daughters to be servants, and [some] of our daughters are brought unto bondage [already]: neither [is it] in our power [to redeem them]; for other men have our lands and vineyards.",
+          "searchText": "Yet now our flesh is as the flesh of our brethren, our children as their children: and, lo, we bring into bondage our sons and our daughters to be servants, and some of our daughters are brought unto bondage already: neither is it in our power to redeem them; for other men have our lands and vineyards.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "And I was very angry when I heard their cry and these words.",
+          "searchText": "And I was very angry when I heard their cry and these words.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Then I consulted with myself, and I rebuked the nobles, and the rulers, and said unto them, Ye exact usury, every one of his brother. And I set a great assembly against them.",
+          "searchText": "Then I consulted with myself, and I rebuked the nobles, and the rulers, and said unto them, Ye exact usury, every one of his brother. And I set a great assembly against them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And I said unto them, We after our ability have redeemed our brethren the Jews, which were sold unto the heathen; and will ye even sell your brethren? or shall they be sold unto us? Then held they their peace, and found nothing [to answer].",
+          "searchText": "And I said unto them, We after our ability have redeemed our brethren the Jews, which were sold unto the heathen; and will ye even sell your brethren? or shall they be sold unto us? Then held they their peace, and found nothing to answer.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Also I said, It [is] not good that ye do: ought ye not to walk in the fear of our God because of the reproach of the heathen our enemies?",
+          "searchText": "Also I said, It is not good that ye do: ought ye not to walk in the fear of our God because of the reproach of the heathen our enemies?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "I likewise, [and] my brethren, and my servants, might exact of them money and corn: I pray you, let us leave off this usury.",
+          "searchText": "I likewise, and my brethren, and my servants, might exact of them money and corn: I pray you, let us leave off this usury.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Restore, I pray you, to them, even this day, their lands, their vineyards, their oliveyards, and their houses, also the hundredth [part] of the money, and of the corn, the wine, and the oil, that ye exact of them.",
+          "searchText": "Restore, I pray you, to them, even this day, their lands, their vineyards, their oliveyards, and their houses, also the hundredth part of the money, and of the corn, the wine, and the oil, that ye exact of them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Then said they, We will restore [them], and will require nothing of them; so will we do as thou sayest. Then I called the priests, and took an oath of them, that they should do according to this promise.",
+          "searchText": "Then said they, We will restore them, and will require nothing of them; so will we do as thou sayest. Then I called the priests, and took an oath of them, that they should do according to this promise.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Also I shook my lap, and said, So God shake out every man from his house, and from his labour, that performeth not this promise, even thus be he shaken out, and emptied. And all the congregation said, Amen, and praised the LORD. And the people did according to this promise.",
+          "searchText": "Also I shook my lap, and said, So God shake out every man from his house, and from his labour, that performeth not this promise, even thus be he shaken out, and emptied. And all the congregation said, Amen, and praised the LORD. And the people did according to this promise.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Moreover from the time that I was appointed to be their governor in the land of Judah, from the twentieth year even unto the two and thirtieth year of Artaxerxes the king, [that is], twelve years, I and my brethren have not eaten the bread of the governor.",
+          "searchText": "Moreover from the time that I was appointed to be their governor in the land of Judah, from the twentieth year even unto the two and thirtieth year of Artaxerxes the king, that is, twelve years, I and my brethren have not eaten the bread of the governor.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 15,
+          "textContent": "But the former governors that [had been] before me were chargeable unto the people, and had taken of them bread and wine, beside forty shekels of silver; yea, even their servants bare rule over the people: but so did not I, because of the fear of God.",
+          "searchText": "But the former governors that had been before me were chargeable unto the people, and had taken of them bread and wine, beside forty shekels of silver; yea, even their servants bare rule over the people: but so did not I, because of the fear of God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Yea, also I continued in the work of this wall, neither bought we any land: and all my servants [were] gathered thither unto the work.",
+          "searchText": "Yea, also I continued in the work of this wall, neither bought we any land: and all my servants were gathered thither unto the work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Moreover [there were] at my table an hundred and fifty of the Jews and rulers, beside those that came unto us from among the heathen that [are] about us.",
+          "searchText": "Moreover there were at my table an hundred and fifty of the Jews and rulers, beside those that came unto us from among the heathen that are about us.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Now [that] which was prepared [for me] daily [was] one ox [and] six choice sheep; also fowls were prepared for me, and once in ten days store of all sorts of wine: yet for all this required not I the bread of the governor, because the bondage was heavy upon this people.",
+          "searchText": "Now that which was prepared for me daily was one ox and six choice sheep; also fowls were prepared for me, and once in ten days store of all sorts of wine: yet for all this required not I the bread of the governor, because the bondage was heavy upon this people.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Think upon me, my God, for good, [according] to all that I have done for this people.",
+          "searchText": "Think upon me, my God, for good, according to all that I have done for this people.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 6,
+      "verseCount": 19,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now it came to pass, when Sanballat, and Tobiah, and Geshem the Arabian, and the rest of our enemies, heard that I had builded the wall, and [that] there was no breach left therein; (though at that time I had not set up the doors upon the gates;)",
+          "searchText": "Now it came to pass, when Sanballat, and Tobiah, and Geshem the Arabian, and the rest of our enemies, heard that I had builded the wall, and that there was no breach left therein; (though at that time I had not set up the doors upon the gates;)",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "That Sanballat and Geshem sent unto me, saying, Come, let us meet together in [some one of] the villages in the plain of Ono. But they thought to do me mischief.",
+          "searchText": "That Sanballat and Geshem sent unto me, saying, Come, let us meet together in some one of the villages in the plain of Ono. But they thought to do me mischief.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "And I sent messengers unto them, saying, I [am] doing a great work, so that I cannot come down: why should the work cease, whilst I leave it, and come down to you?",
+          "searchText": "And I sent messengers unto them, saying, I am doing a great work, so that I cannot come down: why should the work cease, whilst I leave it, and come down to you?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Yet they sent unto me four times after this sort; and I answered them after the same manner.",
+          "searchText": "Yet they sent unto me four times after this sort; and I answered them after the same manner.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Then sent Sanballat his servant unto me in like manner the fifth time with an open letter in his hand;",
+          "searchText": "Then sent Sanballat his servant unto me in like manner the fifth time with an open letter in his hand;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Wherein [was] written, It is reported among the heathen, and Gashmu saith [it, that] thou and the Jews think to rebel: for which cause thou buildest the wall, that thou mayest be their king, according to these words.",
+          "searchText": "Wherein was written, It is reported among the heathen, and Gashmu saith it, that thou and the Jews think to rebel: for which cause thou buildest the wall, that thou mayest be their king, according to these words.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And thou hast also appointed prophets to preach of thee at Jerusalem, saying, [There is] a king in Judah: and now shall it be reported to the king according to these words. Come now therefore, and let us take counsel together.",
+          "searchText": "And thou hast also appointed prophets to preach of thee at Jerusalem, saying, There is a king in Judah: and now shall it be reported to the king according to these words. Come now therefore, and let us take counsel together.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Then I sent unto him, saying, There are no such things done as thou sayest, but thou feignest them out of thine own heart.",
+          "searchText": "Then I sent unto him, saying, There are no such things done as thou sayest, but thou feignest them out of thine own heart.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "For they all made us afraid, saying, Their hands shall be weakened from the work, that it be not done. Now therefore, [O God], strengthen my hands.",
+          "searchText": "For they all made us afraid, saying, Their hands shall be weakened from the work, that it be not done. Now therefore, O God, strengthen my hands.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Afterward I came unto the house of Shemaiah the son of Delaiah the son of Mehetabeel, who [was] shut up; and he said, Let us meet together in the house of God, within the temple, and let us shut the doors of the temple: for they will come to slay thee; yea, in the night will they come to slay thee.",
+          "searchText": "Afterward I came unto the house of Shemaiah the son of Delaiah the son of Mehetabeel, who was shut up; and he said, Let us meet together in the house of God, within the temple, and let us shut the doors of the temple: for they will come to slay thee; yea, in the night will they come to slay thee.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And I said, Should such a man as I flee? and who [is there], that, [being] as I [am], would go into the temple to save his life? I will not go in.",
+          "searchText": "And I said, Should such a man as I flee? and who is there, that, being as I am, would go into the temple to save his life? I will not go in.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And, lo, I perceived that God had not sent him; but that he pronounced this prophecy against me: for Tobiah and Sanballat had hired him.",
+          "searchText": "And, lo, I perceived that God had not sent him; but that he pronounced this prophecy against me: for Tobiah and Sanballat had hired him.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Therefore [was] he hired, that I should be afraid, and do so, and sin, and [that] they might have [matter] for an evil report, that they might reproach me.",
+          "searchText": "Therefore was he hired, that I should be afraid, and do so, and sin, and that they might have matter for an evil report, that they might reproach me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "My God, think thou upon Tobiah and Sanballat according to these their works, and on the prophetess Noadiah, and the rest of the prophets, that would have put me in fear.",
+          "searchText": "My God, think thou upon Tobiah and Sanballat according to these their works, and on the prophetess Noadiah, and the rest of the prophets, that would have put me in fear.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "So the wall was finished in the twenty and fifth [day] of [the month] Elul, in fifty and two days.",
+          "searchText": "So the wall was finished in the twenty and fifth day of the month Elul, in fifty and two days.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 16,
+          "textContent": "And it came to pass, that when all our enemies heard [thereof], and all the heathen that [were] about us saw [these things], they were much cast down in their own eyes: for they perceived that this work was wrought of our God.",
+          "searchText": "And it came to pass, that when all our enemies heard thereof, and all the heathen that were about us saw these things, they were much cast down in their own eyes: for they perceived that this work was wrought of our God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Moreover in those days the nobles of Judah sent many letters unto Tobiah, and [the letters] of Tobiah came unto them.",
+          "searchText": "Moreover in those days the nobles of Judah sent many letters unto Tobiah, and the letters of Tobiah came unto them.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "For [there were] many in Judah sworn unto him, because he [was] the son in law of Shechaniah the son of Arah; and his son Johanan had taken the daughter of Meshullam the son of Berechiah.",
+          "searchText": "For there were many in Judah sworn unto him, because he was the son in law of Shechaniah the son of Arah; and his son Johanan had taken the daughter of Meshullam the son of Berechiah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Also they reported his good deeds before me, and uttered my words to him. [And] Tobiah sent letters to put me in fear.",
+          "searchText": "Also they reported his good deeds before me, and uttered my words to him. And Tobiah sent letters to put me in fear.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 7,
+      "verseCount": 73,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed,",
+          "searchText": "Now it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "That I gave my brother Hanani, and Hananiah the ruler of the palace, charge over Jerusalem: for he [was] a faithful man, and feared God above many.",
+          "searchText": "That I gave my brother Hanani, and Hananiah the ruler of the palace, charge over Jerusalem: for he was a faithful man, and feared God above many.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "And I said unto them, Let not the gates of Jerusalem be opened until the sun be hot; and while they stand by, let them shut the doors, and bar [them]: and appoint watches of the inhabitants of Jerusalem, every one in his watch, and every one [to be] over against his house.",
+          "searchText": "And I said unto them, Let not the gates of Jerusalem be opened until the sun be hot; and while they stand by, let them shut the doors, and bar them: and appoint watches of the inhabitants of Jerusalem, every one in his watch, and every one to be over against his house.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Now the city [was] large and great: but the people [were] few therein, and the houses [were] not builded.",
+          "searchText": "Now the city was large and great: but the people were few therein, and the houses were not builded.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And my God put into mine heart to gather together the nobles, and the rulers, and the people, that they might be reckoned by genealogy. And I found a register of the genealogy of them which came up at the first, and found written therein,",
+          "searchText": "And my God put into mine heart to gather together the nobles, and the rulers, and the people, that they might be reckoned by genealogy. And I found a register of the genealogy of them which came up at the first, and found written therein,",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "These [are] the children of the province, that went up out of the captivity, of those that had been carried away, whom Nebuchadnezzar the king of Babylon had carried away, and came again to Jerusalem and to Judah, every one unto his city;",
+          "searchText": "These are the children of the province, that went up out of the captivity, of those that had been carried away, whom Nebuchadnezzar the king of Babylon had carried away, and came again to Jerusalem and to Judah, every one unto his city;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Who came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, Baanah. The number, [I say], of the men of the people of Israel [was this];",
+          "searchText": "Who came with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, Baanah. The number, I say, of the men of the people of Israel was this;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "The children of Parosh, two thousand an hundred seventy and two.",
+          "searchText": "The children of Parosh, two thousand an hundred seventy and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "The children of Shephatiah, three hundred seventy and two.",
+          "searchText": "The children of Shephatiah, three hundred seventy and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "The children of Arah, six hundred fifty and two.",
+          "searchText": "The children of Arah, six hundred fifty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "The children of Pahathmoab, of the children of Jeshua and Joab, two thousand and eight hundred [and] eighteen.",
+          "searchText": "The children of Pahathmoab, of the children of Jeshua and Joab, two thousand and eight hundred and eighteen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "The children of Elam, a thousand two hundred fifty and four.",
+          "searchText": "The children of Elam, a thousand two hundred fifty and four.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "The children of Zattu, eight hundred forty and five.",
+          "searchText": "The children of Zattu, eight hundred forty and five.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "The children of Zaccai, seven hundred and threescore.",
+          "searchText": "The children of Zaccai, seven hundred and threescore.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "The children of Binnui, six hundred forty and eight.",
+          "searchText": "The children of Binnui, six hundred forty and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "The children of Bebai, six hundred twenty and eight.",
+          "searchText": "The children of Bebai, six hundred twenty and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "The children of Azgad, two thousand three hundred twenty and two.",
+          "searchText": "The children of Azgad, two thousand three hundred twenty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "The children of Adonikam, six hundred threescore and seven.",
+          "searchText": "The children of Adonikam, six hundred threescore and seven.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "The children of Bigvai, two thousand threescore and seven.",
+          "searchText": "The children of Bigvai, two thousand threescore and seven.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "The children of Adin, six hundred fifty and five.",
+          "searchText": "The children of Adin, six hundred fifty and five.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "The children of Ater of Hezekiah, ninety and eight.",
+          "searchText": "The children of Ater of Hezekiah, ninety and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "The children of Hashum, three hundred twenty and eight.",
+          "searchText": "The children of Hashum, three hundred twenty and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "The children of Bezai, three hundred twenty and four.",
+          "searchText": "The children of Bezai, three hundred twenty and four.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "The children of Hariph, an hundred and twelve.",
+          "searchText": "The children of Hariph, an hundred and twelve.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "The children of Gibeon, ninety and five.",
+          "searchText": "The children of Gibeon, ninety and five.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "The men of Bethlehem and Netophah, an hundred fourscore and eight.",
+          "searchText": "The men of Bethlehem and Netophah, an hundred fourscore and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "The men of Anathoth, an hundred twenty and eight.",
+          "searchText": "The men of Anathoth, an hundred twenty and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 28,
+          "textContent": "The men of Bethazmaveth, forty and two.",
+          "searchText": "The men of Bethazmaveth, forty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "The men of Kirjathjearim, Chephirah, and Beeroth, seven hundred forty and three.",
+          "searchText": "The men of Kirjathjearim, Chephirah, and Beeroth, seven hundred forty and three.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "The men of Ramah and Geba, six hundred twenty and one.",
+          "searchText": "The men of Ramah and Geba, six hundred twenty and one.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "The men of Michmas, an hundred and twenty and two.",
+          "searchText": "The men of Michmas, an hundred and twenty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 32,
+          "textContent": "The men of Bethel and Ai, an hundred twenty and three.",
+          "searchText": "The men of Bethel and Ai, an hundred twenty and three.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 33,
+          "textContent": "The men of the other Nebo, fifty and two.",
+          "searchText": "The men of the other Nebo, fifty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 34,
+          "textContent": "The children of the other Elam, a thousand two hundred fifty and four.",
+          "searchText": "The children of the other Elam, a thousand two hundred fifty and four.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 35,
+          "textContent": "The children of Harim, three hundred and twenty.",
+          "searchText": "The children of Harim, three hundred and twenty.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 36,
+          "textContent": "The children of Jericho, three hundred forty and five.",
+          "searchText": "The children of Jericho, three hundred forty and five.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 37,
+          "textContent": "The children of Lod, Hadid, and Ono, seven hundred twenty and one.",
+          "searchText": "The children of Lod, Hadid, and Ono, seven hundred twenty and one.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 38,
+          "textContent": "The children of Senaah, three thousand nine hundred and thirty.",
+          "searchText": "The children of Senaah, three thousand nine hundred and thirty.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 39,
+          "textContent": "The priests: the children of Jedaiah, of the house of Jeshua, nine hundred seventy and three.",
+          "searchText": "The priests: the children of Jedaiah, of the house of Jeshua, nine hundred seventy and three.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 40,
+          "textContent": "The children of Immer, a thousand fifty and two.",
+          "searchText": "The children of Immer, a thousand fifty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 41,
+          "textContent": "The children of Pashur, a thousand two hundred forty and seven.",
+          "searchText": "The children of Pashur, a thousand two hundred forty and seven.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 42,
+          "textContent": "The children of Harim, a thousand and seventeen.",
+          "searchText": "The children of Harim, a thousand and seventeen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 43,
+          "textContent": "The Levites: the children of Jeshua, of Kadmiel, [and] of the children of Hodevah, seventy and four.",
+          "searchText": "The Levites: the children of Jeshua, of Kadmiel, and of the children of Hodevah, seventy and four.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 44,
+          "textContent": "The singers: the children of Asaph, an hundred forty and eight.",
+          "searchText": "The singers: the children of Asaph, an hundred forty and eight.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 45,
+          "textContent": "The porters: the children of Shallum, the children of Ater, the children of Talmon, the children of Akkub, the children of Hatita, the children of Shobai, an hundred thirty and eight.",
+          "searchText": "The porters: the children of Shallum, the children of Ater, the children of Talmon, the children of Akkub, the children of Hatita, the children of Shobai, an hundred thirty and eight.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 46,
+          "textContent": "The Nethinims: the children of Ziha, the children of Hashupha, the children of Tabbaoth,",
+          "searchText": "The Nethinims: the children of Ziha, the children of Hashupha, the children of Tabbaoth,",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 47,
+          "textContent": "The children of Keros, the children of Sia, the children of Padon,",
+          "searchText": "The children of Keros, the children of Sia, the children of Padon,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 48,
+          "textContent": "The children of Lebana, the children of Hagaba, the children of Shalmai,",
+          "searchText": "The children of Lebana, the children of Hagaba, the children of Shalmai,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 49,
+          "textContent": "The children of Hanan, the children of Giddel, the children of Gahar,",
+          "searchText": "The children of Hanan, the children of Giddel, the children of Gahar,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 50,
+          "textContent": "The children of Reaiah, the children of Rezin, the children of Nekoda,",
+          "searchText": "The children of Reaiah, the children of Rezin, the children of Nekoda,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 51,
+          "textContent": "The children of Gazzam, the children of Uzza, the children of Phaseah,",
+          "searchText": "The children of Gazzam, the children of Uzza, the children of Phaseah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 52,
+          "textContent": "The children of Besai, the children of Meunim, the children of Nephishesim,",
+          "searchText": "The children of Besai, the children of Meunim, the children of Nephishesim,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 53,
+          "textContent": "The children of Bakbuk, the children of Hakupha, the children of Harhur,",
+          "searchText": "The children of Bakbuk, the children of Hakupha, the children of Harhur,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 54,
+          "textContent": "The children of Bazlith, the children of Mehida, the children of Harsha,",
+          "searchText": "The children of Bazlith, the children of Mehida, the children of Harsha,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 55,
+          "textContent": "The children of Barkos, the children of Sisera, the children of Tamah,",
+          "searchText": "The children of Barkos, the children of Sisera, the children of Tamah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 56,
+          "textContent": "The children of Neziah, the children of Hatipha.",
+          "searchText": "The children of Neziah, the children of Hatipha.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 57,
+          "textContent": "The children of Solomon\u2019s servants: the children of Sotai, the children of Sophereth, the children of Perida,",
+          "searchText": "The children of Solomon\u2019s servants: the children of Sotai, the children of Sophereth, the children of Perida,",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 58,
+          "textContent": "The children of Jaala, the children of Darkon, the children of Giddel,",
+          "searchText": "The children of Jaala, the children of Darkon, the children of Giddel,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 59,
+          "textContent": "The children of Shephatiah, the children of Hattil, the children of Pochereth of Zebaim, the children of Amon.",
+          "searchText": "The children of Shephatiah, the children of Hattil, the children of Pochereth of Zebaim, the children of Amon.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 60,
+          "textContent": "All the Nethinims, and the children of Solomon\u2019s servants, [were] three hundred ninety and two.",
+          "searchText": "All the Nethinims, and the children of Solomon\u2019s servants, were three hundred ninety and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 61,
+          "textContent": "And these [were] they which went up [also] from Telmelah, Telharesha, Cherub, Addon, and Immer: but they could not shew their father\u2019s house, nor their seed, whether they [were] of Israel.",
+          "searchText": "And these were they which went up also from Telmelah, Telharesha, Cherub, Addon, and Immer: but they could not shew their father\u2019s house, nor their seed, whether they were of Israel.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 62,
+          "textContent": "The children of Delaiah, the children of Tobiah, the children of Nekoda, six hundred forty and two.",
+          "searchText": "The children of Delaiah, the children of Tobiah, the children of Nekoda, six hundred forty and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 63,
+          "textContent": "And of the priests: the children of Habaiah, the children of Koz, the children of Barzillai, which took [one] of the daughters of Barzillai the Gileadite to wife, and was called after their name.",
+          "searchText": "And of the priests: the children of Habaiah, the children of Koz, the children of Barzillai, which took one of the daughters of Barzillai the Gileadite to wife, and was called after their name.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 64,
+          "textContent": "These sought their register [among] those that were reckoned by genealogy, but it was not found: therefore were they, as polluted, put from the priesthood.",
+          "searchText": "These sought their register among those that were reckoned by genealogy, but it was not found: therefore were they, as polluted, put from the priesthood.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 65,
+          "textContent": "And the Tirshatha said unto them, that they should not eat of the most holy things, till there stood [up] a priest with Urim and Thummim.",
+          "searchText": "And the Tirshatha said unto them, that they should not eat of the most holy things, till there stood up a priest with Urim and Thummim.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 66,
+          "textContent": "The whole congregation together [was] forty and two thousand three hundred and threescore,",
+          "searchText": "The whole congregation together was forty and two thousand three hundred and threescore,",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 67,
+          "textContent": "Beside their manservants and their maidservants, of whom [there were] seven thousand three hundred thirty and seven: and they had two hundred forty and five singing men and singing women.",
+          "searchText": "Beside their manservants and their maidservants, of whom there were seven thousand three hundred thirty and seven: and they had two hundred forty and five singing men and singing women.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 68,
+          "textContent": "Their horses, seven hundred thirty and six: their mules, two hundred forty and five:",
+          "searchText": "Their horses, seven hundred thirty and six: their mules, two hundred forty and five:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 69,
+          "textContent": "[Their] camels, four hundred thirty and five: six thousand seven hundred and twenty asses.",
+          "searchText": "Their camels, four hundred thirty and five: six thousand seven hundred and twenty asses.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 70,
+          "textContent": "And some of the chief of the fathers gave unto the work. The Tirshatha gave to the treasure a thousand drams of gold, fifty basons, five hundred and thirty priests\u2019 garments.",
+          "searchText": "And some of the chief of the fathers gave unto the work. The Tirshatha gave to the treasure a thousand drams of gold, fifty basons, five hundred and thirty priests\u2019 garments.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 71,
+          "textContent": "And [some] of the chief of the fathers gave to the treasure of the work twenty thousand drams of gold, and two thousand and two hundred pound of silver.",
+          "searchText": "And some of the chief of the fathers gave to the treasure of the work twenty thousand drams of gold, and two thousand and two hundred pound of silver.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 72,
+          "textContent": "And [that] which the rest of the people gave [was] twenty thousand drams of gold, and two thousand pound of silver, and threescore and seven priests\u2019 garments.",
+          "searchText": "And that which the rest of the people gave was twenty thousand drams of gold, and two thousand pound of silver, and threescore and seven priests\u2019 garments.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 73,
+          "textContent": "So the priests, and the Levites, and the porters, and the singers, and [some] of the people, and the Nethinims, and all Israel, dwelt in their cities; and when the seventh month came, the children of Israel [were] in their cities.",
+          "searchText": "So the priests, and the Levites, and the porters, and the singers, and some of the people, and the Nethinims, and all Israel, dwelt in their cities; and when the seventh month came, the children of Israel were in their cities.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 8,
+      "verseCount": 18,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "And all the people gathered themselves together as one man into the street that [was] before the water gate; and they spake unto Ezra the scribe to bring the book of the law of Moses, which the LORD had commanded to Israel.",
+          "searchText": "And all the people gathered themselves together as one man into the street that was before the water gate; and they spake unto Ezra the scribe to bring the book of the law of Moses, which the LORD had commanded to Israel.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And Ezra the priest brought the law before the congregation both of men and women, and all that could hear with understanding, upon the first day of the seventh month.",
+          "searchText": "And Ezra the priest brought the law before the congregation both of men and women, and all that could hear with understanding, upon the first day of the seventh month.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "And he read therein before the street that [was] before the water gate from the morning until midday, before the men and the women, and those that could understand; and the ears of all the people [were attentive] unto the book of the law.",
+          "searchText": "And he read therein before the street that was before the water gate from the morning until midday, before the men and the women, and those that could understand; and the ears of all the people were attentive unto the book of the law.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And Ezra the scribe stood upon a pulpit of wood, which they had made for the purpose; and beside him stood Mattithiah, and Shema, and Anaiah, and Urijah, and Hilkiah, and Maaseiah, on his right hand; and on his left hand, Pedaiah, and Mishael, and Malchiah, and Hashum, and Hashbadana, Zechariah, [and] Meshullam.",
+          "searchText": "And Ezra the scribe stood upon a pulpit of wood, which they had made for the purpose; and beside him stood Mattithiah, and Shema, and Anaiah, and Urijah, and Hilkiah, and Maaseiah, on his right hand; and on his left hand, Pedaiah, and Mishael, and Malchiah, and Hashum, and Hashbadana, Zechariah, and Meshullam.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And Ezra opened the book in the sight of all the people; (for he was above all the people;) and when he opened it, all the people stood up:",
+          "searchText": "And Ezra opened the book in the sight of all the people; (for he was above all the people;) and when he opened it, all the people stood up:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "And Ezra blessed the LORD, the great God. And all the people answered, Amen, Amen, with lifting up their hands: and they bowed their heads, and worshipped the LORD with [their] faces to the ground.",
+          "searchText": "And Ezra blessed the LORD, the great God. And all the people answered, Amen, Amen, with lifting up their hands: and they bowed their heads, and worshipped the LORD with their faces to the ground.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Also Jeshua, and Bani, and Sherebiah, Jamin, Akkub, Shabbethai, Hodijah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, Pelaiah, and the Levites, caused the people to understand the law: and the people [stood] in their place.",
+          "searchText": "Also Jeshua, and Bani, and Sherebiah, Jamin, Akkub, Shabbethai, Hodijah, Maaseiah, Kelita, Azariah, Jozabad, Hanan, Pelaiah, and the Levites, caused the people to understand the law: and the people stood in their place.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "So they read in the book in the law of God distinctly, and gave the sense, and caused [them] to understand the reading.",
+          "searchText": "So they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And Nehemiah, which [is] the Tirshatha, and Ezra the priest the scribe, and the Levites that taught the people, said unto all the people, This day [is] holy unto the LORD your God; mourn not, nor weep. For all the people wept, when they heard the words of the law.",
+          "searchText": "And Nehemiah, which is the Tirshatha, and Ezra the priest the scribe, and the Levites that taught the people, said unto all the people, This day is holy unto the LORD your God; mourn not, nor weep. For all the people wept, when they heard the words of the law.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for [this] day [is] holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
+          "searchText": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "So the Levites stilled all the people, saying, Hold your peace, for the day [is] holy; neither be ye grieved.",
+          "searchText": "So the Levites stilled all the people, saying, Hold your peace, for the day is holy; neither be ye grieved.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And all the people went their way to eat, and to drink, and to send portions, and to make great mirth, because they had understood the words that were declared unto them.",
+          "searchText": "And all the people went their way to eat, and to drink, and to send portions, and to make great mirth, because they had understood the words that were declared unto them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "And on the second day were gathered together the chief of the fathers of all the people, the priests, and the Levites, unto Ezra the scribe, even to understand the words of the law.",
+          "searchText": "And on the second day were gathered together the chief of the fathers of all the people, the priests, and the Levites, unto Ezra the scribe, even to understand the words of the law.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And they found written in the law which the LORD had commanded by Moses, that the children of Israel should dwell in booths in the feast of the seventh month:",
+          "searchText": "And they found written in the law which the LORD had commanded by Moses, that the children of Israel should dwell in booths in the feast of the seventh month:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "And that they should publish and proclaim in all their cities, and in Jerusalem, saying, Go forth unto the mount, and fetch olive branches, and pine branches, and myrtle branches, and palm branches, and branches of thick trees, to make booths, as [it is] written.",
+          "searchText": "And that they should publish and proclaim in all their cities, and in Jerusalem, saying, Go forth unto the mount, and fetch olive branches, and pine branches, and myrtle branches, and palm branches, and branches of thick trees, to make booths, as it is written.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "So the people went forth, and brought [them], and made themselves booths, every one upon the roof of his house, and in their courts, and in the courts of the house of God, and in the street of the water gate, and in the street of the gate of Ephraim.",
+          "searchText": "So the people went forth, and brought them, and made themselves booths, every one upon the roof of his house, and in their courts, and in the courts of the house of God, and in the street of the water gate, and in the street of the gate of Ephraim.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "And all the congregation of them that were come again out of the captivity made booths, and sat under the booths: for since the days of Jeshua the son of Nun unto that day had not the children of Israel done so. And there was very great gladness.",
+          "searchText": "And all the congregation of them that were come again out of the captivity made booths, and sat under the booths: for since the days of Jeshua the son of Nun unto that day had not the children of Israel done so. And there was very great gladness.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Also day by day, from the first day unto the last day, he read in the book of the law of God. And they kept the feast seven days; and on the eighth day [was] a solemn assembly, according unto the manner.",
+          "searchText": "Also day by day, from the first day unto the last day, he read in the book of the law of God. And they kept the feast seven days; and on the eighth day was a solemn assembly, according unto the manner.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 9,
+      "verseCount": 38,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now in the twenty and fourth day of this month the children of Israel were assembled with fasting, and with sackclothes, and earth upon them.",
+          "searchText": "Now in the twenty and fourth day of this month the children of Israel were assembled with fasting, and with sackclothes, and earth upon them.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.",
+          "searchText": "And the seed of Israel separated themselves from all strangers, and stood and confessed their sins, and the iniquities of their fathers.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "And they stood up in their place, and read in the book of the law of the LORD their God [one] fourth part of the day; and [another] fourth part they confessed, and worshipped the LORD their God.",
+          "searchText": "And they stood up in their place, and read in the book of the law of the LORD their God one fourth part of the day; and another fourth part they confessed, and worshipped the LORD their God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Then stood up upon the stairs, of the Levites, Jeshua, and Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, [and] Chenani, and cried with a loud voice unto the LORD their God.",
+          "searchText": "Then stood up upon the stairs, of the Levites, Jeshua, and Bani, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani, and cried with a loud voice unto the LORD their God.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Then the Levites, Jeshua, and Kadmiel, Bani, Hashabniah, Sherebiah, Hodijah, Shebaniah, [and] Pethahiah, said, Stand up [and] bless the LORD your God for ever and ever: and blessed be thy glorious name, which is exalted above all blessing and praise.",
+          "searchText": "Then the Levites, Jeshua, and Kadmiel, Bani, Hashabniah, Sherebiah, Hodijah, Shebaniah, and Pethahiah, said, Stand up and bless the LORD your God for ever and ever: and blessed be thy glorious name, which is exalted above all blessing and praise.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Thou, [even] thou, [art] LORD alone; thou hast made heaven, the heaven of heavens, with all their host, the earth, and all [things] that [are] therein, the seas, and all that [is] therein, and thou preservest them all; and the host of heaven worshippeth thee.",
+          "searchText": "Thou, even thou, art LORD alone; thou hast made heaven, the heaven of heavens, with all their host, the earth, and all things that are therein, the seas, and all that is therein, and thou preservest them all; and the host of heaven worshippeth thee.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Thou [art] the LORD the God, who didst choose Abram, and broughtest him forth out of Ur of the Chaldees, and gavest him the name of Abraham;",
+          "searchText": "Thou art the LORD the God, who didst choose Abram, and broughtest him forth out of Ur of the Chaldees, and gavest him the name of Abraham;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And foundest his heart faithful before thee, and madest a covenant with him to give the land of the Canaanites, the Hittites, the Amorites, and the Perizzites, and the Jebusites, and the Girgashites, to give [it, I say], to his seed, and hast performed thy words; for thou [art] righteous:",
+          "searchText": "And foundest his heart faithful before thee, and madest a covenant with him to give the land of the Canaanites, the Hittites, the Amorites, and the Perizzites, and the Jebusites, and the Girgashites, to give it, I say, to his seed, and hast performed thy words; for thou art righteous:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And didst see the affliction of our fathers in Egypt, and heardest their cry by the Red sea;",
+          "searchText": "And didst see the affliction of our fathers in Egypt, and heardest their cry by the Red sea;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And shewedst signs and wonders upon Pharaoh, and on all his servants, and on all the people of his land: for thou knewest that they dealt proudly against them. So didst thou get thee a name, as [it is] this day.",
+          "searchText": "And shewedst signs and wonders upon Pharaoh, and on all his servants, and on all the people of his land: for thou knewest that they dealt proudly against them. So didst thou get thee a name, as it is this day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And thou didst divide the sea before them, so that they went through the midst of the sea on the dry land; and their persecutors thou threwest into the deeps, as a stone into the mighty waters.",
+          "searchText": "And thou didst divide the sea before them, so that they went through the midst of the sea on the dry land; and their persecutors thou threwest into the deeps, as a stone into the mighty waters.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Moreover thou leddest them in the day by a cloudy pillar; and in the night by a pillar of fire, to give them light in the way wherein they should go.",
+          "searchText": "Moreover thou leddest them in the day by a cloudy pillar; and in the night by a pillar of fire, to give them light in the way wherein they should go.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Thou camest down also upon mount Sinai, and spakest with them from heaven, and gavest them right judgments, and true laws, good statutes and commandments:",
+          "searchText": "Thou camest down also upon mount Sinai, and spakest with them from heaven, and gavest them right judgments, and true laws, good statutes and commandments:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And madest known unto them thy holy sabbath, and commandedst them precepts, statutes, and laws, by the hand of Moses thy servant:",
+          "searchText": "And madest known unto them thy holy sabbath, and commandedst them precepts, statutes, and laws, by the hand of Moses thy servant:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "And gavest them bread from heaven for their hunger, and broughtest forth water for them out of the rock for their thirst, and promisedst them that they should go in to possess the land which thou hadst sworn to give them.",
+          "searchText": "And gavest them bread from heaven for their hunger, and broughtest forth water for them out of the rock for their thirst, and promisedst them that they should go in to possess the land which thou hadst sworn to give them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "But they and our fathers dealt proudly, and hardened their necks, and hearkened not to thy commandments,",
+          "searchText": "But they and our fathers dealt proudly, and hardened their necks, and hearkened not to thy commandments,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "And refused to obey, neither were mindful of thy wonders that thou didst among them; but hardened their necks, and in their rebellion appointed a captain to return to their bondage: but thou [art] a God ready to pardon, gracious and merciful, slow to anger, and of great kindness, and forsookest them not.",
+          "searchText": "And refused to obey, neither were mindful of thy wonders that thou didst among them; but hardened their necks, and in their rebellion appointed a captain to return to their bondage: but thou art a God ready to pardon, gracious and merciful, slow to anger, and of great kindness, and forsookest them not.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Yea, when they had made them a molten calf, and said, This [is] thy God that brought thee up out of Egypt, and had wrought great provocations;",
+          "searchText": "Yea, when they had made them a molten calf, and said, This is thy God that brought thee up out of Egypt, and had wrought great provocations;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Yet thou in thy manifold mercies forsookest them not in the wilderness: the pillar of the cloud departed not from them by day, to lead them in the way; neither the pillar of fire by night, to shew them light, and the way wherein they should go.",
+          "searchText": "Yet thou in thy manifold mercies forsookest them not in the wilderness: the pillar of the cloud departed not from them by day, to lead them in the way; neither the pillar of fire by night, to shew them light, and the way wherein they should go.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "Thou gavest also thy good spirit to instruct them, and withheldest not thy manna from their mouth, and gavest them water for their thirst.",
+          "searchText": "Thou gavest also thy good spirit to instruct them, and withheldest not thy manna from their mouth, and gavest them water for their thirst.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Yea, forty years didst thou sustain them in the wilderness, [so that] they lacked nothing; their clothes waxed not old, and their feet swelled not.",
+          "searchText": "Yea, forty years didst thou sustain them in the wilderness, so that they lacked nothing; their clothes waxed not old, and their feet swelled not.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "Moreover thou gavest them kingdoms and nations, and didst divide them into corners: so they possessed the land of Sihon, and the land of the king of Heshbon, and the land of Og king of Bashan.",
+          "searchText": "Moreover thou gavest them kingdoms and nations, and didst divide them into corners: so they possessed the land of Sihon, and the land of the king of Heshbon, and the land of Og king of Bashan.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "Their children also multipliedst thou as the stars of heaven, and broughtest them into the land, concerning which thou hadst promised to their fathers, that they should go in to possess [it].",
+          "searchText": "Their children also multipliedst thou as the stars of heaven, and broughtest them into the land, concerning which thou hadst promised to their fathers, that they should go in to possess it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "So the children went in and possessed the land, and thou subduedst before them the inhabitants of the land, the Canaanites, and gavest them into their hands, with their kings, and the people of the land, that they might do with them as they would.",
+          "searchText": "So the children went in and possessed the land, and thou subduedst before them the inhabitants of the land, the Canaanites, and gavest them into their hands, with their kings, and the people of the land, that they might do with them as they would.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "And they took strong cities, and a fat land, and possessed houses full of all goods, wells digged, vineyards, and oliveyards, and fruit trees in abundance: so they did eat, and were filled, and became fat, and delighted themselves in thy great goodness.",
+          "searchText": "And they took strong cities, and a fat land, and possessed houses full of all goods, wells digged, vineyards, and oliveyards, and fruit trees in abundance: so they did eat, and were filled, and became fat, and delighted themselves in thy great goodness.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "Nevertheless they were disobedient, and rebelled against thee, and cast thy law behind their backs, and slew thy prophets which testified against them to turn them to thee, and they wrought great provocations.",
+          "searchText": "Nevertheless they were disobedient, and rebelled against thee, and cast thy law behind their backs, and slew thy prophets which testified against them to turn them to thee, and they wrought great provocations.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "Therefore thou deliveredst them into the hand of their enemies, who vexed them: and in the time of their trouble, when they cried unto thee, thou heardest [them] from heaven; and according to thy manifold mercies thou gavest them saviours, who saved them out of the hand of their enemies.",
+          "searchText": "Therefore thou deliveredst them into the hand of their enemies, who vexed them: and in the time of their trouble, when they cried unto thee, thou heardest them from heaven; and according to thy manifold mercies thou gavest them saviours, who saved them out of the hand of their enemies.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 28,
+          "textContent": "But after they had rest, they did evil again before thee: therefore leftest thou them in the hand of their enemies, so that they had the dominion over them: yet when they returned, and cried unto thee, thou heardest [them] from heaven; and many times didst thou deliver them according to thy mercies;",
+          "searchText": "But after they had rest, they did evil again before thee: therefore leftest thou them in the hand of their enemies, so that they had the dominion over them: yet when they returned, and cried unto thee, thou heardest them from heaven; and many times didst thou deliver them according to thy mercies;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "And testifiedst against them, that thou mightest bring them again unto thy law: yet they dealt proudly, and hearkened not unto thy commandments, but sinned against thy judgments, (which if a man do, he shall live in them;) and withdrew the shoulder, and hardened their neck, and would not hear.",
+          "searchText": "And testifiedst against them, that thou mightest bring them again unto thy law: yet they dealt proudly, and hearkened not unto thy commandments, but sinned against thy judgments, (which if a man do, he shall live in them;) and withdrew the shoulder, and hardened their neck, and would not hear.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "Yet many years didst thou forbear them, and testifiedst against them by thy spirit in thy prophets: yet would they not give ear: therefore gavest thou them into the hand of the people of the lands.",
+          "searchText": "Yet many years didst thou forbear them, and testifiedst against them by thy spirit in thy prophets: yet would they not give ear: therefore gavest thou them into the hand of the people of the lands.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "Nevertheless for thy great mercies\u2019 sake thou didst not utterly consume them, nor forsake them; for thou [art] a gracious and merciful God.",
+          "searchText": "Nevertheless for thy great mercies\u2019 sake thou didst not utterly consume them, nor forsake them; for thou art a gracious and merciful God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 32,
+          "textContent": "Now therefore, our God, the great, the mighty, and the terrible God, who keepest covenant and mercy, let not all the trouble seem little before thee, that hath come upon us, on our kings, on our princes, and on our priests, and on our prophets, and on our fathers, and on all thy people, since the time of the kings of Assyria unto this day.",
+          "searchText": "Now therefore, our God, the great, the mighty, and the terrible God, who keepest covenant and mercy, let not all the trouble seem little before thee, that hath come upon us, on our kings, on our princes, and on our priests, and on our prophets, and on our fathers, and on all thy people, since the time of the kings of Assyria unto this day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 33,
+          "textContent": "Howbeit thou [art] just in all that is brought upon us; for thou hast done right, but we have done wickedly:",
+          "searchText": "Howbeit thou art just in all that is brought upon us; for thou hast done right, but we have done wickedly:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 34,
+          "textContent": "Neither have our kings, our princes, our priests, nor our fathers, kept thy law, nor hearkened unto thy commandments and thy testimonies, wherewith thou didst testify against them.",
+          "searchText": "Neither have our kings, our princes, our priests, nor our fathers, kept thy law, nor hearkened unto thy commandments and thy testimonies, wherewith thou didst testify against them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 35,
+          "textContent": "For they have not served thee in their kingdom, and in thy great goodness that thou gavest them, and in the large and fat land which thou gavest before them, neither turned they from their wicked works.",
+          "searchText": "For they have not served thee in their kingdom, and in thy great goodness that thou gavest them, and in the large and fat land which thou gavest before them, neither turned they from their wicked works.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 36,
+          "textContent": "Behold, we [are] servants this day, and [for] the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we [are] servants in it:",
+          "searchText": "Behold, we are servants this day, and for the land that thou gavest unto our fathers to eat the fruit thereof and the good thereof, behold, we are servants in it:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 37,
+          "textContent": "And it yieldeth much increase unto the kings whom thou hast set over us because of our sins: also they have dominion over our bodies, and over our cattle, at their pleasure, and we [are] in great distress.",
+          "searchText": "And it yieldeth much increase unto the kings whom thou hast set over us because of our sins: also they have dominion over our bodies, and over our cattle, at their pleasure, and we are in great distress.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 38,
+          "textContent": "And because of all this we make a sure [covenant], and write [it]; and our princes, Levites, [and] priests, seal [unto it].",
+          "searchText": "And because of all this we make a sure covenant, and write it; and our princes, Levites, and priests, seal unto it.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 10,
+      "verseCount": 39,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now those that sealed [were], Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah,",
+          "searchText": "Now those that sealed were, Nehemiah, the Tirshatha, the son of Hachaliah, and Zidkijah,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Seraiah, Azariah, Jeremiah,",
+          "searchText": "Seraiah, Azariah, Jeremiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Pashur, Amariah, Malchijah,",
+          "searchText": "Pashur, Amariah, Malchijah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Hattush, Shebaniah, Malluch,",
+          "searchText": "Hattush, Shebaniah, Malluch,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Harim, Meremoth, Obadiah,",
+          "searchText": "Harim, Meremoth, Obadiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Daniel, Ginnethon, Baruch,",
+          "searchText": "Daniel, Ginnethon, Baruch,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Meshullam, Abijah, Mijamin,",
+          "searchText": "Meshullam, Abijah, Mijamin,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Maaziah, Bilgai, Shemaiah: these [were] the priests.",
+          "searchText": "Maaziah, Bilgai, Shemaiah: these were the priests.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And the Levites: both Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel;",
+          "searchText": "And the Levites: both Jeshua the son of Azaniah, Binnui of the sons of Henadad, Kadmiel;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And their brethren, Shebaniah, Hodijah, Kelita, Pelaiah, Hanan,",
+          "searchText": "And their brethren, Shebaniah, Hodijah, Kelita, Pelaiah, Hanan,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Micha, Rehob, Hashabiah,",
+          "searchText": "Micha, Rehob, Hashabiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Zaccur, Sherebiah, Shebaniah,",
+          "searchText": "Zaccur, Sherebiah, Shebaniah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Hodijah, Bani, Beninu.",
+          "searchText": "Hodijah, Bani, Beninu.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "The chief of the people; Parosh, Pahathmoab, Elam, Zatthu, Bani,",
+          "searchText": "The chief of the people; Parosh, Pahathmoab, Elam, Zatthu, Bani,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Bunni, Azgad, Bebai,",
+          "searchText": "Bunni, Azgad, Bebai,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Adonijah, Bigvai, Adin,",
+          "searchText": "Adonijah, Bigvai, Adin,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Ater, Hizkijah, Azzur,",
+          "searchText": "Ater, Hizkijah, Azzur,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Hodijah, Hashum, Bezai,",
+          "searchText": "Hodijah, Hashum, Bezai,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Hariph, Anathoth, Nebai,",
+          "searchText": "Hariph, Anathoth, Nebai,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "Magpiash, Meshullam, Hezir,",
+          "searchText": "Magpiash, Meshullam, Hezir,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Meshezabeel, Zadok, Jaddua,",
+          "searchText": "Meshezabeel, Zadok, Jaddua,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "Pelatiah, Hanan, Anaiah,",
+          "searchText": "Pelatiah, Hanan, Anaiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "Hoshea, Hananiah, Hashub,",
+          "searchText": "Hoshea, Hananiah, Hashub,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "Hallohesh, Pileha, Shobek,",
+          "searchText": "Hallohesh, Pileha, Shobek,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "Rehum, Hashabnah, Maaseiah,",
+          "searchText": "Rehum, Hashabnah, Maaseiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "And Ahijah, Hanan, Anan,",
+          "searchText": "And Ahijah, Hanan, Anan,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "Malluch, Harim, Baanah.",
+          "searchText": "Malluch, Harim, Baanah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 28,
+          "textContent": "And the rest of the people, the priests, the Levites, the porters, the singers, the Nethinims, and all they that had separated themselves from the people of the lands unto the law of God, their wives, their sons, and their daughters, every one having knowledge, and having understanding;",
+          "searchText": "And the rest of the people, the priests, the Levites, the porters, the singers, the Nethinims, and all they that had separated themselves from the people of the lands unto the law of God, their wives, their sons, and their daughters, every one having knowledge, and having understanding;",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "They clave to their brethren, their nobles, and entered into a curse, and into an oath, to walk in God\u2019s law, which was given by Moses the servant of God, and to observe and do all the commandments of the LORD our Lord, and his judgments and his statutes;",
+          "searchText": "They clave to their brethren, their nobles, and entered into a curse, and into an oath, to walk in God\u2019s law, which was given by Moses the servant of God, and to observe and do all the commandments of the LORD our Lord, and his judgments and his statutes;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "And that we would not give our daughters unto the people of the land, nor take their daughters for our sons:",
+          "searchText": "And that we would not give our daughters unto the people of the land, nor take their daughters for our sons:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "And [if] the people of the land bring ware or any victuals on the sabbath day to sell, [that] we would not buy it of them on the sabbath, or on the holy day: and [that] we would leave the seventh year, and the exaction of every debt.",
+          "searchText": "And if the people of the land bring ware or any victuals on the sabbath day to sell, that we would not buy it of them on the sabbath, or on the holy day: and that we would leave the seventh year, and the exaction of every debt.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 32,
+          "textContent": "Also we made ordinances for us, to charge ourselves yearly with the third part of a shekel for the service of the house of our God;",
+          "searchText": "Also we made ordinances for us, to charge ourselves yearly with the third part of a shekel for the service of the house of our God;",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 33,
+          "textContent": "For the shewbread, and for the continual meat offering, and for the continual burnt offering, of the sabbaths, of the new moons, for the set feasts, and for the holy [things], and for the sin offerings to make an atonement for Israel, and [for] all the work of the house of our God.",
+          "searchText": "For the shewbread, and for the continual meat offering, and for the continual burnt offering, of the sabbaths, of the new moons, for the set feasts, and for the holy things, and for the sin offerings to make an atonement for Israel, and for all the work of the house of our God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 34,
+          "textContent": "And we cast the lots among the priests, the Levites, and the people, for the wood offering, to bring [it] into the house of our God, after the houses of our fathers, at times appointed year by year, to burn upon the altar of the LORD our God, as [it is] written in the law:",
+          "searchText": "And we cast the lots among the priests, the Levites, and the people, for the wood offering, to bring it into the house of our God, after the houses of our fathers, at times appointed year by year, to burn upon the altar of the LORD our God, as it is written in the law:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 35,
+          "textContent": "And to bring the firstfruits of our ground, and the firstfruits of all fruit of all trees, year by year, unto the house of the LORD:",
+          "searchText": "And to bring the firstfruits of our ground, and the firstfruits of all fruit of all trees, year by year, unto the house of the LORD:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 36,
+          "textContent": "Also the firstborn of our sons, and of our cattle, as [it is] written in the law, and the firstlings of our herds and of our flocks, to bring to the house of our God, unto the priests that minister in the house of our God:",
+          "searchText": "Also the firstborn of our sons, and of our cattle, as it is written in the law, and the firstlings of our herds and of our flocks, to bring to the house of our God, unto the priests that minister in the house of our God:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 37,
+          "textContent": "And [that] we should bring the firstfruits of our dough, and our offerings, and the fruit of all manner of trees, of wine and of oil, unto the priests, to the chambers of the house of our God; and the tithes of our ground unto the Levites, that the same Levites might have the tithes in all the cities of our tillage.",
+          "searchText": "And that we should bring the firstfruits of our dough, and our offerings, and the fruit of all manner of trees, of wine and of oil, unto the priests, to the chambers of the house of our God; and the tithes of our ground unto the Levites, that the same Levites might have the tithes in all the cities of our tillage.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 38,
+          "textContent": "And the priest the son of Aaron shall be with the Levites, when the Levites take tithes: and the Levites shall bring up the tithe of the tithes unto the house of our God, to the chambers, into the treasure house.",
+          "searchText": "And the priest the son of Aaron shall be with the Levites, when the Levites take tithes: and the Levites shall bring up the tithe of the tithes unto the house of our God, to the chambers, into the treasure house.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 39,
+          "textContent": "For the children of Israel and the children of Levi shall bring the offering of the corn, of the new wine, and the oil, unto the chambers, where [are] the vessels of the sanctuary, and the priests that minister, and the porters, and the singers: and we will not forsake the house of our God.",
+          "searchText": "For the children of Israel and the children of Levi shall bring the offering of the corn, of the new wine, and the oil, unto the chambers, where are the vessels of the sanctuary, and the priests that minister, and the porters, and the singers: and we will not forsake the house of our God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 11,
+      "verseCount": 36,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "And the rulers of the people dwelt at Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts [to dwell] in [other] cities.",
+          "searchText": "And the rulers of the people dwelt at Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts to dwell in other cities.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And the people blessed all the men, that willingly offered themselves to dwell at Jerusalem.",
+          "searchText": "And the people blessed all the men, that willingly offered themselves to dwell at Jerusalem.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Now these [are] the chief of the province that dwelt in Jerusalem: but in the cities of Judah dwelt every one in his possession in their cities, [to wit], Israel, the priests, and the Levites, and the Nethinims, and the children of Solomon\u2019s servants.",
+          "searchText": "Now these are the chief of the province that dwelt in Jerusalem: but in the cities of Judah dwelt every one in his possession in their cities, to wit, Israel, the priests, and the Levites, and the Nethinims, and the children of Solomon\u2019s servants.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And at Jerusalem dwelt [certain] of the children of Judah, and of the children of Benjamin. Of the children of Judah; Athaiah the son of Uzziah, the son of Zechariah, the son of Amariah, the son of Shephatiah, the son of Mahalaleel, of the children of Perez;",
+          "searchText": "And at Jerusalem dwelt certain of the children of Judah, and of the children of Benjamin. Of the children of Judah; Athaiah the son of Uzziah, the son of Zechariah, the son of Amariah, the son of Shephatiah, the son of Mahalaleel, of the children of Perez;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And Maaseiah the son of Baruch, the son of Colhozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of Zechariah, the son of Shiloni.",
+          "searchText": "And Maaseiah the son of Baruch, the son of Colhozeh, the son of Hazaiah, the son of Adaiah, the son of Joiarib, the son of Zechariah, the son of Shiloni.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "All the sons of Perez that dwelt at Jerusalem [were] four hundred threescore and eight valiant men.",
+          "searchText": "All the sons of Perez that dwelt at Jerusalem were four hundred threescore and eight valiant men.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And these [are] the sons of Benjamin; Sallu the son of Meshullam, the son of Joed, the son of Pedaiah, the son of Kolaiah, the son of Maaseiah, the son of Ithiel, the son of Jesaiah.",
+          "searchText": "And these are the sons of Benjamin; Sallu the son of Meshullam, the son of Joed, the son of Pedaiah, the son of Kolaiah, the son of Maaseiah, the son of Ithiel, the son of Jesaiah.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And after him Gabbai, Sallai, nine hundred twenty and eight.",
+          "searchText": "And after him Gabbai, Sallai, nine hundred twenty and eight.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "And Joel the son of Zichri [was] their overseer: and Judah the son of Senuah [was] second over the city.",
+          "searchText": "And Joel the son of Zichri was their overseer: and Judah the son of Senuah was second over the city.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Of the priests: Jedaiah the son of Joiarib, Jachin.",
+          "searchText": "Of the priests: Jedaiah the son of Joiarib, Jachin.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Seraiah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, [was] the ruler of the house of God.",
+          "searchText": "Seraiah the son of Hilkiah, the son of Meshullam, the son of Zadok, the son of Meraioth, the son of Ahitub, was the ruler of the house of God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And their brethren that did the work of the house [were] eight hundred twenty and two: and Adaiah the son of Jeroham, the son of Pelaliah, the son of Amzi, the son of Zechariah, the son of Pashur, the son of Malchiah,",
+          "searchText": "And their brethren that did the work of the house were eight hundred twenty and two: and Adaiah the son of Jeroham, the son of Pelaliah, the son of Amzi, the son of Zechariah, the son of Pashur, the son of Malchiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "And his brethren, chief of the fathers, two hundred forty and two: and Amashai the son of Azareel, the son of Ahasai, the son of Meshillemoth, the son of Immer,",
+          "searchText": "And his brethren, chief of the fathers, two hundred forty and two: and Amashai the son of Azareel, the son of Ahasai, the son of Meshillemoth, the son of Immer,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And their brethren, mighty men of valour, an hundred twenty and eight: and their overseer [was] Zabdiel, the son of [one of] the great men.",
+          "searchText": "And their brethren, mighty men of valour, an hundred twenty and eight: and their overseer was Zabdiel, the son of one of the great men.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Also of the Levites: Shemaiah the son of Hashub, the son of Azrikam, the son of Hashabiah, the son of Bunni;",
+          "searchText": "Also of the Levites: Shemaiah the son of Hashub, the son of Azrikam, the son of Hashabiah, the son of Bunni;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "And Shabbethai and Jozabad, of the chief of the Levites, [had] the oversight of the outward business of the house of God.",
+          "searchText": "And Shabbethai and Jozabad, of the chief of the Levites, had the oversight of the outward business of the house of God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "And Mattaniah the son of Micha, the son of Zabdi, the son of Asaph, [was] the principal to begin the thanksgiving in prayer: and Bakbukiah the second among his brethren, and Abda the son of Shammua, the son of Galal, the son of Jeduthun.",
+          "searchText": "And Mattaniah the son of Micha, the son of Zabdi, the son of Asaph, was the principal to begin the thanksgiving in prayer: and Bakbukiah the second among his brethren, and Abda the son of Shammua, the son of Galal, the son of Jeduthun.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "All the Levites in the holy city [were] two hundred fourscore and four.",
+          "searchText": "All the Levites in the holy city were two hundred fourscore and four.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "Moreover the porters, Akkub, Talmon, and their brethren that kept the gates, [were] an hundred seventy and two.",
+          "searchText": "Moreover the porters, Akkub, Talmon, and their brethren that kept the gates, were an hundred seventy and two.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "And the residue of Israel, of the priests, [and] the Levites, [were] in all the cities of Judah, every one in his inheritance.",
+          "searchText": "And the residue of Israel, of the priests, and the Levites, were in all the cities of Judah, every one in his inheritance.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 21,
+          "textContent": "But the Nethinims dwelt in Ophel: and Ziha and Gispa [were] over the Nethinims.",
+          "searchText": "But the Nethinims dwelt in Ophel: and Ziha and Gispa were over the Nethinims.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "The overseer also of the Levites at Jerusalem [was] Uzzi the son of Bani, the son of Hashabiah, the son of Mattaniah, the son of Micha. Of the sons of Asaph, the singers [were] over the business of the house of God.",
+          "searchText": "The overseer also of the Levites at Jerusalem was Uzzi the son of Bani, the son of Hashabiah, the son of Mattaniah, the son of Micha. Of the sons of Asaph, the singers were over the business of the house of God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "For [it was] the king\u2019s commandment concerning them, that a certain portion should be for the singers, due for every day.",
+          "searchText": "For it was the king\u2019s commandment concerning them, that a certain portion should be for the singers, due for every day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "And Pethahiah the son of Meshezabeel, of the children of Zerah the son of Judah, [was] at the king\u2019s hand in all matters concerning the people.",
+          "searchText": "And Pethahiah the son of Meshezabeel, of the children of Zerah the son of Judah, was at the king\u2019s hand in all matters concerning the people.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "And for the villages, with their fields, [some] of the children of Judah dwelt at Kirjatharba, and [in] the villages thereof, and at Dibon, and [in] the villages thereof, and at Jekabzeel, and [in] the villages thereof,",
+          "searchText": "And for the villages, with their fields, some of the children of Judah dwelt at Kirjatharba, and in the villages thereof, and at Dibon, and in the villages thereof, and at Jekabzeel, and in the villages thereof,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "And at Jeshua, and at Moladah, and at Bethphelet,",
+          "searchText": "And at Jeshua, and at Moladah, and at Bethphelet,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "And at Hazarshual, and at Beersheba, and [in] the villages thereof,",
+          "searchText": "And at Hazarshual, and at Beersheba, and in the villages thereof,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 28,
+          "textContent": "And at Ziklag, and at Mekonah, and in the villages thereof,",
+          "searchText": "And at Ziklag, and at Mekonah, and in the villages thereof,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "And at Enrimmon, and at Zareah, and at Jarmuth,",
+          "searchText": "And at Enrimmon, and at Zareah, and at Jarmuth,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "Zanoah, Adullam, and [in] their villages, at Lachish, and the fields thereof, at Azekah, and [in] the villages thereof. And they dwelt from Beersheba unto the valley of Hinnom.",
+          "searchText": "Zanoah, Adullam, and in their villages, at Lachish, and the fields thereof, at Azekah, and in the villages thereof. And they dwelt from Beersheba unto the valley of Hinnom.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "The children also of Benjamin from Geba [dwelt] at Michmash, and Aija, and Bethel, and [in] their villages,",
+          "searchText": "The children also of Benjamin from Geba dwelt at Michmash, and Aija, and Bethel, and in their villages,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 32,
+          "textContent": "[And] at Anathoth, Nob, Ananiah,",
+          "searchText": "And at Anathoth, Nob, Ananiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 33,
+          "textContent": "Hazor, Ramah, Gittaim,",
+          "searchText": "Hazor, Ramah, Gittaim,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 34,
+          "textContent": "Hadid, Zeboim, Neballat,",
+          "searchText": "Hadid, Zeboim, Neballat,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 35,
+          "textContent": "Lod, and Ono, the valley of craftsmen.",
+          "searchText": "Lod, and Ono, the valley of craftsmen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 36,
+          "textContent": "And of the Levites [were] divisions [in] Judah, [and] in Benjamin.",
+          "searchText": "And of the Levites were divisions in Judah, and in Benjamin.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 12,
+      "verseCount": 47,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now these [are] the priests and the Levites that went up with Zerubbabel the son of Shealtiel, and Jeshua: Seraiah, Jeremiah, Ezra,",
+          "searchText": "Now these are the priests and the Levites that went up with Zerubbabel the son of Shealtiel, and Jeshua: Seraiah, Jeremiah, Ezra,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Amariah, Malluch, Hattush,",
+          "searchText": "Amariah, Malluch, Hattush,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Shechaniah, Rehum, Meremoth,",
+          "searchText": "Shechaniah, Rehum, Meremoth,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Iddo, Ginnetho, Abijah,",
+          "searchText": "Iddo, Ginnetho, Abijah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Miamin, Maadiah, Bilgah,",
+          "searchText": "Miamin, Maadiah, Bilgah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Shemaiah, and Joiarib, Jedaiah,",
+          "searchText": "Shemaiah, and Joiarib, Jedaiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "Sallu, Amok, Hilkiah, Jedaiah. These [were] the chief of the priests and of their brethren in the days of Jeshua.",
+          "searchText": "Sallu, Amok, Hilkiah, Jedaiah. These were the chief of the priests and of their brethren in the days of Jeshua.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Moreover the Levites: Jeshua, Binnui, Kadmiel, Sherebiah, Judah, [and] Mattaniah, [which was] over the thanksgiving, he and his brethren.",
+          "searchText": "Moreover the Levites: Jeshua, Binnui, Kadmiel, Sherebiah, Judah, and Mattaniah, which was over the thanksgiving, he and his brethren.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Also Bakbukiah and Unni, their brethren, [were] over against them in the watches.",
+          "searchText": "Also Bakbukiah and Unni, their brethren, were over against them in the watches.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And Jeshua begat Joiakim, Joiakim also begat Eliashib, and Eliashib begat Joiada,",
+          "searchText": "And Jeshua begat Joiakim, Joiakim also begat Eliashib, and Eliashib begat Joiada,",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And Joiada begat Jonathan, and Jonathan begat Jaddua.",
+          "searchText": "And Joiada begat Jonathan, and Jonathan begat Jaddua.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "And in the days of Joiakim were priests, the chief of the fathers: of Seraiah, Meraiah; of Jeremiah, Hananiah;",
+          "searchText": "And in the days of Joiakim were priests, the chief of the fathers: of Seraiah, Meraiah; of Jeremiah, Hananiah;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Of Ezra, Meshullam; of Amariah, Jehohanan;",
+          "searchText": "Of Ezra, Meshullam; of Amariah, Jehohanan;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Of Melicu, Jonathan; of Shebaniah, Joseph;",
+          "searchText": "Of Melicu, Jonathan; of Shebaniah, Joseph;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Of Harim, Adna; of Meraioth, Helkai;",
+          "searchText": "Of Harim, Adna; of Meraioth, Helkai;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Of Iddo, Zechariah; of Ginnethon, Meshullam;",
+          "searchText": "Of Iddo, Zechariah; of Ginnethon, Meshullam;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Of Abijah, Zichri; of Miniamin, of Moadiah, Piltai;",
+          "searchText": "Of Abijah, Zichri; of Miniamin, of Moadiah, Piltai;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Of Bilgah, Shammua; of Shemaiah, Jehonathan;",
+          "searchText": "Of Bilgah, Shammua; of Shemaiah, Jehonathan;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "And of Joiarib, Mattenai; of Jedaiah, Uzzi;",
+          "searchText": "And of Joiarib, Mattenai; of Jedaiah, Uzzi;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "Of Sallai, Kallai; of Amok, Eber;",
+          "searchText": "Of Sallai, Kallai; of Amok, Eber;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Of Hilkiah, Hashabiah; of Jedaiah, Nethaneel.",
+          "searchText": "Of Hilkiah, Hashabiah; of Jedaiah, Nethaneel.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "The Levites in the days of Eliashib, Joiada, and Johanan, and Jaddua, [were] recorded chief of the fathers: also the priests, to the reign of Darius the Persian.",
+          "searchText": "The Levites in the days of Eliashib, Joiada, and Johanan, and Jaddua, were recorded chief of the fathers: also the priests, to the reign of Darius the Persian.",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "The sons of Levi, the chief of the fathers, [were] written in the book of the chronicles, even until the days of Johanan the son of Eliashib.",
+          "searchText": "The sons of Levi, the chief of the fathers, were written in the book of the chronicles, even until the days of Johanan the son of Eliashib.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "And the chief of the Levites: Hashabiah, Sherebiah, and Jeshua the son of Kadmiel, with their brethren over against them, to praise [and] to give thanks, according to the commandment of David the man of God, ward over against ward.",
+          "searchText": "And the chief of the Levites: Hashabiah, Sherebiah, and Jeshua the son of Kadmiel, with their brethren over against them, to praise and to give thanks, according to the commandment of David the man of God, ward over against ward.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "Mattaniah, and Bakbukiah, Obadiah, Meshullam, Talmon, Akkub, [were] porters keeping the ward at the thresholds of the gates.",
+          "searchText": "Mattaniah, and Bakbukiah, Obadiah, Meshullam, Talmon, Akkub, were porters keeping the ward at the thresholds of the gates.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "These [were] in the days of Joiakim the son of Jeshua, the son of Jozadak, and in the days of Nehemiah the governor, and of Ezra the priest, the scribe.",
+          "searchText": "These were in the days of Joiakim the son of Jeshua, the son of Jozadak, and in the days of Nehemiah the governor, and of Ezra the priest, the scribe.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, to keep the dedication with gladness, both with thanksgivings, and with singing, [with] cymbals, psalteries, and with harps.",
+          "searchText": "And at the dedication of the wall of Jerusalem they sought the Levites out of all their places, to bring them to Jerusalem, to keep the dedication with gladness, both with thanksgivings, and with singing, with cymbals, psalteries, and with harps.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 28,
+          "textContent": "And the sons of the singers gathered themselves together, both out of the plain country round about Jerusalem, and from the villages of Netophathi;",
+          "searchText": "And the sons of the singers gathered themselves together, both out of the plain country round about Jerusalem, and from the villages of Netophathi;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "Also from the house of Gilgal, and out of the fields of Geba and Azmaveth: for the singers had builded them villages round about Jerusalem.",
+          "searchText": "Also from the house of Gilgal, and out of the fields of Geba and Azmaveth: for the singers had builded them villages round about Jerusalem.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "And the priests and the Levites purified themselves, and purified the people, and the gates, and the wall.",
+          "searchText": "And the priests and the Levites purified themselves, and purified the people, and the gates, and the wall.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "Then I brought up the princes of Judah upon the wall, and appointed two great [companies of them that gave] thanks, [whereof one] went on the right hand upon the wall toward the dung gate:",
+          "searchText": "Then I brought up the princes of Judah upon the wall, and appointed two great companies of them that gave thanks, whereof one went on the right hand upon the wall toward the dung gate:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 32,
+          "textContent": "And after them went Hoshaiah, and half of the princes of Judah,",
+          "searchText": "And after them went Hoshaiah, and half of the princes of Judah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 33,
+          "textContent": "And Azariah, Ezra, and Meshullam,",
+          "searchText": "And Azariah, Ezra, and Meshullam,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 34,
+          "textContent": "Judah, and Benjamin, and Shemaiah, and Jeremiah,",
+          "searchText": "Judah, and Benjamin, and Shemaiah, and Jeremiah,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 35,
+          "textContent": "And [certain] of the priests\u2019 sons with trumpets; [namely], Zechariah the son of Jonathan, the son of Shemaiah, the son of Mattaniah, the son of Michaiah, the son of Zaccur, the son of Asaph:",
+          "searchText": "And certain of the priests\u2019 sons with trumpets; namely, Zechariah the son of Jonathan, the son of Shemaiah, the son of Mattaniah, the son of Michaiah, the son of Zaccur, the son of Asaph:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 36,
+          "textContent": "And his brethren, Shemaiah, and Azarael, Milalai, Gilalai, Maai, Nethaneel, and Judah, Hanani, with the musical instruments of David the man of God, and Ezra the scribe before them.",
+          "searchText": "And his brethren, Shemaiah, and Azarael, Milalai, Gilalai, Maai, Nethaneel, and Judah, Hanani, with the musical instruments of David the man of God, and Ezra the scribe before them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 37,
+          "textContent": "And at the fountain gate, which was over against them, they went up by the stairs of the city of David, at the going up of the wall, above the house of David, even unto the water gate eastward.",
+          "searchText": "And at the fountain gate, which was over against them, they went up by the stairs of the city of David, at the going up of the wall, above the house of David, even unto the water gate eastward.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 38,
+          "textContent": "And the other [company of them that gave] thanks went over against [them], and I after them, and the half of the people upon the wall, from beyond the tower of the furnaces even unto the broad wall;",
+          "searchText": "And the other company of them that gave thanks went over against them, and I after them, and the half of the people upon the wall, from beyond the tower of the furnaces even unto the broad wall;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 39,
+          "textContent": "And from above the gate of Ephraim, and above the old gate, and above the fish gate, and the tower of Hananeel, and the tower of Meah, even unto the sheep gate: and they stood still in the prison gate.",
+          "searchText": "And from above the gate of Ephraim, and above the old gate, and above the fish gate, and the tower of Hananeel, and the tower of Meah, even unto the sheep gate: and they stood still in the prison gate.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 40,
+          "textContent": "So stood the two [companies of them that gave] thanks in the house of God, and I, and the half of the rulers with me:",
+          "searchText": "So stood the two companies of them that gave thanks in the house of God, and I, and the half of the rulers with me:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 41,
+          "textContent": "And the priests; Eliakim, Maaseiah, Miniamin, Michaiah, Elioenai, Zechariah, [and] Hananiah, with trumpets;",
+          "searchText": "And the priests; Eliakim, Maaseiah, Miniamin, Michaiah, Elioenai, Zechariah, and Hananiah, with trumpets;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 42,
+          "textContent": "And Maaseiah, and Shemaiah, and Eleazar, and Uzzi, and Jehohanan, and Malchijah, and Elam, and Ezer. And the singers sang loud, with Jezrahiah [their] overseer.",
+          "searchText": "And Maaseiah, and Shemaiah, and Eleazar, and Uzzi, and Jehohanan, and Malchijah, and Elam, and Ezer. And the singers sang loud, with Jezrahiah their overseer.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 43,
+          "textContent": "Also that day they offered great sacrifices, and rejoiced: for God had made them rejoice with great joy: the wives also and the children rejoiced: so that the joy of Jerusalem was heard even afar off.",
+          "searchText": "Also that day they offered great sacrifices, and rejoiced: for God had made them rejoice with great joy: the wives also and the children rejoiced: so that the joy of Jerusalem was heard even afar off.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 44,
+          "textContent": "And at that time were some appointed over the chambers for the treasures, for the offerings, for the firstfruits, and for the tithes, to gather into them out of the fields of the cities the portions of the law for the priests and Levites: for Judah rejoiced for the priests and for the Levites that waited.",
+          "searchText": "And at that time were some appointed over the chambers for the treasures, for the offerings, for the firstfruits, and for the tithes, to gather into them out of the fields of the cities the portions of the law for the priests and Levites: for Judah rejoiced for the priests and for the Levites that waited.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 45,
+          "textContent": "And both the singers and the porters kept the ward of their God, and the ward of the purification, according to the commandment of David, [and] of Solomon his son.",
+          "searchText": "And both the singers and the porters kept the ward of their God, and the ward of the purification, according to the commandment of David, and of Solomon his son.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 46,
+          "textContent": "For in the days of David and Asaph of old [there were] chief of the singers, and songs of praise and thanksgiving unto God.",
+          "searchText": "For in the days of David and Asaph of old there were chief of the singers, and songs of praise and thanksgiving unto God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 47,
+          "textContent": "And all Israel in the days of Zerubbabel, and in the days of Nehemiah, gave the portions of the singers and the porters, every day his portion: and they sanctified [holy things] unto the Levites; and the Levites sanctified [them] unto the children of Aaron.",
+          "searchText": "And all Israel in the days of Zerubbabel, and in the days of Nehemiah, gave the portions of the singers and the porters, every day his portion: and they sanctified holy things unto the Levites; and the Levites sanctified them unto the children of Aaron.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 13,
+      "verseCount": 31,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "On that day they read in the book of Moses in the audience of the people; and therein was found written, that the Ammonite and the Moabite should not come into the congregation of God for ever;",
+          "searchText": "On that day they read in the book of Moses in the audience of the people; and therein was found written, that the Ammonite and the Moabite should not come into the congregation of God for ever;",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Because they met not the children of Israel with bread and with water, but hired Balaam against them, that he should curse them: howbeit our God turned the curse into a blessing.",
+          "searchText": "Because they met not the children of Israel with bread and with water, but hired Balaam against them, that he should curse them: howbeit our God turned the curse into a blessing.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Now it came to pass, when they had heard the law, that they separated from Israel all the mixed multitude.",
+          "searchText": "Now it came to pass, when they had heard the law, that they separated from Israel all the mixed multitude.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And before this, Eliashib the priest, having the oversight of the chamber of the house of our God, [was] allied unto Tobiah:",
+          "searchText": "And before this, Eliashib the priest, having the oversight of the chamber of the house of our God, was allied unto Tobiah:",
+          "isItPilcrow": true,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And he had prepared for him a great chamber, where aforetime they laid the meat offerings, the frankincense, and the vessels, and the tithes of the corn, the new wine, and the oil, which was commanded [to be given] to the Levites, and the singers, and the porters; and the offerings of the priests.",
+          "searchText": "And he had prepared for him a great chamber, where aforetime they laid the meat offerings, the frankincense, and the vessels, and the tithes of the corn, the new wine, and the oil, which was commanded to be given to the Levites, and the singers, and the porters; and the offerings of the priests.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "But in all this [time] was not I at Jerusalem: for in the two and thirtieth year of Artaxerxes king of Babylon came I unto the king, and after certain days obtained I leave of the king:",
+          "searchText": "But in all this time was not I at Jerusalem: for in the two and thirtieth year of Artaxerxes king of Babylon came I unto the king, and after certain days obtained I leave of the king:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And I came to Jerusalem, and understood of the evil that Eliashib did for Tobiah, in preparing him a chamber in the courts of the house of God.",
+          "searchText": "And I came to Jerusalem, and understood of the evil that Eliashib did for Tobiah, in preparing him a chamber in the courts of the house of God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And it grieved me sore: therefore I cast forth all the household stuff of Tobiah out of the chamber.",
+          "searchText": "And it grieved me sore: therefore I cast forth all the household stuff of Tobiah out of the chamber.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Then I commanded, and they cleansed the chambers: and thither brought I again the vessels of the house of God, with the meat offering and the frankincense.",
+          "searchText": "Then I commanded, and they cleansed the chambers: and thither brought I again the vessels of the house of God, with the meat offering and the frankincense.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And I perceived that the portions of the Levites had not been given [them]: for the Levites and the singers, that did the work, were fled every one to his field.",
+          "searchText": "And I perceived that the portions of the Levites had not been given them: for the Levites and the singers, that did the work, were fled every one to his field.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Then contended I with the rulers, and said, Why is the house of God forsaken? And I gathered them together, and set them in their place.",
+          "searchText": "Then contended I with the rulers, and said, Why is the house of God forsaken? And I gathered them together, and set them in their place.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Then brought all Judah the tithe of the corn and the new wine and the oil unto the treasuries.",
+          "searchText": "Then brought all Judah the tithe of the corn and the new wine and the oil unto the treasuries.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "And I made treasurers over the treasuries, Shelemiah the priest, and Zadok the scribe, and of the Levites, Pedaiah: and next to them [was] Hanan the son of Zaccur, the son of Mattaniah: for they were counted faithful, and their office [was] to distribute unto their brethren.",
+          "searchText": "And I made treasurers over the treasuries, Shelemiah the priest, and Zadok the scribe, and of the Levites, Pedaiah: and next to them was Hanan the son of Zaccur, the son of Mattaniah: for they were counted faithful, and their office was to distribute unto their brethren.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Remember me, O my God, concerning this, and wipe not out my good deeds that I have done for the house of my God, and for the offices thereof.",
+          "searchText": "Remember me, O my God, concerning this, and wipe not out my good deeds that I have done for the house of my God, and for the offices thereof.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "In those days saw I in Judah [some] treading wine presses on the sabbath, and bringing in sheaves, and lading asses; as also wine, grapes, and figs, and all [manner of] burdens, which they brought into Jerusalem on the sabbath day: and I testified [against them] in the day wherein they sold victuals.",
+          "searchText": "In those days saw I in Judah some treading wine presses on the sabbath, and bringing in sheaves, and lading asses; as also wine, grapes, and figs, and all manner of burdens, which they brought into Jerusalem on the sabbath day: and I testified against them in the day wherein they sold victuals.",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 16,
+          "textContent": "There dwelt men of Tyre also therein, which brought fish, and all manner of ware, and sold on the sabbath unto the children of Judah, and in Jerusalem.",
+          "searchText": "There dwelt men of Tyre also therein, which brought fish, and all manner of ware, and sold on the sabbath unto the children of Judah, and in Jerusalem.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Then I contended with the nobles of Judah, and said unto them, What evil thing [is] this that ye do, and profane the sabbath day?",
+          "searchText": "Then I contended with the nobles of Judah, and said unto them, What evil thing is this that ye do, and profane the sabbath day?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "Did not your fathers thus, and did not our God bring all this evil upon us, and upon this city? yet ye bring more wrath upon Israel by profaning the sabbath.",
+          "searchText": "Did not your fathers thus, and did not our God bring all this evil upon us, and upon this city? yet ye bring more wrath upon Israel by profaning the sabbath.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "And it came to pass, that when the gates of Jerusalem began to be dark before the sabbath, I commanded that the gates should be shut, and charged that they should not be opened till after the sabbath: and [some] of my servants set I at the gates, [that] there should no burden be brought in on the sabbath day.",
+          "searchText": "And it came to pass, that when the gates of Jerusalem began to be dark before the sabbath, I commanded that the gates should be shut, and charged that they should not be opened till after the sabbath: and some of my servants set I at the gates, that there should no burden be brought in on the sabbath day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "So the merchants and sellers of all kind of ware lodged without Jerusalem once or twice.",
+          "searchText": "So the merchants and sellers of all kind of ware lodged without Jerusalem once or twice.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Then I testified against them, and said unto them, Why lodge ye about the wall? if ye do [so] again, I will lay hands on you. From that time forth came they no [more] on the sabbath.",
+          "searchText": "Then I testified against them, and said unto them, Why lodge ye about the wall? if ye do so again, I will lay hands on you. From that time forth came they no more on the sabbath.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "And I commanded the Levites that they should cleanse themselves, and [that] they should come [and] keep the gates, to sanctify the sabbath day. Remember me, O my God, [concerning] this also, and spare me according to the greatness of thy mercy.",
+          "searchText": "And I commanded the Levites that they should cleanse themselves, and that they should come and keep the gates, to sanctify the sabbath day. Remember me, O my God, concerning this also, and spare me according to the greatness of thy mercy.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "In those days also saw I Jews [that] had married wives of Ashdod, of Ammon, [and] of Moab:",
+          "searchText": "In those days also saw I Jews that had married wives of Ashdod, of Ammon, and of Moab:",
+          "isItPilcrow": true,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 24,
+          "textContent": "And their children spake half in the speech of Ashdod, and could not speak in the Jews\u2019 language, but according to the language of each people.",
+          "searchText": "And their children spake half in the speech of Ashdod, and could not speak in the Jews\u2019 language, but according to the language of each people.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "And I contended with them, and cursed them, and smote certain of them, and plucked off their hair, and made them swear by God, [saying], Ye shall not give your daughters unto their sons, nor take their daughters unto your sons, or for yourselves.",
+          "searchText": "And I contended with them, and cursed them, and smote certain of them, and plucked off their hair, and made them swear by God, saying, Ye shall not give your daughters unto their sons, nor take their daughters unto your sons, or for yourselves.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 26,
+          "textContent": "Did not Solomon king of Israel sin by these things? yet among many nations was there no king like him, who was beloved of his God, and God made him king over all Israel: nevertheless even him did outlandish women cause to sin.",
+          "searchText": "Did not Solomon king of Israel sin by these things? yet among many nations was there no king like him, who was beloved of his God, and God made him king over all Israel: nevertheless even him did outlandish women cause to sin.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 27,
+          "textContent": "Shall we then hearken unto you to do all this great evil, to transgress against our God in marrying strange wives?",
+          "searchText": "Shall we then hearken unto you to do all this great evil, to transgress against our God in marrying strange wives?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 28,
+          "textContent": "And [one] of the sons of Joiada, the son of Eliashib the high priest, [was] son in law to Sanballat the Horonite: therefore I chased him from me.",
+          "searchText": "And one of the sons of Joiada, the son of Eliashib the high priest, was son in law to Sanballat the Horonite: therefore I chased him from me.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 29,
+          "textContent": "Remember them, O my God, because they have defiled the priesthood, and the covenant of the priesthood, and of the Levites.",
+          "searchText": "Remember them, O my God, because they have defiled the priesthood, and the covenant of the priesthood, and of the Levites.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 30,
+          "textContent": "Thus cleansed I them from all strangers, and appointed the wards of the priests and the Levites, every one in his business;",
+          "searchText": "Thus cleansed I them from all strangers, and appointed the wards of the priests and the Levites, every one in his business;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 31,
+          "textContent": "And for the wood offering, at times appointed, and for the firstfruits. Remember me, O my God, for good.",
+          "searchText": "And for the wood offering, at times appointed, and for the firstfruits. Remember me, O my God, for good.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}

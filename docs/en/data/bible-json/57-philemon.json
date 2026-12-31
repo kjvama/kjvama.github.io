@@ -1,0 +1,190 @@
+{
+  "bookNo": 57,
+  "bookAbbreviation": "Philem",
+  "bookName": "Philemon",
+  "englishTitle": "THE EPISTLE OF PAUL TO PHILEMON.",
+  "closingNote": "\u00B6 [Written from Rome to Philemon, by Onesimus a servant.]",
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 25,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Paul, a prisoner of Jesus Christ, and Timothy [our] brother, unto Philemon our dearly beloved, and fellowlabourer,",
+          "searchText": "Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And to [our] beloved Apphia, and Archippus our fellowsoldier, and to the church in thy house:",
+          "searchText": "And to our beloved Apphia, and Archippus our fellowsoldier, and to the church in thy house:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Grace to you, and peace, from God our Father and the Lord Jesus Christ.",
+          "searchText": "Grace to you, and peace, from God our Father and the Lord Jesus Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "I thank my God, making mention of thee always in my prayers,",
+          "searchText": "I thank my God, making mention of thee always in my prayers,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Hearing of thy love and faith, which thou hast toward the Lord Jesus, and toward all saints;",
+          "searchText": "Hearing of thy love and faith, which thou hast toward the Lord Jesus, and toward all saints;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "That the communication of thy faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus.",
+          "searchText": "That the communication of thy faith may become effectual by the acknowledging of every good thing which is in you in Christ Jesus.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "For we have great joy and consolation in thy love, because the bowels of the saints are refreshed by thee, brother.",
+          "searchText": "For we have great joy and consolation in thy love, because the bowels of the saints are refreshed by thee, brother.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Wherefore, though I might be much bold in Christ to enjoin thee that which is convenient,",
+          "searchText": "Wherefore, though I might be much bold in Christ to enjoin thee that which is convenient,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Yet for love\u2019s sake I rather beseech [thee], being such an one as Paul the aged, and now also a prisoner of Jesus Christ.",
+          "searchText": "Yet for love\u2019s sake I rather beseech thee, being such an one as Paul the aged, and now also a prisoner of Jesus Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "I beseech thee for my son Onesimus, whom I have begotten in my bonds:",
+          "searchText": "I beseech thee for my son Onesimus, whom I have begotten in my bonds:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Which in time past was to thee unprofitable, but now profitable to thee and to me:",
+          "searchText": "Which in time past was to thee unprofitable, but now profitable to thee and to me:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Whom I have sent again: thou therefore receive him, that is, mine own bowels:",
+          "searchText": "Whom I have sent again: thou therefore receive him, that is, mine own bowels:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Whom I would have retained with me, that in thy stead he might have ministered unto me in the bonds of the gospel:",
+          "searchText": "Whom I would have retained with me, that in thy stead he might have ministered unto me in the bonds of the gospel:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "But without thy mind would I do nothing; that thy benefit should not be as it were of necessity, but willingly.",
+          "searchText": "But without thy mind would I do nothing; that thy benefit should not be as it were of necessity, but willingly.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "For perhaps he therefore departed for a season, that thou shouldest receive him for ever;",
+          "searchText": "For perhaps he therefore departed for a season, that thou shouldest receive him for ever;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord?",
+          "searchText": "Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 17,
+          "textContent": "If thou count me therefore a partner, receive him as myself.",
+          "searchText": "If thou count me therefore a partner, receive him as myself.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "If he hath wronged thee, or oweth [thee] ought, put that on mine account;",
+          "searchText": "If he hath wronged thee, or oweth thee ought, put that on mine account;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 19,
+          "textContent": "I Paul have written [it] with mine own hand, I will repay [it]: albeit I do not say to thee how thou owest unto me even thine own self besides.",
+          "searchText": "I Paul have written it with mine own hand, I will repay it: albeit I do not say to thee how thou owest unto me even thine own self besides.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 20,
+          "textContent": "Yea, brother, let me have joy of thee in the Lord: refresh my bowels in the Lord.",
+          "searchText": "Yea, brother, let me have joy of thee in the Lord: refresh my bowels in the Lord.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 21,
+          "textContent": "Having confidence in thy obedience I wrote unto thee, knowing that thou wilt also do more than I say.",
+          "searchText": "Having confidence in thy obedience I wrote unto thee, knowing that thou wilt also do more than I say.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 22,
+          "textContent": "But withal prepare me also a lodging: for I trust that through your prayers I shall be given unto you.",
+          "searchText": "But withal prepare me also a lodging: for I trust that through your prayers I shall be given unto you.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 23,
+          "textContent": "There salute thee Epaphras, my fellowprisoner in Christ Jesus;",
+          "searchText": "There salute thee Epaphras, my fellowprisoner in Christ Jesus;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 24,
+          "textContent": "Marcus, Aristarchus, Demas, Lucas, my fellowlabourers.",
+          "searchText": "Marcus, Aristarchus, Demas, Lucas, my fellowlabourers.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 25,
+          "textContent": "The grace of our Lord Jesus Christ [be] with your spirit. Amen.",
+          "searchText": "The grace of our Lord Jesus Christ be with your spirit. Amen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}

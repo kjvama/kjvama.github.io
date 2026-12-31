@@ -1,0 +1,349 @@
+{
+  "bookNo": 56,
+  "bookAbbreviation": "Titus",
+  "bookName": "Titus",
+  "englishTitle": "THE EPISTLE OF PAUL TO TITUS.",
+  "closingNote": "\u00B6 [It was written to Titus, ordained the first bishop of the church of the Cretians, from Nicopolis of Macedonia.]",
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 16,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God\u2019s elect, and the acknowledging of the truth which is after godliness;",
+          "searchText": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God\u2019s elect, and the acknowledging of the truth which is after godliness;",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "In hope of eternal life, which God, that cannot lie, promised before the world began;",
+          "searchText": "In hope of eternal life, which God, that cannot lie, promised before the world began;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "But hath in due times manifested his word through preaching, which is committed unto me according to the commandment of God our Saviour;",
+          "searchText": "But hath in due times manifested his word through preaching, which is committed unto me according to the commandment of God our Saviour;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "To Titus, [mine] own son after the common faith: Grace, mercy, [and] peace, from God the Father and the Lord Jesus Christ our Saviour.",
+          "searchText": "To Titus, mine own son after the common faith: Grace, mercy, and peace, from God the Father and the Lord Jesus Christ our Saviour.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:",
+          "searchText": "For this cause left I thee in Crete, that thou shouldest set in order the things that are wanting, and ordain elders in every city, as I had appointed thee:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "If any be blameless, the husband of one wife, having faithful children not accused of riot or unruly.",
+          "searchText": "If any be blameless, the husband of one wife, having faithful children not accused of riot or unruly.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 7,
+          "textContent": "For a bishop must be blameless, as the steward of God; not selfwilled, not soon angry, not given to wine, no striker, not given to filthy lucre;",
+          "searchText": "For a bishop must be blameless, as the steward of God; not selfwilled, not soon angry, not given to wine, no striker, not given to filthy lucre;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "But a lover of hospitality, a lover of good men, sober, just, holy, temperate;",
+          "searchText": "But a lover of hospitality, a lover of good men, sober, just, holy, temperate;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Holding fast the faithful word as he hath been taught, that he may be able by sound doctrine both to exhort and to convince the gainsayers.",
+          "searchText": "Holding fast the faithful word as he hath been taught, that he may be able by sound doctrine both to exhort and to convince the gainsayers.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "For there are many unruly and vain talkers and deceivers, specially they of the circumcision:",
+          "searchText": "For there are many unruly and vain talkers and deceivers, specially they of the circumcision:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Whose mouths must be stopped, who subvert whole houses, teaching things which they ought not, for filthy lucre\u2019s sake.",
+          "searchText": "Whose mouths must be stopped, who subvert whole houses, teaching things which they ought not, for filthy lucre\u2019s sake.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "One of themselves, [even] a prophet of their own, said, The Cretians [are] alway liars, evil beasts, slow bellies.",
+          "searchText": "One of themselves, even a prophet of their own, said, The Cretians are alway liars, evil beasts, slow bellies.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "This witness is true. Wherefore rebuke them sharply, that they may be sound in the faith;",
+          "searchText": "This witness is true. Wherefore rebuke them sharply, that they may be sound in the faith;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Not giving heed to Jewish fables, and commandments of men, that turn from the truth.",
+          "searchText": "Not giving heed to Jewish fables, and commandments of men, that turn from the truth.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Unto the pure all things [are] pure: but unto them that are defiled and unbelieving [is] nothing pure; but even their mind and conscience is defiled.",
+          "searchText": "Unto the pure all things are pure: but unto them that are defiled and unbelieving is nothing pure; but even their mind and conscience is defiled.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "They profess that they know God; but in works they deny [him], being abominable, and disobedient, and unto every good work reprobate.",
+          "searchText": "They profess that they know God; but in works they deny him, being abominable, and disobedient, and unto every good work reprobate.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 15,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "But speak thou the things which become sound doctrine:",
+          "searchText": "But speak thou the things which become sound doctrine:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "That the aged men be sober, grave, temperate, sound in faith, in charity, in patience.",
+          "searchText": "That the aged men be sober, grave, temperate, sound in faith, in charity, in patience.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "The aged women likewise, that [they be] in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;",
+          "searchText": "The aged women likewise, that they be in behaviour as becometh holiness, not false accusers, not given to much wine, teachers of good things;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "That they may teach the young women to be sober, to love their husbands, to love their children,",
+          "searchText": "That they may teach the young women to be sober, to love their husbands, to love their children,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "[To be] discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed.",
+          "searchText": "To be discreet, chaste, keepers at home, good, obedient to their own husbands, that the word of God be not blasphemed.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Young men likewise exhort to be sober minded.",
+          "searchText": "Young men likewise exhort to be sober minded.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "In all things shewing thyself a pattern of good works: in doctrine [shewing] uncorruptness, gravity, sincerity,",
+          "searchText": "In all things shewing thyself a pattern of good works: in doctrine shewing uncorruptness, gravity, sincerity,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Sound speech, that cannot be condemned; that he that is of the contrary part may be ashamed, having no evil thing to say of you.",
+          "searchText": "Sound speech, that cannot be condemned; that he that is of the contrary part may be ashamed, having no evil thing to say of you.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "[Exhort] servants to be obedient unto their own masters, [and] to please [them] well in all [things]; not answering again;",
+          "searchText": "Exhort servants to be obedient unto their own masters, and to please them well in all things; not answering again;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "Not purloining, but shewing all good fidelity; that they may adorn the doctrine of God our Saviour in all things.",
+          "searchText": "Not purloining, but shewing all good fidelity; that they may adorn the doctrine of God our Saviour in all things.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "For the grace of God that bringeth salvation hath appeared to all men,",
+          "searchText": "For the grace of God that bringeth salvation hath appeared to all men,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world;",
+          "searchText": "Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;",
+          "searchText": "Looking for that blessed hope, and the glorious appearing of the great God and our Saviour Jesus Christ;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Who gave himself for us, that he might redeem us from all iniquity, and purify unto himself a peculiar people, zealous of good works.",
+          "searchText": "Who gave himself for us, that he might redeem us from all iniquity, and purify unto himself a peculiar people, zealous of good works.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "These things speak, and exhort, and rebuke with all authority. Let no man despise thee.",
+          "searchText": "These things speak, and exhort, and rebuke with all authority. Let no man despise thee.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        }
+      ]
+    },
+    {
+      "chapterNo": 3,
+      "verseCount": 15,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,",
+          "searchText": "Put them in mind to be subject to principalities and powers, to obey magistrates, to be ready to every good work,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "To speak evil of no man, to be no brawlers, [but] gentle, shewing all meekness unto all men.",
+          "searchText": "To speak evil of no man, to be no brawlers, but gentle, shewing all meekness unto all men.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, [and] hating one another.",
+          "searchText": "For we ourselves also were sometimes foolish, disobedient, deceived, serving divers lusts and pleasures, living in malice and envy, hateful, and hating one another.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "But after that the kindness and love of God our Saviour toward man appeared,",
+          "searchText": "But after that the kindness and love of God our Saviour toward man appeared,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+          "searchText": "Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Which he shed on us abundantly through Jesus Christ our Saviour;",
+          "searchText": "Which he shed on us abundantly through Jesus Christ our Saviour;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "That being justified by his grace, we should be made heirs according to the hope of eternal life.",
+          "searchText": "That being justified by his grace, we should be made heirs according to the hope of eternal life.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "[This is] a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.",
+          "searchText": "This is a faithful saying, and these things I will that thou affirm constantly, that they which have believed in God might be careful to maintain good works. These things are good and profitable unto men.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "But avoid foolish questions, and genealogies, and contentions, and strivings about the law; for they are unprofitable and vain.",
+          "searchText": "But avoid foolish questions, and genealogies, and contentions, and strivings about the law; for they are unprofitable and vain.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 10,
+          "textContent": "A man that is an heretick after the first and second admonition reject;",
+          "searchText": "A man that is an heretick after the first and second admonition reject;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Knowing that he that is such is subverted, and sinneth, being condemned of himself.",
+          "searchText": "Knowing that he that is such is subverted, and sinneth, being condemned of himself.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "When I shall send Artemas unto thee, or Tychicus, be diligent to come unto me to Nicopolis: for I have determined there to winter.",
+          "searchText": "When I shall send Artemas unto thee, or Tychicus, be diligent to come unto me to Nicopolis: for I have determined there to winter.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "Bring Zenas the lawyer and Apollos on their journey diligently, that nothing be wanting unto them.",
+          "searchText": "Bring Zenas the lawyer and Apollos on their journey diligently, that nothing be wanting unto them.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And let ours also learn to maintain good works for necessary uses, that they be not unfruitful.",
+          "searchText": "And let ours also learn to maintain good works for necessary uses, that they be not unfruitful.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "All that are with me salute thee. Greet them that love us in the faith. Grace [be] with you all. Amen.",
+          "searchText": "All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}

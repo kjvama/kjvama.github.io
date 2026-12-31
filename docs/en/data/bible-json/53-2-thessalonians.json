@@ -1,0 +1,356 @@
+{
+  "bookNo": 53,
+  "bookAbbreviation": "2Thess",
+  "bookName": "2 Thessalonians",
+  "englishTitle": "THE SECOND EPISTLE OF PAUL THE APOSTLE TO THE THESSALONIANS.",
+  "closingNote": "\u00B6 [The second [epistle] to the Thessalonians was written from Athens.]",
+  "chapters": [
+    {
+      "chapterNo": 1,
+      "verseCount": 12,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ:",
+          "searchText": "Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "Grace unto you, and peace, from God our Father and the Lord Jesus Christ.",
+          "searchText": "Grace unto you, and peace, from God our Father and the Lord Jesus Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth;",
+          "searchText": "We are bound to thank God always for you, brethren, as it is meet, because that your faith groweth exceedingly, and the charity of every one of you all toward each other aboundeth;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "So that we ourselves glory in you in the churches of God for your patience and faith in all your persecutions and tribulations that ye endure:",
+          "searchText": "So that we ourselves glory in you in the churches of God for your patience and faith in all your persecutions and tribulations that ye endure:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "[Which is] a manifest token of the righteous judgment of God, that ye may be counted worthy of the kingdom of God, for which ye also suffer:",
+          "searchText": "Which is a manifest token of the righteous judgment of God, that ye may be counted worthy of the kingdom of God, for which ye also suffer:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Seeing [it is] a righteous thing with God to recompense tribulation to them that trouble you;",
+          "searchText": "Seeing it is a righteous thing with God to recompense tribulation to them that trouble you;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,",
+          "searchText": "And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:",
+          "searchText": "In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;",
+          "searchText": "Who shall be punished with everlasting destruction from the presence of the Lord, and from the glory of his power;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.",
+          "searchText": "When he shall come to be glorified in his saints, and to be admired in all them that believe (because our testimony among you was believed) in that day.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "Wherefore also we pray always for you, that our God would count you worthy of [this] calling, and fulfil all the good pleasure of [his] goodness, and the work of faith with power:",
+          "searchText": "Wherefore also we pray always for you, that our God would count you worthy of this calling, and fulfil all the good pleasure of his goodness, and the work of faith with power:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 12,
+          "textContent": "That the name of our Lord Jesus Christ may be glorified in you, and ye in him, according to the grace of our God and the Lord Jesus Christ.",
+          "searchText": "That the name of our Lord Jesus Christ may be glorified in you, and ye in him, according to the grace of our God and the Lord Jesus Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 2,
+      "verseCount": 17,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and [by] our gathering together unto him,",
+          "searchText": "Now we beseech you, brethren, by the coming of our Lord Jesus Christ, and by our gathering together unto him,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand.",
+          "searchText": "That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "Let no man deceive you by any means: for [that day shall not come], except there come a falling away first, and that man of sin be revealed, the son of perdition;",
+          "searchText": "Let no man deceive you by any means: for that day shall not come, except there come a falling away first, and that man of sin be revealed, the son of perdition;",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 4,
+          "textContent": "Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.",
+          "searchText": "Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "Remember ye not, that, when I was yet with you, I told you these things?",
+          "searchText": "Remember ye not, that, when I was yet with you, I told you these things?",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "And now ye know what withholdeth that he might be revealed in his time.",
+          "searchText": "And now ye know what withholdeth that he might be revealed in his time.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 7,
+          "textContent": "For the mystery of iniquity doth already work: only he who now letteth [will let], until he be taken out of the way.",
+          "searchText": "For the mystery of iniquity doth already work: only he who now letteth will let, until he be taken out of the way.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:",
+          "searchText": "And then shall that Wicked be revealed, whom the Lord shall consume with the spirit of his mouth, and shall destroy with the brightness of his coming:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "[Even him], whose coming is after the working of Satan with all power and signs and lying wonders,",
+          "searchText": "Even him, whose coming is after the working of Satan with all power and signs and lying wonders,",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.",
+          "searchText": "And with all deceivableness of unrighteousness in them that perish; because they received not the love of the truth, that they might be saved.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "And for this cause God shall send them strong delusion, that they should believe a lie:",
+          "searchText": "And for this cause God shall send them strong delusion, that they should believe a lie:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "That they all might be damned who believed not the truth, but had pleasure in unrighteousness.",
+          "searchText": "That they all might be damned who believed not the truth, but had pleasure in unrighteousness.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "But we are bound to give thanks alway to God for you, brethren beloved of the Lord, because God hath from the beginning chosen you to salvation through sanctification of the Spirit and belief of the truth:",
+          "searchText": "But we are bound to give thanks alway to God for you, brethren beloved of the Lord, because God hath from the beginning chosen you to salvation through sanctification of the Spirit and belief of the truth:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 14,
+          "textContent": "Whereunto he called you by our gospel, to the obtaining of the glory of our Lord Jesus Christ.",
+          "searchText": "Whereunto he called you by our gospel, to the obtaining of the glory of our Lord Jesus Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle.",
+          "searchText": "Therefore, brethren, stand fast, and hold the traditions which ye have been taught, whether by word, or our epistle.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Now our Lord Jesus Christ himself, and God, even our Father, which hath loved us, and hath given [us] everlasting consolation and good hope through grace,",
+          "searchText": "Now our Lord Jesus Christ himself, and God, even our Father, which hath loved us, and hath given us everlasting consolation and good hope through grace,",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 17,
+          "textContent": "Comfort your hearts, and stablish you in every good word and work.",
+          "searchText": "Comfort your hearts, and stablish you in every good word and work.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    },
+    {
+      "chapterNo": 3,
+      "verseCount": 18,
+      "verses": [
+        {
+          "verseNo": 1,
+          "textContent": "Finally, brethren, pray for us, that the word of the Lord may have [free] course, and be glorified, even as [it is] with you:",
+          "searchText": "Finally, brethren, pray for us, that the word of the Lord may have free course, and be glorified, even as it is with you:",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 2,
+          "textContent": "And that we may be delivered from unreasonable and wicked men: for all [men] have not faith.",
+          "searchText": "And that we may be delivered from unreasonable and wicked men: for all men have not faith.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 3,
+          "textContent": "But the Lord is faithful, who shall stablish you, and keep [you] from evil.",
+          "searchText": "But the Lord is faithful, who shall stablish you, and keep you from evil.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 4,
+          "textContent": "And we have confidence in the Lord touching you, that ye both do and will do the things which we command you.",
+          "searchText": "And we have confidence in the Lord touching you, that ye both do and will do the things which we command you.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 5,
+          "textContent": "And the Lord direct your hearts into the love of God, and into the patient waiting for Christ.",
+          "searchText": "And the Lord direct your hearts into the love of God, and into the patient waiting for Christ.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 6,
+          "textContent": "Now we command you, brethren, in the name of our Lord Jesus Christ, that ye withdraw yourselves from every brother that walketh disorderly, and not after the tradition which he received of us.",
+          "searchText": "Now we command you, brethren, in the name of our Lord Jesus Christ, that ye withdraw yourselves from every brother that walketh disorderly, and not after the tradition which he received of us.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 7,
+          "textContent": "For yourselves know how ye ought to follow us: for we behaved not ourselves disorderly among you;",
+          "searchText": "For yourselves know how ye ought to follow us: for we behaved not ourselves disorderly among you;",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 8,
+          "textContent": "Neither did we eat any man\u2019s bread for nought; but wrought with labour and travail night and day, that we might not be chargeable to any of you:",
+          "searchText": "Neither did we eat any man\u2019s bread for nought; but wrought with labour and travail night and day, that we might not be chargeable to any of you:",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 9,
+          "textContent": "Not because we have not power, but to make ourselves an ensample unto you to follow us.",
+          "searchText": "Not because we have not power, but to make ourselves an ensample unto you to follow us.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 10,
+          "textContent": "For even when we were with you, this we commanded you, that if any would not work, neither should he eat.",
+          "searchText": "For even when we were with you, this we commanded you, that if any would not work, neither should he eat.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 11,
+          "textContent": "For we hear that there are some which walk among you disorderly, working not at all, but are busybodies.",
+          "searchText": "For we hear that there are some which walk among you disorderly, working not at all, but are busybodies.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 12,
+          "textContent": "Now them that are such we command and exhort by our Lord Jesus Christ, that with quietness they work, and eat their own bread.",
+          "searchText": "Now them that are such we command and exhort by our Lord Jesus Christ, that with quietness they work, and eat their own bread.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 13,
+          "textContent": "But ye, brethren, be not weary in well doing.",
+          "searchText": "But ye, brethren, be not weary in well doing.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 14,
+          "textContent": "And if any man obey not our word by this epistle, note that man, and have no company with him, that he may be ashamed.",
+          "searchText": "And if any man obey not our word by this epistle, note that man, and have no company with him, that he may be ashamed.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 15,
+          "textContent": "Yet count [him] not as an enemy, but admonish [him] as a brother.",
+          "searchText": "Yet count him not as an enemy, but admonish him as a brother.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 16,
+          "textContent": "Now the Lord of peace himself give you peace always by all means. The Lord [be] with you all.",
+          "searchText": "Now the Lord of peace himself give you peace always by all means. The Lord be with you all.",
+          "isItPilcrow": false,
+          "paragraphStart": true
+        },
+        {
+          "verseNo": 17,
+          "textContent": "The salutation of Paul with mine own hand, which is the token in every epistle: so I write.",
+          "searchText": "The salutation of Paul with mine own hand, which is the token in every epistle: so I write.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        },
+        {
+          "verseNo": 18,
+          "textContent": "The grace of our Lord Jesus Christ [be] with you all. Amen.",
+          "searchText": "The grace of our Lord Jesus Christ be with you all. Amen.",
+          "isItPilcrow": false,
+          "paragraphStart": false
+        }
+      ]
+    }
+  ]
+}
