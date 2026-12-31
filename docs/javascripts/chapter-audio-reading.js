@@ -29,13 +29,13 @@
 
   const displayName = (slug) => slug.replace(/(^|-)([a-z0-9])/g, (_, dash, letter) => (dash ? " " : "") + letter.toUpperCase());
   const fileName = (number) => String(number).padStart(2, "0") + "-" + books[number - 1] + ".json";
-  const audioUrl = (slug, chapter) => "/resources/audio/chapters/" + slug + "/" + String(chapter).padStart(2, "0") + ".mp3";
+  const audioUrl = (slug, chapter) => "/en/resources/audio/chapters/" + slug + "/" + String(chapter).padStart(2, "0") + ".mp3";
 
   async function loadBook(number) {
     if (cache.has(number)) return cache.get(number);
     if (!pendingLoads.has(number)) {
       const request = (async () => {
-        const response = await fetch("/data/bible-json/" + fileName(number), { cache: "force-cache" });
+        const response = await fetch("/en/data/bible-json/" + fileName(number), { cache: "force-cache" });
         if (!response.ok) throw new Error("Unable to load the Bible data (" + response.status + ").");
         const data = await response.json();
         if (!Array.isArray(data.chapters)) throw new Error("The Bible data file has an unexpected format.");
