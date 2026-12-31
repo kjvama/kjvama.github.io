@@ -1,0 +1,98 @@
+name: KJVAMA branch browser QA
+
+on:
+  push:
+    branches:
+      - bilingual-rollout-20261231
+    paths:
+      - "docs/**"
+      - "docs-ko/**"
+      - "site-root/**"
+      - "mkdocs.yml"
+      - "mkdocs.ko.yml"
+      - "requirements.txt"
+      - "package.json"
+      - "package-lock.json"
+      - "playwright.config.js"
+      - "tests/e2e/**"
+      - ".github/workflows/playwright-preview.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kjvama-branch-browser-qa
+  cancel-in-progress: true
+
+jobs:
+  browser-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install documentation dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Build English documentation
+        run: python -m mkdocs build --config-file mkdocs.yml --clean --strict
+
+      - name: Build Korean documentation
+        run: python -m mkdocs build --config-file mkdocs.ko.yml --strict
+
+      - name: Add language selector root
+        run: |
+          test -f site-root/index.html
+          cp site-root/index.html site/index.html
+
+      - name: Install Playwright dependencies
+        run: npm install
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Start local preview server
+        run: |
+          python -m http.server 4173 --directory site > /tmp/kjvama-preview.log 2>&1 &
+          echo $! > /tmp/kjvama-preview.pid
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:4173/en/ >/dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          cat /tmp/kjvama-preview.log
+          exit 1
+
+      - name: Run Chromium browser regression tests against branch build
+        run: npm run test:e2e
+        env:
+          CI: true
+          KJVAMA_BASE_URL: http://127.0.0.1:4173
+
+      - name: Upload Playwright report and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kjvama-branch-browser-qa
+          path: |
+            playwright-report/
+            test-results/
+            /tmp/kjvama-preview.log
+          if-no-files-found: ignore
+          retention-days: 14

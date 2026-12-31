@@ -23,7 +23,7 @@ The Scripture reference in the block heading is also used by KJVAMA's automatic 
     <div class="scripture-block__audio">
       <p class="scripture-block__audio-label">Listen to this passage</p>
       <audio controls preload="metadata" style="width: 100%; max-width: 32rem;">
-        <source src="/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
+        <source src="/en/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
       </audio>
     </div>

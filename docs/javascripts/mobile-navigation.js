@@ -1,6 +1,34 @@
 (() => {
   "use strict";
 
+
+  function addLanguageSwitch() {
+    const header = document.querySelector(".md-header__inner");
+    if (!header || header.querySelector(".site-language-switch")) return;
+    const current = window.location.pathname;
+    const language = current.startsWith("/ko/") ? "ko" : "en";
+    const path = current.replace(/^\/(en|ko)(?=\/)/, "") || "/";
+    const nav = document.createElement("nav");
+    nav.className = "site-language-switch";
+    nav.setAttribute("aria-label", "Language");
+    nav.style.cssText = "display:flex;align-items:center;gap:.55rem;margin-left:auto;padding:0 .75rem;font-size:.78rem;white-space:nowrap";
+    const en = document.createElement("a");
+    en.href = "/en" + path;
+    en.lang = "en";
+    en.textContent = "English";
+    const separator = document.createElement("span");
+    separator.textContent = "|";
+    separator.setAttribute("aria-hidden", "true");
+    const ko = document.createElement("a");
+    ko.href = "/ko" + path;
+    ko.lang = "ko";
+    ko.textContent = "Korean";
+    if (language === "en") en.setAttribute("aria-current", "page");
+    else ko.setAttribute("aria-current", "page");
+    nav.append(en, separator, ko);
+    header.append(nav);
+  }
+
   function addMobileNavigation() {
     if (document.getElementById("site-mobile-navigation")) return;
 
@@ -57,6 +85,7 @@
 
     document.body.appendChild(navigation);
     updateButtons();
+    addLanguageSwitch();
 
     // MkDocs Material instant navigation replaces page content without a full reload.
     // Observe the footer so the controls always reflect the current document's nav links.
@@ -64,6 +93,9 @@
     observer.observe(document.body, { childList: true, subtree: true });
   }
 
+  if (typeof document$ !== "undefined" && document$ && typeof document$.subscribe === "function") {
+    document$.subscribe(addLanguageSwitch);
+  }
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", addMobileNavigation, { once: true });
   } else {

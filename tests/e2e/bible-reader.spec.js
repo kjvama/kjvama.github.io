@@ -1,7 +1,7 @@
 const { test, expect } = require("@playwright/test");
 const fs = require("node:fs/promises");
 
-const readingPath = "/bible-reading/reading-the-kjv/";
+const readingPath = "/en/bible-reading/reading-the-kjv/";
 
 async function getVerseNumberGutterPoint(verse) {
   return verse.evaluate((element) => {
@@ -40,7 +40,7 @@ async function cursorAt(page, point) {
 
 test.describe("KJVAMA Bible Reader", () => {
   test("Bible search input accepts English letters and removes Korean characters", async ({ page }) => {
-    await page.goto("/bible-reading/search-the-king-james-bible/");
+    await page.goto("/en/bible-reading/search-the-king-james-bible/");
     const input = page.locator("#kjv-search-input");
     await expect(input).toHaveAttribute("lang", "en");
     await expect(input).toHaveAttribute("inputmode", "latin");
@@ -195,7 +195,7 @@ test.describe("KJVAMA Bible Reader", () => {
 
 
 test.describe("KJVAMA Bible Reading History Builder", () => {
-  const historyPath = "/bible-reading/bible-reading-history-builder/";
+  const historyPath = "/en/bible-reading/bible-reading-history-builder/";
 
   test("populates all Bible books and filters them by testament", async ({ page }) => {
     await page.goto(historyPath);
@@ -252,7 +252,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
 
 
   test("Markdown Viewer aligns Closing notes marker and text with verse columns", async ({ page }) => {
-    await page.goto("/bible-reading/markdown-viewer/");
+    await page.goto("/en/bible-reading/markdown-viewer/");
     const markdown = [
       "# Malachi 4",
       "",
@@ -331,7 +331,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
       };
     });
 
-    await page.goto("/bible-reading/bible-reading-history-builder/?book=genesis&chapter=1&verse=1");
+    await page.goto("/en/bible-reading/bible-reading-history-builder/?book=genesis&chapter=1&verse=1");
     await expect(page.locator("#kjv-tool-chapter-heading")).toHaveText("Genesis ch.1");
     await page.locator("#kjv-tool-add-full").click();
 
@@ -346,7 +346,7 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
     expect(markdown.slice(0, 40)).not.toContain("\\n");
     expect(markdown.match(/^(?:¶ )?\d+\. /gm)).toHaveLength(31);
 
-    await page.goto("/bible-reading/markdown-viewer/");
+    await page.goto("/en/bible-reading/markdown-viewer/");
     await page.locator("#kjv-viewer-file").setInputFiles({
       name: download.suggestedFilename(),
       mimeType: "text/markdown",

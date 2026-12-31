@@ -1,0 +1,88 @@
+site_name: KJVAMA
+site_url: https://kjvama.com/ko/
+site_description: 킹제임스성경 읽기와 공부를 위한 KJVAMA 한국어 자료.
+site_author: KJVAMA
+copyright: "&copy; 2026 KJVAMA. All rights reserved."
+docs_dir: docs-ko
+site_dir: site/ko
+
+extra_css:
+  - /en/stylesheets/kjvama.css?v=20261225-05
+  - /en/stylesheets/bible-reader.css?v=20261227-12
+  - /en/stylesheets/chapter-audio-reading.css?v=20261228-05
+  - /en/stylesheets/chapter-markdown-tools.css?v=20261227-02
+  - /en/stylesheets/content-boxes.css?v=20261229-02
+  - /en/stylesheets/scripture-audio-library.css?v=20261227-01
+
+extra_javascript:
+  - /en/javascripts/bible-reader.js?v=20261227-04
+  - /en/javascripts/chapter-audio-reading.js?v=20261227-15
+  - /en/javascripts/chapter-markdown-generator.js?v=20261224-20
+  - /en/javascripts/markdown-viewer.js?v=20261224-29
+  - /en/javascripts/mobile-navigation.js?v=20261225-04
+  - /en/javascripts/content-boxes.js?v=20261229-01
+  - /en/javascripts/scripture-audio-library.js?v=20261229-02
+  - /en/javascripts/deployment-status.js?v=20261229-01
+
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 어두운 모드로 전환
+    - scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 밝은 모드로 전환
+
+nav:
+  - 홈: index.md
+  - 성경 읽기:
+      - 개요: bible-reading/index.md
+      - 성경 찾아보기: bible-reading/browse-the-bible.md
+      - 킹제임스성경 검색: bible-reading/search-the-king-james-bible.md
+      - 킹제임스성경 읽기: bible-reading/reading-the-kjv.md
+      - 성경 읽기 기록 작성 도구: bible-reading/bible-reading-history-builder.md
+      - Markdown 뷰어: bible-reading/markdown-viewer.md
+      - 장별 오디오 읽기: bible-reading/chapter-audio/index.md
+  - 성경 공부:
+      - 개요: bible-study/index.md
+      - 공부 접근 방식: bible-study/study-approach.md
+      - 성경 본문 및 번역 정책: bible-study/scripture-and-translation-policy.md
+      - 구약과 신약의 차이:
+          - 개요: bible-study/difference-between-old-and-new-testaments.md
+          - WALK는 단순히 DO가 아니다: bible-study/walk-is-not-simply-do.md
+  - 자료:
+      - 개요: resources/index.md
+      - KJVAMA 소개: resources/about.md
+      - 콘텐츠 블록 및 박스 스타일: resources/content-blocks-box-styles.md
+      - 성경 오디오 라이브러리: resources/scripture-audio-library.md
+
+markdown_extensions:
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 이 페이지에서
+      permalink: true

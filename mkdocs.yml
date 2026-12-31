@@ -1,8 +1,9 @@
 site_name: KJVAMA
-site_url: https://kjvama.com/
+site_url: https://kjvama.com/en/
 site_description: Resources for reading, studying, and understanding the King James Bible.
 site_author: KJVAMA
 copyright: "&copy; 2026 KJVAMA. All rights reserved."
+site_dir: site/en
 
 extra_css:
   - stylesheets/kjvama.css?v=20261225-05
@@ -64,8 +65,6 @@ nav:
       - The Difference Between the Old and New Testaments:
           - Overview: bible-study/difference-between-old-and-new-testaments.md
           - WALK Is Not Simply DO: bible-study/walk-is-not-simply-do.md
-      - Korean Resources:
-          - WALK Is Not Simply DO (Korean): bible-study/ko/walk-is-not-simply-do.md
   - Resources:
       - Overview: resources/index.md
       - About KJVAMA: resources/about.md

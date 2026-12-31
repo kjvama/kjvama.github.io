@@ -1,7 +1,7 @@
 # WALK는 단순히 DO가 아니다
 
 <div style="display: flex; justify-content: flex-end; gap: 0.4rem; margin: 0.25rem 0 1.25rem;" aria-label="Language selection">
-  <a href="/bible-study/walk-is-not-simply-do/" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 999px; color: var(--md-default-fg-color); font-size: 0.8rem; text-decoration: none;">English</a>
+  <a href="/en/bible-study/walk-is-not-simply-do/" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-default-fg-color--light); border-radius: 999px; color: var(--md-default-fg-color); font-size: 0.8rem; text-decoration: none;">English</a>
   <span aria-current="page" style="display: inline-block; padding: 0.25rem 0.7rem; border: 1px solid var(--md-primary-fg-color); border-radius: 999px; background: var(--md-primary-fg-color); color: white; font-size: 0.8rem; font-weight: 600;">Korean</span>
 </div>
 
@@ -194,7 +194,7 @@ Ephesians 2:12–18은 이스라엘과 이방인, 그리고 그리스도 사이�
     <div class="scripture-block__audio">
       <p class="scripture-block__audio-label">Listen to this passage</p>
       <audio controls preload="metadata" style="width: 100%; max-width: 32rem;">
-        <source src="/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
+        <source src="/en/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
       </audio>
     </div>
   </div>
