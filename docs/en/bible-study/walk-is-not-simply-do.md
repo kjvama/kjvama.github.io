@@ -142,6 +142,14 @@ This leads to another question:
 
 ## 3. Redemption and Adoption Through Christ
 
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 3: Redemption and Adoption Through Christ">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/03-redemption-and-adoption.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 Galatians 4:4–5 explains why God sent His Son:
 
 > But when the fulness of the time was come, God sent forth his Son, made of a woman, made under the law,
@@ -172,6 +180,14 @@ This distinction is essential when considering the relationship between DO and A
 We do not perform religious activities in order to purchase our adoption. Rather, we examine how believers should live after receiving God's grace through Christ.
 
 ## 4. From the Community of Israel to Christ
+
+<div style="margin: 1rem 0 1.5rem;">
+  <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
+  <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 4: From the Community of Israel to Christ">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/04-from-israel-to-christ.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
 
 In the Old Testament, the community of Israel provides an important background for understanding the identity and belonging of God's people.
 
