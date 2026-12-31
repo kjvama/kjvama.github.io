@@ -76,7 +76,7 @@
 
       const link = document.createElement("a");
       link.className = "scripture-block__reader-link";
-      link.href = "/bible-reading/reading-the-kjv/?book=" + encodeURIComponent(reference.bookSlug) +
+      link.href = (window.location.pathname.startsWith("/ko/") ? "/ko" : "/en") + "/bible-reading/reading-the-kjv/?book=" + encodeURIComponent(reference.bookSlug) +
         "&chapter=" + reference.chapter + "&verse=" + reference.verse;
       link.setAttribute("aria-label", "Open this passage in the Bible Reader.");
       link.setAttribute("title", "Open this passage in the Bible Reader.");
