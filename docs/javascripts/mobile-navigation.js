@@ -2,7 +2,7 @@
   "use strict";
 
 
-  function addLanguageSwitch() {
+  // Header language links always return to the selected language home page.\n  function addLanguageSwitch() {
     const header = document.querySelector(".md-header__inner");
     if (!header || header.querySelector(".site-language-switch")) return;
     const current = window.location.pathname;
@@ -13,14 +13,14 @@
     nav.setAttribute("aria-label", "Language");
     nav.style.cssText = "display:flex;align-items:center;gap:.55rem;margin-left:auto;padding:0 .75rem;font-size:.78rem;white-space:nowrap";
     const en = document.createElement("a");
-    en.href = "/en" + path;
+    en.href = "/en/";
     en.lang = "en";
     en.textContent = "English";
     const separator = document.createElement("span");
     separator.textContent = "|";
     separator.setAttribute("aria-hidden", "true");
     const ko = document.createElement("a");
-    ko.href = "/ko" + path;
+    ko.href = "/ko/";
     ko.lang = "ko";
     ko.textContent = "Korean";
     if (language === "en") en.setAttribute("aria-current", "page");
