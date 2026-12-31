@@ -2,7 +2,8 @@
   "use strict";
 
 
-  // Header language links always return to the selected language home page.\n  function addLanguageSwitch() {
+  // Header language links always return to the selected language home page.
+  function addLanguageSwitch() {
     const header = document.querySelector(".md-header__inner");
     if (!header || header.querySelector(".site-language-switch")) {
       updateDocumentLanguageSwitches();
