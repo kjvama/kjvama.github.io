@@ -3,6 +3,7 @@ site_url: https://kjvama.com/en/
 site_description: Resources for reading, studying, and understanding the King James Bible.
 site_author: KJVAMA
 copyright: "&copy; 2026 KJVAMA. All rights reserved."
+docs_dir: docs/en
 site_dir: site/en
 
 extra_css:

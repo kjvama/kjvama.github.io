@@ -39,10 +39,10 @@ jobs:
       - name: Assemble root files
         run: |
           cp site-root/index.html site/index.html
-          cp docs/robots.txt site/robots.txt
+          cp docs/en/robots.txt site/robots.txt
           cp CNAME site/CNAME
-          if [ -d docs/font-comparison ]; then
-            cp -R docs/font-comparison site/font-comparison
+          if [ -d docs/en/font-comparison ]; then
+            cp -R docs/en/font-comparison site/font-comparison
           fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
