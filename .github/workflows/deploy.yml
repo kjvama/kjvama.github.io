@@ -31,9 +31,19 @@ jobs:
       - name: Update copyright year
         run: |
           YEAR="$(TZ=Asia/Seoul date +%Y)"
-          sed -i -E "s/(&copy; )[0-9]{4}/\\1${YEAR}/" mkdocs.yml
-      - name: Build MkDocs site
-        run: python -m mkdocs build --strict
+          sed -i -E "s/(&copy; )[0-9]{4}/\\1${YEAR}/" mkdocs.yml mkdocs.ko.yml
+      - name: Build English and Korean sites
+        run: |
+          python -m mkdocs build --strict --config-file mkdocs.yml
+          python -m mkdocs build --strict --config-file mkdocs.ko.yml
+      - name: Assemble root files
+        run: |
+          cp site-root/index.html site/index.html
+          cp docs/robots.txt site/robots.txt
+          cp CNAME site/CNAME
+          if [ -d docs/font-comparison ]; then
+            cp -R docs/font-comparison site/font-comparison
+          fi
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

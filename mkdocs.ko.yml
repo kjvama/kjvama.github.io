@@ -1,0 +1,51 @@
+site_name: KJVAMA
+site_url: https://kjvama.com/ko/
+site_description: 킹제임스성경 읽기와 공부를 위한 KJVAMA 한국어 자료.
+site_author: KJVAMA
+copyright: "&copy; 2026 KJVAMA. All rights reserved."
+docs_dir: docs-ko
+site_dir: site/ko
+
+extra_css:
+  - /en/stylesheets/kjvama.css?v=20261225-05
+  - /en/stylesheets/content-boxes.css?v=20261229-02
+
+theme:
+  name: material
+  language: ko
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: 어두운 모드로 전환
+    - scheme: slate
+      primary: blue grey
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 밝은 모드로 전환
+
+nav:
+  - 홈: index.md
+  - 성경 공부:
+      - WALK는 단순히 DO가 아니다: bible-study/walk-is-not-simply-do.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 이 페이지에서
+      permalink: true
