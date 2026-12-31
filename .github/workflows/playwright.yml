@@ -1,6 +1,15 @@
 name: KJVAMA browser regression tests
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "tests/e2e/**"
+      - "package.json"
+      - "package-lock.json"
+      - "playwright.config.js"
+      - ".github/workflows/playwright.yml"
   workflow_run:
     workflows:
       - Deploy KJVAMA documentation
