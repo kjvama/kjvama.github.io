@@ -28,7 +28,7 @@ function mobile(){
  [["back","Previous page","←",()=>find("back")?.click()],["forward","Next page","→",()=>find("forward")?.click()],["refresh","Refresh","↻",()=>location.reload()],["home","Home","⌂",()=>{const a=document.querySelector(".md-nav--primary .md-nav__item:first-child > a.md-nav__link[href]");if(a)a.click();else location.assign(lang()==="ko"?"/ko/":"/en/");}]].forEach(([key,label,glyph,action])=>{const x=document.createElement("button");x.type="button";x.className="site-mobile-navigation-button";x.setAttribute("aria-label",label);x.title=label;x.textContent=glyph;x.addEventListener("click",action);b[key]=x;n.append(x);});
  document.body.append(n);const update=()=>{b.back.disabled=!find("back");b.forward.disabled=!find("forward");};update();new MutationObserver(update).observe(document.body,{childList:true,subtree:true});
 }
-function refresh(){header();documentSwitch();mobile();}
+function refresh(){mobile();}
 if(typeof document$!=="undefined"&&document$&&typeof document$.subscribe==="function")document$.subscribe(refresh);
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",refresh,{once:true});else refresh();
 })();
