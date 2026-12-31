@@ -87,6 +87,9 @@ test.describe("Document language switch controls", () => {
       expect(dimensions.document).toBeLessThanOrEqual(dimensions.viewport);
       expect(dimensions.nav).toBeGreaterThan(0);
       expect(dimensions.buttons.every(width => width > 40)).toBeTruthy();
+      await expect(page.locator(".site-language-switch")).toBeVisible();
+      await expect(page.locator(".site-language-switch a")).toHaveCount(2);
+      await page.screenshot({ path: `test-results/mobile-${path.slice(1, 3)}-language-switch.png`, fullPage: false });
     }
   });
 });
