@@ -449,3 +449,43 @@ test.describe("KJVAMA Bible Reading History Builder", () => {
   });
 
 });
+
+test.describe("KJVAMA bilingual language navigation", () => {
+  test("header language links always navigate to the selected language home page", async ({ page }) => {
+    await page.goto("/en/bible-reading/reading-the-kjv/");
+    const header = page.locator(".site-language-switch");
+    await expect(header).toBeVisible();
+    await expect(header.getByRole("link", { name: "English" })).toHaveAttribute("href", "/en/");
+    await expect(header.getByRole("link", { name: "Korean" })).toHaveAttribute("href", "/ko/");
+    await header.getByRole("link", { name: "Korean" }).click();
+    await expect(page).toHaveURL(/\\/ko\\/$/);
+
+    const koreanHeader = page.locator(".site-language-switch");
+    await expect(koreanHeader.getByRole("link", { name: "English" })).toHaveAttribute("href", "/en/");
+    await expect(koreanHeader.getByRole("link", { name: "Korean" })).toHaveAttribute("href", "/ko/");
+    await koreanHeader.getByRole("link", { name: "English" }).click();
+    await expect(page).toHaveURL(/\\/en\\/$/);
+  });
+
+  test("document language links preserve the current document path in both directions", async ({ page }) => {
+    const englishPath = "/en/bible-study/walk-is-not-simply-do/";
+    const koreanPath = "/ko/bible-study/walk-is-not-simply-do/";
+
+    await page.goto(englishPath);
+    const englishSelector = page.locator('[aria-label="Language selection"]');
+    await expect(englishSelector.getByText("English", { exact: true })).toBeVisible();
+    await expect(englishSelector.getByRole("link", { name: "Korean" })).toHaveAttribute("href", koreanPath);
+    await englishSelector.getByRole("link", { name: "Korean" }).click();
+    await expect(page).toHaveURL(new RegExp(koreanPath.replace(/[.*+?^${}()|[\]\\]/g, "\\\\
+});
+") + "$"));
+
+    const koreanSelector = page.locator('[aria-label="Language selection"]');
+    await expect(koreanSelector.getByText("Korean", { exact: true })).toBeVisible();
+    await expect(koreanSelector.getByRole("link", { name: "English" })).toHaveAttribute("href", englishPath);
+    await koreanSelector.getByRole("link", { name: "English" }).click();
+    await expect(page).toHaveURL(new RegExp(englishPath.replace(/[.*+?^${}()|[\]\\]/g, "\\\\
+});
+") + "$"));
+  });
+});
