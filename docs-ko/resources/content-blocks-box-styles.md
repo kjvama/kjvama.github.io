@@ -107,7 +107,7 @@ Scripture Block은 청록색 Note 스타일을 재사용하며 고정 표시와 
     <div class="scripture-block__audio">
       <p class="scripture-block__audio-label">이 본문 듣기</p>
       <audio controls preload="metadata">
-        <source src="/resources/audio/your-passage.mp3" type="audio/mpeg">
+        <source src="/en/resources/audio/your-passage.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
       </audio>
     </div>
