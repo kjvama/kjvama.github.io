@@ -3,7 +3,7 @@
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to the introduction</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to the introduction: WALK Is Not Simply DO">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/00-introduction.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/00-introduction.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -39,7 +39,7 @@ The central theme of this study is the relationship between DO, ABIDE, and WALK.
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 1: WALK Is More Than DO">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/01-walk-is-more-than-do.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/01-walk-is-more-than-do.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -67,7 +67,7 @@ DO is not being rejected. Rather, we are examining why DO alone does not fully d
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 2: Belonging Comes Before Activity">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/02-belonging-comes-before-activity.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/02-belonging-comes-before-activity.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -216,7 +216,7 @@ Ephesians 2:12–18 further develops the relationship between Israel, the Gentil
     <div class="scripture-block__audio">
       <p class="scripture-block__audio-label">Listen to this passage</p>
       <audio controls preload="metadata" style="width: 100%; max-width: 32rem;">
-        <source src="/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
+        <source src="/en/resources/audio/scripture/ephesians-2-12-18.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
       </audio>
     </div>
@@ -244,7 +244,7 @@ The point is not to exclude Israel, but to recognize that Jesus Christ is centra
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 5: The Old Testament Is Not to Be Discarded">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/05-the-old-testament.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/05-the-old-testament.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -316,7 +316,7 @@ DO and ABIDE should not be treated as opposing ideas. Rather, the Christian life
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 6: Religious Zeal Cannot Replace Redemption">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/06-religious-zeal-and-redemption.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/06-religious-zeal-and-redemption.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -384,7 +384,7 @@ Our religious efforts cannot purchase salvation. Our Christian walk should be un
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 7: Abiding in Christ">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/07-abiding-in-christ.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/07-abiding-in-christ.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -462,7 +462,7 @@ We must consider not only what we do, but also in whom we abide and whose words 
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 8: The Word Made Flesh">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/08-the-word-made-flesh.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/08-the-word-made-flesh.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -518,7 +518,7 @@ For this reason, Jesus Christ must also remain central when we consider the Chri
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 9: Walking by Faith, Not by Sight">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/09-walking-by-faith.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/09-walking-by-faith.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -573,7 +573,7 @@ Our walk is therefore shaped not merely by what is visible, but by what we belie
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 10: Overcoming the World Through Faith">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/10-overcoming-the-world-through-faith.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/10-overcoming-the-world-through-faith.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -626,7 +626,7 @@ We should therefore consider what it means to belong to God and to abide in Chri
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 11: DO and ABIDE Together in WALK">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/11-do-and-abide-together.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/11-do-and-abide-together.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -665,7 +665,7 @@ This is not a formula for earning salvation. It is an explanatory framework for 
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 12: A Final Question: What Are We Living For">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/12-what-are-we-living-for.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/12-what-are-we-living-for.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
@@ -701,7 +701,7 @@ It is to understand who Jesus Christ is, what God has accomplished through Him, 
 <div style="margin: 1rem 0 1.5rem;">
   <p style="margin-bottom: 0.4rem;"><strong>Listen to this section</strong></p>
   <audio controls preload="metadata" style="width: 100%; max-width: 32rem;" aria-label="Listen to section 13: Conclusion">
-    <source src="/resources/audio/bible-study/walk-is-not-simply-do/13-conclusion.mp3" type="audio/mpeg">
+    <source src="/en/resources/audio/bible-study/walk-is-not-simply-do/13-conclusion.mp3" type="audio/mpeg">
     Your browser does not support the audio element.
   </audio>
 </div>
