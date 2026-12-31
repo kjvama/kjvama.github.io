@@ -63,11 +63,14 @@
         '<a href="/ko/" lang="ko"' + (isKorean ? ' aria-current="page"' : "") + '>Korean</a>';
     }
 
-    const content = document.querySelector(".md-content__inner");
+    const content = document.querySelector(".md-content__inner") || document.querySelector(".md-content") || document.querySelector("main");
     if (!content) return;
-    const heading = content.querySelector(":scope > h1");
+    const heading = content.querySelector("h1");
     if (!heading) return;
-    let nav = content.querySelector(".site-document-language-switch");
+    let nav = document.querySelector(".site-document-language-switch");
+    document.querySelectorAll(".site-document-language-switch").forEach(existing => {
+      if (existing !== nav) existing.remove();
+    });
     if (!nav) {
       nav = document.createElement("nav");
       nav.className = "site-document-language-switch";
