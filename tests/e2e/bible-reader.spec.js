@@ -472,12 +472,12 @@ test.describe("KJVAMA bilingual language navigation", () => {
     const koreanPath = "/ko/bible-study/walk-is-not-simply-do/";
 
     await page.goto(englishPath);
-    let selector = page.locator('[aria-label="Language selection"]');
+    let selector = page.locator("nav.site-document-language-switch");
     await expect(selector.getByRole("link", { name: "Korean" })).toHaveAttribute("href", koreanPath);
     await selector.getByRole("link", { name: "Korean" }).click();
     await expect(page).toHaveURL(koreanPath);
 
-    selector = page.locator('[aria-label="Language selection"]');
+    selector = page.locator("nav.site-document-language-switch");
     await expect(selector.getByRole("link", { name: "English" })).toHaveAttribute("href", englishPath);
     await selector.getByRole("link", { name: "English" }).click();
     await expect(page).toHaveURL(englishPath);
