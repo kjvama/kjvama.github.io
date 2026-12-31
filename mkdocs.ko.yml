@@ -3,7 +3,7 @@ site_url: https://kjvama.com/ko/
 site_description: 킹제임스성경 읽기와 공부를 위한 KJVAMA 한국어 자료.
 site_author: KJVAMA
 copyright: "&copy; 2026 KJVAMA. All rights reserved."
-docs_dir: docs-ko
+docs_dir: docs/ko
 site_dir: site/ko
 
 extra_css:
