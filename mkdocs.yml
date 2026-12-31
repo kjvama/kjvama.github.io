@@ -19,7 +19,7 @@ extra_javascript:
   - javascripts/chapter-audio-reading.js?v=20261227-15
   - javascripts/chapter-markdown-generator.js?v=20261224-20
   - javascripts/markdown-viewer.js?v=20261224-29
-  - javascripts/mobile-navigation.js?v=20270101-01
+  - javascripts/mobile-navigation.js?v=20270101-02
   - javascripts/content-boxes.js?v=20261229-01
   - javascripts/scripture-audio-library.js?v=20261229-02
   - javascripts/deployment-status.js?v=20261229-01
