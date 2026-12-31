@@ -15,6 +15,7 @@ extra_css:
   - /en/stylesheets/scripture-audio-library.css?v=20261227-01
 
 extra_javascript:
+  - javascripts/shared-theme.js?v=20261231-01
   - /en/javascripts/bible-reader.js?v=20261227-04
   - /en/javascripts/chapter-audio-reading.js?v=20261227-15
   - /en/javascripts/chapter-markdown-generator.js?v=20261224-20
