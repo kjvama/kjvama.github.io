@@ -62,7 +62,7 @@ jobs:
           cp site-root/index.html site/index.html
 
       - name: Install Playwright dependencies
-        run: npm ci
+        run: npm install
 
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
