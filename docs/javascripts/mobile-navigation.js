@@ -4,10 +4,12 @@
 
   // Header language links always return to the selected language home page.\n  function addLanguageSwitch() {
     const header = document.querySelector(".md-header__inner");
-    if (!header || header.querySelector(".site-language-switch")) return;
+    if (!header || header.querySelector(".site-language-switch")) {
+      updateDocumentLanguageSwitches();
+      return;
+    }
     const current = window.location.pathname;
     const language = current.startsWith("/ko/") ? "ko" : "en";
-    const path = current.replace(/^\/(en|ko)(?=\/)/, "") || "/";
     const nav = document.createElement("nav");
     nav.className = "site-language-switch";
     nav.setAttribute("aria-label", "Language");
@@ -31,8 +33,7 @@
   }
 
   function updateDocumentLanguageSwitches() {
-    const currentPath = window.location.pathname;
-    const relativePath = currentPath.replace(/^\\/(en|ko)(?=\\/)/, "") || "/";
+    const relativePath = window.location.pathname.replace(/^\/(en|ko)(?=\/)/, "") || "/";
     document.querySelectorAll('[aria-label="Language selection"]').forEach((group) => {
       group.querySelectorAll("a").forEach((link) => {
         const label = link.textContent.trim().toLowerCase();
