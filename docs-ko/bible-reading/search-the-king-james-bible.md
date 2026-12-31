@@ -6,10 +6,10 @@
   <section class="kjv-bible-search" aria-label="킹제임스성경 검색">
     <label for="kjv-search-input">킹제임스성경 검색</label>
     <div class="kjv-bible-search-filters">
-      <div class="kjv-search-filter"><label for="kjv-search-testament">성경 구분</label><select id="kjv-search-testament"><option value="all">구약 및 신약</option><option value="ot">구약</option><option value="nt">신약</option></select></div>
+      <div class="kjv-search-filter"><label for="kjv-search-testament">성경 구분</label><select id="kjv-search-testament"><option value="all">Old & New Testament</option><option value="ot">Old Testament</option><option value="nt">New Testament</option></select></div>
       <div class="kjv-search-filter"><label for="kjv-search-book">성경</label><select id="kjv-search-book"><option value="all">모든 성경</option></select></div>
     </div>
-    <div class="kjv-bible-search-row"><input id="kjv-search-input" type="search" placeholder="영어 단어만 입력..." autocomplete="off" lang="en" inputmode="latin" autocapitalize="none" spellcheck="false"><button id="kjv-search-button" type="button">검색</button></div>
+    <div class="kjv-bible-search-row"><input id="kjv-search-input" type="search" placeholder="영어 단어만 입력..." autocomplete="off" lang="en" inputmode="latin" autocapitalize="none" spellcheck="false"><button id="kjv-search-button" type="button">Search</button></div>
     <p id="kjv-search-hint" class="kjv-search-hint" role="status" aria-live="polite" hidden>입력하기 전에 키보드를 ENG로 전환하세요.</p>
     <p id="kjv-search-status" role="status" aria-live="polite">킹제임스성경 66권 전체를 검색합니다.</p>
     <div id="kjv-search-results" class="kjv-search-results" aria-live="polite"></div>
